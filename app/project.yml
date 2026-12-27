@@ -1,0 +1,120 @@
+name: ViceLink
+options:
+  bundleIdPrefix: com.vicelink
+  deploymentTarget: { iOS: "26.1" }
+  developmentLanguage: en
+  createIntermediateGroups: true
+packages:
+  MapLibre:
+    url: https://github.com/maplibre/maplibre-gl-native-distribution
+    exactVersion: 7.1.0
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    SWIFT_UPCOMING_FEATURE_BARE_SLASH_REGEX: YES
+    SWIFT_DEFAULT_ACTOR_ISOLATION: MainActor
+    SWIFT_APPROACHABLE_CONCURRENCY: YES
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "3"
+    DEBUG_INFORMATION_FORMAT: dwarf
+targets:
+  ViceLink:
+    type: application
+    platform: iOS
+    sources:
+      - path: ViceLink
+      - path: Shared
+      - path: Resources/Assets.xcassets
+      - path: Resources/Localizable.xcstrings
+      - path: Resources/InfoPlist.xcstrings
+      - path: Resources/data
+        type: folder
+        buildPhase: resources
+      - path: Resources/map
+        type: folder
+        buildPhase: resources
+      - path: Resources/pins
+        type: folder
+        buildPhase: resources
+      - path: Resources/tiles
+        type: folder
+        buildPhase: resources
+        optional: true
+    dependencies:
+      - package: MapLibre
+      - target: ViceLinkWidgets
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.vicelink.app
+        TARGETED_DEVICE_FAMILY: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ENABLE_USER_SCRIPT_SANDBOXING: NO
+    info:
+      path: ViceLink/App/Info.plist
+      properties:
+        CFBundleDisplayName: ViceLink
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        CFBundleDevelopmentRegion: en
+        CFBundleLocalizations: [en, es]
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        UIUserInterfaceStyle: Dark
+        ITSAppUsesNonExemptEncryption: false
+        CADisableMinimumFrameDurationOnPhone: true
+        NSCameraUsageDescription: To read your progress screen by pointing at the TV.
+        NSPhotoLibraryUsageDescription: To read screenshots of your progress screen.
+        NSAlarmKitUsageDescription: To remind you at the in-game time when something happens.
+        NSSupportsLiveActivities: true
+        BGTaskSchedulerPermittedIdentifiers: [vicelink.sync]
+        UIBackgroundModes: [fetch]
+        CFBundleURLTypes:
+          - CFBundleURLName: com.vicelink.app
+            CFBundleURLSchemes: [vicelink]
+  ViceLinkWidgets:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: Widgets
+      - path: Shared
+      - path: Resources/Localizable.xcstrings
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.vicelink.app.widgets
+        TARGETED_DEVICE_FAMILY: "1"
+        SKIP_INSTALL: YES
+        SWIFT_ACTIVE_COMPILATION_CONDITIONS: WIDGET
+    info:
+      path: Widgets/Info.plist
+      properties:
+        CFBundleDisplayName: ViceLink
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        CFBundleDevelopmentRegion: en
+        CFBundleLocalizations: [en, es]
+        NSExtension: { NSExtensionPointIdentifier: com.apple.widgetkit-extension }
+  Tests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [Tests]
+    dependencies:
+      - target: ViceLink
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+  UITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [UITests]
+    dependencies:
+      - target: ViceLink
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+schemes:
+  ViceLink:
+    build: { targets: { ViceLink: all } }
+  All:
+    build: { targets: { ViceLink: all, Tests: [test], UITests: [test] } }
+    test:
+      targets: [Tests, UITests]

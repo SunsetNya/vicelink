@@ -1,0 +1,485 @@
+{
+ "version": 8,
+ "name": "Leonida by day",
+ "sources": {
+  "labels": {
+   "type": "geojson",
+   "data": {
+    "type": "FeatureCollection",
+    "features": []
+   }
+  },
+  "places": {
+   "type": "geojson",
+   "data": {
+    "type": "FeatureCollection",
+    "features": []
+   }
+  },
+  "selected": {
+   "type": "geojson",
+   "data": {
+    "type": "FeatureCollection",
+    "features": []
+   }
+  },
+  "stops": {
+   "type": "geojson",
+   "data": {
+    "type": "FeatureCollection",
+    "features": []
+   }
+  },
+  "markers": {
+   "type": "geojson",
+   "data": {
+    "type": "FeatureCollection",
+    "features": []
+   }
+  },
+  "destination": {
+   "type": "geojson",
+   "data": {
+    "type": "FeatureCollection",
+    "features": []
+   }
+  },
+  "me": {
+   "type": "geojson",
+   "data": {
+    "type": "FeatureCollection",
+    "features": []
+   }
+  },
+  "route": {
+   "type": "geojson",
+   "data": {
+    "type": "FeatureCollection",
+    "features": []
+   }
+  },
+  "areas": {
+   "type": "geojson",
+   "data": {
+    "type": "FeatureCollection",
+    "features": []
+   }
+  },
+  "districts": {
+   "type": "geojson",
+   "data": "MAP/districts.geojson"
+  },
+  "buildings": {
+   "type": "geojson",
+   "data": "MAP/buildings.geojson"
+  },
+  "tiles": {
+   "type": "raster",
+   "url": "pmtiles://TILES/leonida-day.pmtiles",
+   "tileSize": 512
+  }
+ },
+ "layers": [
+  {
+   "id": "sea",
+   "type": "background",
+   "paint": {
+    "background-color": "#1a78a8"
+   }
+  },
+  {
+   "id": "tiles",
+   "type": "raster",
+   "source": "tiles",
+   "paint": {
+    "raster-fade-duration": 120,
+    "raster-resampling": "linear"
+   }
+  },
+  {
+   "id": "district",
+   "type": "line",
+   "source": "districts",
+   "maxzoom": 8,
+   "paint": {
+    "line-color": "#22405a",
+    "line-width": 1.2,
+    "line-dasharray": [
+     3,
+     4
+    ],
+    "line-opacity": 0.35
+   }
+  },
+  {
+   "id": "areas",
+   "type": "fill",
+   "source": "areas",
+   "minzoom": 4.8,
+   "paint": {
+    "fill-color": "#FF6F75",
+    "fill-opacity": [
+     "interpolate",
+     [
+      "linear"
+     ],
+     [
+      "zoom"
+     ],
+     4.8,
+     0,
+     6.4,
+     0.16,
+     8.4,
+     0.07
+    ]
+   }
+  },
+  {
+   "id": "areas-edge",
+   "type": "line",
+   "source": "areas",
+   "minzoom": 5.6,
+   "paint": {
+    "line-color": "#FF6F75",
+    "line-width": 1.6,
+    "line-dasharray": [
+     3,
+     2.5
+    ],
+    "line-opacity": [
+     "interpolate",
+     [
+      "linear"
+     ],
+     [
+      "zoom"
+     ],
+     5.6,
+     0,
+     7,
+     0.75
+    ]
+   }
+  },
+  {
+   "id": "route-edge",
+   "type": "line",
+   "source": "route",
+   "layout": {
+    "line-cap": "round",
+    "line-join": "round"
+   },
+   "paint": {
+    "line-color": "#0b4a4a",
+    "line-width": [
+     "interpolate",
+     [
+      "exponential",
+      1.6
+     ],
+     [
+      "zoom"
+     ],
+     4,
+     4.6,
+     8,
+     8.5,
+     11,
+     15,
+     13,
+     30
+    ],
+    "line-opacity": 0.8
+   }
+  },
+  {
+   "id": "route",
+   "type": "line",
+   "source": "route",
+   "layout": {
+    "line-cap": "round",
+    "line-join": "round"
+   },
+   "paint": {
+    "line-color": "#35E0CB",
+    "line-width": [
+     "interpolate",
+     [
+      "exponential",
+      1.6
+     ],
+     [
+      "zoom"
+     ],
+     4,
+     2.8,
+     8,
+     5.5,
+     11,
+     10,
+     13,
+     22
+    ]
+   }
+  },
+  {
+   "id": "buildings",
+   "type": "fill-extrusion",
+   "source": "buildings",
+   "minzoom": 6.2,
+   "layout": {
+    "visibility": "none"
+   },
+   "paint": {
+    "fill-extrusion-color": [
+     "interpolate",
+     [
+      "linear"
+     ],
+     [
+      "get",
+      "h"
+     ],
+     0,
+     "#a99bcf",
+     30000,
+     "#cbbfe6"
+    ],
+    "fill-extrusion-height": [
+     "get",
+     "h"
+    ],
+    "fill-extrusion-base": [
+     "get",
+     "b"
+    ],
+    "fill-extrusion-opacity": 0.94,
+    "fill-extrusion-vertical-gradient": true
+   }
+  },
+  {
+   "id": "labels",
+   "type": "symbol",
+   "source": "labels",
+   "filter": [
+    ">=",
+    [
+     "zoom"
+    ],
+    [
+     "get",
+     "zoom"
+    ]
+   ],
+   "layout": {
+    "icon-image": [
+     "get",
+     "image"
+    ],
+    "icon-padding": 6,
+    "symbol-sort-key": [
+     "get",
+     "order"
+    ]
+   },
+   "paint": {
+    "icon-opacity": 0.92
+   }
+  },
+  {
+   "id": "dots",
+   "type": "circle",
+   "source": "places",
+   "maxzoom": 7.2,
+   "paint": {
+    "circle-color": [
+     "get",
+     "color"
+    ],
+    "circle-radius": [
+     "interpolate",
+     [
+      "linear"
+     ],
+     [
+      "zoom"
+     ],
+     3.5,
+     1.6,
+     7,
+     4.6
+    ],
+    "circle-stroke-color": "#0b1220",
+    "circle-stroke-width": [
+     "interpolate",
+     [
+      "linear"
+     ],
+     [
+      "zoom"
+     ],
+     4,
+     0.4,
+     7,
+     1.3
+    ],
+    "circle-opacity": [
+     "case",
+     [
+      "boolean",
+      [
+       "feature-state",
+       "done"
+      ],
+      false
+     ],
+     0.35,
+     1
+    ]
+   }
+  },
+  {
+   "id": "pins",
+   "type": "symbol",
+   "source": "places",
+   "layout": {
+    "icon-image": [
+     "get",
+     "pin"
+    ],
+    "icon-allow-overlap": true,
+    "icon-ignore-placement": true,
+    "icon-anchor": "bottom",
+    "icon-size": [
+     "interpolate",
+     [
+      "linear"
+     ],
+     [
+      "zoom"
+     ],
+     7.2,
+     0.72,
+     9,
+     1,
+     11,
+     1.15
+    ],
+    "symbol-sort-key": [
+     "get",
+     "order"
+    ]
+   },
+   "minzoom": 7.2,
+   "paint": {
+    "icon-opacity": [
+     "case",
+     [
+      "boolean",
+      [
+       "feature-state",
+       "done"
+      ],
+      false
+     ],
+     0.42,
+     1
+    ]
+   }
+  },
+  {
+   "id": "seen",
+   "type": "symbol",
+   "source": "places",
+   "layout": {
+    "icon-image": "seen",
+    "icon-allow-overlap": true,
+    "icon-ignore-placement": true,
+    "icon-offset": [
+     11,
+     -30
+    ]
+   },
+   "minzoom": 7.2,
+   "paint": {
+    "icon-opacity": [
+     "case",
+     [
+      "boolean",
+      [
+       "feature-state",
+       "done"
+      ],
+      false
+     ],
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "id": "selected",
+   "type": "symbol",
+   "source": "selected",
+   "layout": {
+    "icon-image": [
+     "get",
+     "pin"
+    ],
+    "icon-allow-overlap": true,
+    "icon-ignore-placement": true,
+    "icon-anchor": "bottom",
+    "icon-size": 1.5
+   }
+  },
+  {
+   "id": "stops",
+   "type": "symbol",
+   "source": "stops",
+   "layout": {
+    "icon-image": [
+     "get",
+     "image"
+    ],
+    "icon-allow-overlap": true,
+    "icon-ignore-placement": true
+   }
+  },
+  {
+   "id": "markers",
+   "type": "symbol",
+   "source": "markers",
+   "layout": {
+    "icon-image": [
+     "get",
+     "image"
+    ],
+    "icon-allow-overlap": true,
+    "icon-ignore-placement": true,
+    "icon-anchor": "bottom"
+   }
+  },
+  {
+   "id": "destination",
+   "type": "symbol",
+   "source": "destination",
+   "layout": {
+    "icon-image": "destination",
+    "icon-allow-overlap": true,
+    "icon-ignore-placement": true,
+    "icon-anchor": "bottom"
+   }
+  },
+  {
+   "id": "me",
+   "type": "symbol",
+   "source": "me",
+   "layout": {
+    "icon-image": "me",
+    "icon-allow-overlap": true,
+    "icon-ignore-placement": true
+   }
+  }
+ ]
+}

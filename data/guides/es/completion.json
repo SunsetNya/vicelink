@@ -1,0 +1,2782 @@
+[
+ {
+  "id": "story",
+  "order": 1,
+  "group": "story",
+  "name": "Story Completion",
+  "spanishName": "Progreso de la historia",
+  "texts": [
+   "HISTORIA COMPLETADA",
+   "PROGRESO DE LA HISTORIA",
+   "STORY COMPLETION"
+  ],
+  "goal": 100.0,
+  "total": 100.0,
+  "unit": "% de la historia",
+  "weight": 50.0,
+  "weightNote": "50 % según GTABase (desde el 19-nov), GTA Playbook y ProgressBar; Rockstar y PowerPyx no lo publican y la pantalla no lo enseña. Comprobado en conjunto: con estos pesos y avance proporcional, los valores de la captura del 76.5 % suman 76,49. El reparto 45/45/10 por bloques que GTABase dio el 18-nov no cuadra.",
+  "unlocksAt": null,
+  "whereShown": "Progress > Stats > General > 100% Completion (solo tras acabar la historia). Antes de eso: Progress > Stats > General > Jason & Lucia, primera línea, y el porcentaje de cada partida guardada.",
+  "whatCounts": "Las misiones principales de los cinco capítulos, con cualquier final.",
+  "howTo": [
+   "Juega las misiones de los iconos rosas con letras negras hasta que salgan los créditos.",
+   "Vuelve al mundo libre tras los créditos: ahí se abre la lista del 100 %, con todo lo que ya llevas hecho."
+  ],
+  "tip": "Tras los créditos, el porcentaje de la partida guardada baja: deja de medir la historia y pasa a medir el 100 %. No has perdido nada.",
+  "mistakes": [
+   "Creer que un 98 % en la partida guardada significa que casi tienes el 100 %."
+  ],
+  "mapKinds": [],
+  "countingKinds": [],
+  "trophies": [
+   "paradise-lost",
+   "you-gotta-know-when-to-get-off"
+  ],
+  "minutes": null,
+  "verification": "confirmed",
+  "doubts": [
+   "GTABase publicó el 18-nov otro reparto por bloques (45 % historia y tareas, 45 % exploración, 10 % descubrimiento) y lo retiró al día siguiente. La captura del 76.5 % lo descarta: con él no pasaría del 65 %."
+  ],
+  "sources": [
+   {
+    "title": "Pantalla real a medias, 76.5 % (vídeo de NorZZa, 5:40)",
+    "url": "https://www.youtube.com/watch?v=DAufAzv0mXQ&t=340s"
+   },
+   {
+    "title": "Pantalla real al 100 % en inglés (The Commissioner of Games, 0:45)",
+    "url": "https://www.youtube.com/watch?v=Jkgq6MUNx6A&t=45s"
+   },
+   {
+    "title": "Pantalla real en español de Latinoamérica (Pipiolovick, 12:10)",
+    "url": "https://www.youtube.com/watch?v=AnZNP_e2Hjg&t=730s"
+   },
+   {
+    "title": "Pantalla real en español de España, filas 1-10 (GPAP360, 0:59)",
+    "url": "https://www.youtube.com/watch?v=PZgfPDbCVe8&t=59s"
+   },
+   {
+    "title": "Vandal: cómo conseguir el 100 %, con los nombres del juego en español",
+    "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/como-conseguir-el-100"
+   },
+   {
+    "title": "PowerPyx: lista y guía del 100 %",
+    "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+   },
+   {
+    "title": "GTA Playbook: checklist con pesos",
+    "url": "https://gtaplaybook.com/gta6/checklist/"
+   },
+   {
+    "title": "GTABase: guía del 100 % con pesos",
+    "url": "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+   },
+   {
+    "title": "ProgressBar: cómo se cuenta el porcentaje",
+    "url": "https://progressbar.gg/gta6/how-to-check-progress/"
+   },
+   {
+    "title": "GTA6Info: historia de los pesos publicados",
+    "url": "https://gta6info.com/wiki/Completion_Guide"
+   }
+  ]
+ },
+ {
+  "id": "optional-tasks",
+  "order": 2,
+  "group": "story",
+  "name": "Optional Tasks Completed",
+  "spanishName": "Tareas opcionales completadas",
+  "texts": [
+   "OPTIONAL TASKS COMPLETED",
+   "TAREAS OPCIONALES COMPLETADAS"
+  ],
+  "goal": 100.0,
+  "total": null,
+  "unit": "tareas",
+  "weight": 6.0,
+  "weightNote": "6 % según GTABase (desde el 19-nov), GTA Playbook y ProgressBar; Rockstar y PowerPyx no lo publican y la pantalla no lo enseña. Comprobado en conjunto: con estos pesos y avance proporcional, los valores de la captura del 76.5 % suman 76,49. El reparto 45/45/10 por bloques que GTABase dio el 18-nov no cuadra.",
+  "unlocksAt": null,
+  "whereShown": "Progress > Stats > General > 100% Completion (solo tras acabar la historia). No hemos visto este contador en otra pantalla.",
+  "whatCounts": "Misiones con icono negro de letras rosas o icono morado: extraños, entregas a Moses y Randy, laboratorios de Tyrone, retos de pesca de Cal y cada meditación de cada personaje.",
+  "howTo": [
+   "Juega las misiones opcionales según te aparezcan: icono negro con letras rosas o icono morado.",
+   "Termina las cadenas de misiones de Moses, Randy, Tyrone y Kenton.",
+   "Medita en cada punto de meditación con Jason y también con Lucia: cada punto suma dos."
+  ],
+  "tip": "Hay entre 200 y 300: algunas caducan durante la historia y da igual.",
+  "mistakes": [
+   "Ir solo a por misiones principales: esas no suman aquí."
+  ],
+  "mapKinds": [
+   "kittylab",
+   "meditation"
+  ],
+  "countingKinds": [],
+  "trophies": [
+   "strangers-freaks",
+   "supply-demand",
+   "spin-on-this"
+  ],
+  "minutes": null,
+  "verification": "confirmed",
+  "doubts": [
+   "Nadie ha publicado el total exacto; 200-300 es una estimación de PowerPyx."
+  ],
+  "sources": [
+   {
+    "title": "Pantalla real a medias, 76.5 % (vídeo de NorZZa, 5:40)",
+    "url": "https://www.youtube.com/watch?v=DAufAzv0mXQ&t=340s"
+   },
+   {
+    "title": "Pantalla real al 100 % en inglés (The Commissioner of Games, 0:45)",
+    "url": "https://www.youtube.com/watch?v=Jkgq6MUNx6A&t=45s"
+   },
+   {
+    "title": "Pantalla real en español de Latinoamérica (Pipiolovick, 12:10)",
+    "url": "https://www.youtube.com/watch?v=AnZNP_e2Hjg&t=730s"
+   },
+   {
+    "title": "Pantalla real en español de España, filas 1-10 (GPAP360, 0:59)",
+    "url": "https://www.youtube.com/watch?v=PZgfPDbCVe8&t=59s"
+   },
+   {
+    "title": "Vandal: cómo conseguir el 100 %, con los nombres del juego en español",
+    "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/como-conseguir-el-100"
+   },
+   {
+    "title": "PowerPyx: lista y guía del 100 %",
+    "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+   },
+   {
+    "title": "GTA Playbook: checklist con pesos",
+    "url": "https://gtaplaybook.com/gta6/checklist/"
+   },
+   {
+    "title": "GTABase: guía del 100 % con pesos",
+    "url": "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+   }
+  ]
+ },
+ {
+  "id": "gang-operations",
+  "order": 3,
+  "group": "story",
+  "name": "Gang Operations Cleared",
+  "spanishName": "Operaciones contra bandas completadas",
+  "texts": [
+   "GANG OPERATIONS CLEARED",
+   "OPERACIONES CONTRA BANDAS COMPLETADAS",
+   "OPERACIONES DE BANDA COMPLETADAS"
+  ],
+  "goal": 39.0,
+  "total": 39.0,
+  "unit": "operaciones",
+  "weight": 3.0,
+  "weightNote": "3 % según GTABase (desde el 19-nov), GTA Playbook y ProgressBar; Rockstar y PowerPyx no lo publican y la pantalla no lo enseña. Comprobado en conjunto: con estos pesos y avance proporcional, los valores de la captura del 76.5 % suman 76,49. El reparto 45/45/10 por bloques que GTABase dio el 18-nov no cuadra.",
+  "unlocksAt": null,
+  "whereShown": "Progress > Stats > General > 100% Completion (solo tras acabar la historia). También: Progress > Gangs, dentro de cada banda, y Map > Robberies > Illegal Operations.",
+  "whatCounts": "Vaciar los objetos de valor clave de cada escondite amarillo. El mapa los llama Illegal Operations; hasta que entras, Robbery Opportunity.",
+  "howTo": [
+   "Pon el cursor sobre un icono amarillo del mapa: te dice cuántos objetos clave hay en ese escondite.",
+   "Entra en el escondite, elimina a la banda y llévate todos los objetos clave: suelen ser un arma única, un reloj y una caja fuerte.",
+   "Antes de irte del escondite, mira el contador de la banda para ver que no te dejas nada.",
+   "Vacía los 39 escondites amarillos. La historia ya te marca 19."
+  ],
+  "tip": "La historia ya te marca 19. Son también tu mejor fuente de narcóticos y relojes.",
+  "mistakes": [
+   "Dejarse un objeto clave: el sitio reaparece, pero tarda mucho.",
+   "Buscar una 40.ª: la tienda ilegal de la Ultimate Edition no cuenta."
+  ],
+  "mapKinds": [
+   "gang",
+   "safe"
+  ],
+  "countingKinds": [
+   "gang"
+  ],
+  "trophies": [
+   "pest-control",
+   "gunslinger",
+   "lets-go-bowling"
+  ],
+  "minutes": null,
+  "verification": "confirmed",
+  "doubts": [
+   "Nuestro mapa tiene 41 marcas y cuentan 39: sobran gang-operation-039 (Illegal Goods Store, solo Ultimate Edition) y gang-operation-046 (Small Weed Farm). Las otras 39 coinciden una a una con GTA Playbook."
+  ],
+  "sources": [
+   {
+    "title": "Pantalla real a medias, 76.5 % (vídeo de NorZZa, 5:40)",
+    "url": "https://www.youtube.com/watch?v=DAufAzv0mXQ&t=340s"
+   },
+   {
+    "title": "Pantalla real al 100 % en inglés (The Commissioner of Games, 0:45)",
+    "url": "https://www.youtube.com/watch?v=Jkgq6MUNx6A&t=45s"
+   },
+   {
+    "title": "Pantalla real en español de Latinoamérica (Pipiolovick, 12:10)",
+    "url": "https://www.youtube.com/watch?v=AnZNP_e2Hjg&t=730s"
+   },
+   {
+    "title": "Pantalla real en español de España, filas 1-10 (GPAP360, 0:59)",
+    "url": "https://www.youtube.com/watch?v=PZgfPDbCVe8&t=59s"
+   },
+   {
+    "title": "Vandal: cómo conseguir el 100 %, con los nombres del juego en español",
+    "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/como-conseguir-el-100"
+   },
+   {
+    "title": "PowerPyx: lista y guía del 100 %",
+    "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+   },
+   {
+    "title": "GTA Playbook: checklist con pesos",
+    "url": "https://gtaplaybook.com/gta6/checklist/"
+   },
+   {
+    "title": "GTABase: guía del 100 % con pesos",
+    "url": "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+   },
+   {
+    "title": "PowerPyx: 39 operaciones",
+    "url": "https://www.powerpyx.com/gta-6-all-illegal-gang-operations-locations/"
+   },
+   {
+    "title": "Operaciones por banda en el juego (GPAP360, 0:50)",
+    "url": "https://www.youtube.com/watch?v=cgwZw4sKB0M&t=50s"
+   }
+  ]
+ },
+ {
+  "id": "bank-jobs",
+  "order": 4,
+  "group": "story",
+  "name": "Bank Jobs Fully Completed",
+  "spanishName": "Robos a bancos completados en su totalidad",
+  "texts": [
+   "ATRACOS A BANCOS COMPLETADOS AL 100 %",
+   "BANK JOBS FULLY COMPLETED",
+   "ROBOS A BANCOS COMPLETADOS EN SU TOTALIDAD"
+  ],
+  "goal": 22.0,
+  "total": 22.0,
+  "unit": "bancos",
+  "weight": 2.0,
+  "weightNote": "2 % según GTABase (desde el 19-nov), GTA Playbook y ProgressBar; Rockstar y PowerPyx no lo publican y la pantalla no lo enseña. Comprobado en conjunto: con estos pesos y avance proporcional, los valores de la captura del 76.5 % suman 76,49. El reparto 45/45/10 por bloques que GTABase dio el 18-nov no cuadra.",
+  "unlocksAt": {
+   "chapter": 3,
+   "mission": "Credit Check"
+  },
+  "whereShown": "Progress > Stats > General > 100% Completion (solo tras acabar la historia). También: Map > Robberies > Bank Jobs. Verde claro, hecho; verde oscuro, falta algo.",
+  "whatCounts": "En los 14 bancos pequeños, la caja registradora y la caja fuerte. En los 8 grandes, además, la cámara acorazada.",
+  "howTo": [
+   "Juega la misión Credit Check: te da el Dye Pack Jammer, para poder vender los billetes marcados de los bancos.",
+   "En los 14 bancos pequeños, vacía la caja registradora del mostrador y la caja fuerte.",
+   "En los 8 bancos grandes, vacía el mostrador, la caja fuerte y también la cámara acorazada, que se abre al final del capítulo 4."
+  ],
+  "tip": "Puedes hacer un banco grande en dos golpes: uno para la cámara y otro para el resto. Cuenta igual.",
+  "mistakes": [
+   "Llevarse solo el mostrador: el banco se queda a medias."
+  ],
+  "mapKinds": [
+   "bank"
+  ],
+  "countingKinds": [
+   "bank"
+  ],
+  "trophies": [
+   "maximum-withdrawal",
+   "dime-on-the-dollar",
+   "hot-together"
+  ],
+  "minutes": null,
+  "verification": "confirmed",
+  "doubts": [],
+  "sources": [
+   {
+    "title": "Pantalla real a medias, 76.5 % (vídeo de NorZZa, 5:40)",
+    "url": "https://www.youtube.com/watch?v=DAufAzv0mXQ&t=340s"
+   },
+   {
+    "title": "Pantalla real al 100 % en inglés (The Commissioner of Games, 0:45)",
+    "url": "https://www.youtube.com/watch?v=Jkgq6MUNx6A&t=45s"
+   },
+   {
+    "title": "Pantalla real en español de Latinoamérica (Pipiolovick, 12:10)",
+    "url": "https://www.youtube.com/watch?v=AnZNP_e2Hjg&t=730s"
+   },
+   {
+    "title": "Pantalla real en español de España, filas 1-10 (GPAP360, 0:59)",
+    "url": "https://www.youtube.com/watch?v=PZgfPDbCVe8&t=59s"
+   },
+   {
+    "title": "Vandal: cómo conseguir el 100 %, con los nombres del juego en español",
+    "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/como-conseguir-el-100"
+   },
+   {
+    "title": "PowerPyx: lista y guía del 100 %",
+    "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+   },
+   {
+    "title": "GTA Playbook: checklist con pesos",
+    "url": "https://gtaplaybook.com/gta6/checklist/"
+   },
+   {
+    "title": "GTABase: guía del 100 % con pesos",
+    "url": "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+   },
+   {
+    "title": "PowerPyx: 22 bancos",
+    "url": "https://www.powerpyx.com/gta-6-all-bank-jobs-locations-bank-vaults/"
+   }
+  ]
+ },
+ {
+  "id": "payday-loans",
+  "order": 5,
+  "group": "story",
+  "name": "Payday Loan Jobs Fully Completed",
+  "spanishName": "Robos a casas de préstamos completados en su totalidad",
+  "texts": [
+   "ATRACOS A PRÉSTAMOS A CORTO PLAZO COMPLETADOS AL 100 %",
+   "PAYDAY LOAN JOBS FULLY COMPLETED",
+   "ROBOS A CASAS DE PRÉSTAMOS COMPLETADOS EN SU TOTALIDAD"
+  ],
+  "goal": 7.0,
+  "total": 7.0,
+  "unit": "locales",
+  "weight": 2.0,
+  "weightNote": "2 % según GTABase (desde el 19-nov), GTA Playbook y ProgressBar; Rockstar y PowerPyx no lo publican y la pantalla no lo enseña. Comprobado en conjunto: con estos pesos y avance proporcional, los valores de la captura del 76.5 % suman 76,49. El reparto 45/45/10 por bloques que GTABase dio el 18-nov no cuadra. Y medido aparte: con todo hecho y 6 / 7 aquí, el juego marca 99.7 %.",
+  "unlocksAt": {
+   "chapter": 3,
+   "mission": "Credit Check"
+  },
+  "whereShown": "Progress > Stats > General > 100% Completion (solo tras acabar la historia). También: Map > Robberies > Payday Loans, con el mismo código de verdes que los bancos.",
+  "whatCounts": "El dinero del mostrador y la caja fuerte de la trastienda en los siete locales Payday Loans.",
+  "howTo": [
+   "En un local de Payday Loans, apunta al empleado y recoge el dinero del mostrador.",
+   "Pasa a la trastienda del local y vacía la caja fuerte, con el código o con explosivos.",
+   "Escapa de la policía con el dinero.",
+   "Roba así los siete locales de Payday Loans."
+  ],
+  "tip": "Aprovecha para el trofeo de Lucia en Little Cuba: repetir el local, sola y a pie.",
+  "mistakes": [
+   "Entrar a tiros: pueden bajar la persiana de seguridad y quedarte sin robo.",
+   "Irse sin la caja fuerte."
+  ],
+  "mapKinds": [
+   "payday"
+  ],
+  "countingKinds": [
+   "payday"
+  ],
+  "trophies": [
+   "bad-luck-i-guess",
+   "dime-on-the-dollar"
+  ],
+  "minutes": null,
+  "verification": "confirmed",
+  "doubts": [],
+  "sources": [
+   {
+    "title": "Pantalla real a medias, 76.5 % (vídeo de NorZZa, 5:40)",
+    "url": "https://www.youtube.com/watch?v=DAufAzv0mXQ&t=340s"
+   },
+   {
+    "title": "Pantalla real al 100 % en inglés (The Commissioner of Games, 0:45)",
+    "url": "https://www.youtube.com/watch?v=Jkgq6MUNx6A&t=45s"
+   },
+   {
+    "title": "Pantalla real en español de Latinoamérica (Pipiolovick, 12:10)",
+    "url": "https://www.youtube.com/watch?v=AnZNP_e2Hjg&t=730s"
+   },
+   {
+    "title": "Pantalla real en español de España, filas 1-10 (GPAP360, 0:59)",
+    "url": "https://www.youtube.com/watch?v=PZgfPDbCVe8&t=59s"
+   },
+   {
+    "title": "Vandal: cómo conseguir el 100 %, con los nombres del juego en español",
+    "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/como-conseguir-el-100"
+   },
+   {
+    "title": "PowerPyx: lista y guía del 100 %",
+    "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+   },
+   {
+    "title": "GTA Playbook: checklist con pesos",
+    "url": "https://gtaplaybook.com/gta6/checklist/"
+   },
+   {
+    "title": "GTABase: guía del 100 % con pesos",
+    "url": "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+   },
+   {
+    "title": "PowerPyx: 7 Payday Loans",
+    "url": "https://www.powerpyx.com/gta-6-all-payday-loans-jobs-locations/"
+   },
+   {
+    "title": "Pantalla real al 99.7 % (IAMLEGEND091, 1:00)",
+    "url": "https://www.youtube.com/watch?v=SoVYnYStNNo&t=60s"
+   },
+   {
+    "title": "GTA 6 Community Wiki: persianas de seguridad",
+    "url": "https://gta6communitywiki.com/tips/stick-ups"
+   }
+  ]
+ },
+ {
+  "id": "smash-n-grabs",
+  "order": 6,
+  "group": "story",
+  "name": "Smash 'n' Grabs Fully Completed",
+  "spanishName": "Robos simples completados en su totalidad",
+  "texts": [
+   "ROBOS RELÁMPAGO COMPLETADOS AL 100 %",
+   "ROBOS SIMPLES COMPLETADOS EN SU TOTALIDAD",
+   "SMASH 'N' GRABS FULLY COMPLETED"
+  ],
+  "goal": 34.0,
+  "total": 35.0,
+  "unit": "tiendas",
+  "weight": 2.0,
+  "weightNote": "2 % según GTABase (desde el 19-nov), GTA Playbook y ProgressBar; Rockstar y PowerPyx no lo publican y la pantalla no lo enseña. Comprobado en conjunto: con estos pesos y avance proporcional, los valores de la captura del 76.5 % suman 76,49. El reparto 45/45/10 por bloques que GTABase dio el 18-nov no cuadra.",
+  "unlocksAt": {
+   "chapter": 2,
+   "mission": "Coffee Break"
+  },
+  "whereShown": "Progress > Stats > General > 100% Completion (solo tras acabar la historia). También: Map > Robberies > Smash 'n' Grabs.",
+  "whatCounts": "Casas de empeños y joyerías. En cada una, vitrinas y caja fuerte de la trastienda. Puedes saltarte una.",
+  "howTo": [
+   "Termina Coffee Break (capítulo 2) para poder robar las casas de empeños.",
+   "Termina Yasmani's Jewelry Jobs (capítulo 3) para poder robar las joyerías.",
+   "En cada tienda, apaga primero la alarma en el panel de seguridad.",
+   "Después vacía las vitrinas y la caja fuerte de la trastienda: hacen falta las dos cosas.",
+   "Completa 34 tiendas entre casas de empeños y joyerías. Puedes saltarte una."
+  ],
+  "tip": "Haz una joyería sin que te detecten y sacas Sneakthief de paso.",
+  "mistakes": [
+   "Romper solo las vitrinas: sin la caja fuerte puede no contar.",
+   "Romper cristal con la alarma puesta."
+  ],
+  "mapKinds": [
+   "smash"
+  ],
+  "countingKinds": [
+   "smash"
+  ],
+  "trophies": [
+   "sneakthief",
+   "retail-therapy"
+  ],
+  "minutes": null,
+  "verification": "confirmed",
+  "doubts": [],
+  "sources": [
+   {
+    "title": "Pantalla real a medias, 76.5 % (vídeo de NorZZa, 5:40)",
+    "url": "https://www.youtube.com/watch?v=DAufAzv0mXQ&t=340s"
+   },
+   {
+    "title": "Pantalla real al 100 % en inglés (The Commissioner of Games, 0:45)",
+    "url": "https://www.youtube.com/watch?v=Jkgq6MUNx6A&t=45s"
+   },
+   {
+    "title": "Pantalla real en español de Latinoamérica (Pipiolovick, 12:10)",
+    "url": "https://www.youtube.com/watch?v=AnZNP_e2Hjg&t=730s"
+   },
+   {
+    "title": "Pantalla real en español de España, filas 1-10 (GPAP360, 0:59)",
+    "url": "https://www.youtube.com/watch?v=PZgfPDbCVe8&t=59s"
+   },
+   {
+    "title": "Vandal: cómo conseguir el 100 %, con los nombres del juego en español",
+    "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/como-conseguir-el-100"
+   },
+   {
+    "title": "PowerPyx: lista y guía del 100 %",
+    "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+   },
+   {
+    "title": "GTA Playbook: checklist con pesos",
+    "url": "https://gtaplaybook.com/gta6/checklist/"
+   },
+   {
+    "title": "GTABase: guía del 100 % con pesos",
+    "url": "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+   },
+   {
+    "title": "PowerPyx: 35 Smash 'n' Grabs",
+    "url": "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
+   }
+  ]
+ },
+ {
+  "id": "stick-ups",
+  "order": 7,
+  "group": "story",
+  "name": "Stick Ups Fully Completed",
+  "spanishName": "Robos a mano armada completados en su totalidad",
+  "texts": [
+   "ATRACOS COMPLETADOS AL 100 %",
+   "ROBOS A MANO ARMADA COMPLETADOS EN SU TOTALIDAD",
+   "STICK UPS FULLY COMPLETED"
+  ],
+  "goal": 50.0,
+  "total": 91.0,
+  "unit": "tiendas",
+  "weight": 2.0,
+  "weightNote": "2 % según GTABase (desde el 19-nov), GTA Playbook y ProgressBar; Rockstar y PowerPyx no lo publican y la pantalla no lo enseña. Comprobado en conjunto: con estos pesos y avance proporcional, los valores de la captura del 76.5 % suman 76,49. El reparto 45/45/10 por bloques que GTABase dio el 18-nov no cuadra.",
+  "unlocksAt": null,
+  "whereShown": "Progress > Stats > General > 100% Completion (solo tras acabar la historia). También: Map > Robberies > Stick Ups.",
+  "whatCounts": "Atracos a tiendas pequeñas distintas: supermercados, comida rápida y licorerías. Repetir la misma no suma.",
+  "howTo": [
+   "Elige en el mapa una tienda de la lista Stick Ups que no hayas atracado: supermercado, comida rápida o licorería.",
+   "Vacía todas las cajas registradoras de la tienda y, si hay caja fuerte detrás, también.",
+   "Si hay cámaras, borra la grabación. Después aléjate de la tienda: el contador sube al irte.",
+   "Atraca 50 tiendas distintas. Repetir la misma no suma."
+  ],
+  "tip": "Ve comprobando la cifra tras cada atraco y haz alguno de más.",
+  "mistakes": [
+   "Contar joyerías, empeños o bancos: van en otras líneas.",
+   "Repetir tienda."
+  ],
+  "mapKinds": [
+   "store"
+  ],
+  "countingKinds": [
+   "store"
+  ],
+  "trophies": [
+   "retail-therapy"
+  ],
+  "minutes": null,
+  "verification": "confirmed",
+  "doubts": [
+   "El mapa del juego sigue 91 tiendas y las guías listan 107 (72 supermercados, 21 de comida rápida y 14 licorerías): nadie sabe cuáles 16 no cuentan.",
+   "Nuestro mapa tiene 87 en este tipo, solo supermercados y licorerías. Los de comida rápida también valen, pero están en el tipo de comida.",
+   "Jugadores dicen que a veces hay que dejar la tienda del todo limpia (cajas, caja fuerte, cámaras y alarma) para que sume. Sin confirmar.",
+   "IGN llegó a pedir 100; la pantalla del juego dice 50."
+  ],
+  "sources": [
+   {
+    "title": "Pantalla real a medias, 76.5 % (vídeo de NorZZa, 5:40)",
+    "url": "https://www.youtube.com/watch?v=DAufAzv0mXQ&t=340s"
+   },
+   {
+    "title": "Pantalla real al 100 % en inglés (The Commissioner of Games, 0:45)",
+    "url": "https://www.youtube.com/watch?v=Jkgq6MUNx6A&t=45s"
+   },
+   {
+    "title": "Pantalla real en español de Latinoamérica (Pipiolovick, 12:10)",
+    "url": "https://www.youtube.com/watch?v=AnZNP_e2Hjg&t=730s"
+   },
+   {
+    "title": "Pantalla real en español de España, filas 1-10 (GPAP360, 0:59)",
+    "url": "https://www.youtube.com/watch?v=PZgfPDbCVe8&t=59s"
+   },
+   {
+    "title": "Vandal: cómo conseguir el 100 %, con los nombres del juego en español",
+    "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/como-conseguir-el-100"
+   },
+   {
+    "title": "PowerPyx: lista y guía del 100 %",
+    "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+   },
+   {
+    "title": "GTA Playbook: checklist con pesos",
+    "url": "https://gtaplaybook.com/gta6/checklist/"
+   },
+   {
+    "title": "GTABase: guía del 100 % con pesos",
+    "url": "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+   },
+   {
+    "title": "ViceTally: el problema de 91 contra 107 tiendas",
+    "url": "https://vicetally.com/completion/gta-6-stick-ups/"
+   },
+   {
+    "title": "GTA 6 Community Wiki: atracos que no cuentan",
+    "url": "https://gta6communitywiki.com/tips/stick-ups"
+   }
+  ]
+ },
+ {
+  "id": "narcotics-fenced",
+  "order": 8,
+  "group": "story",
+  "name": "Narcotics Fenced",
+  "spanishName": "Narcóticos vendidos a peristas",
+  "texts": [
+   "NARCOTICS FENCED",
+   "NARCÓTICOS VENDIDOS",
+   "NARCÓTICOS VENDIDOS A PERISTAS"
+  ],
+  "goal": 100000.0,
+  "total": null,
+  "unit": "$",
+  "weight": 2.0,
+  "weightNote": "2 % según GTABase (desde el 19-nov), GTA Playbook y ProgressBar; Rockstar y PowerPyx no lo publican y la pantalla no lo enseña. Comprobado en conjunto: con estos pesos y avance proporcional, los valores de la captura del 76.5 % suman 76,49. El reparto 45/45/10 por bloques que GTABase dio el 18-nov no cuadra.",
+  "unlocksAt": null,
+  "whereShown": "Progress > Stats > General > 100% Completion (solo tras acabar la historia). También, desde el principio: Progress > Stats > General > Earnings.",
+  "whatCounts": "El dinero que cobras al vender droga robada a un perista.",
+  "howTo": [
+   "Consigue droga en las operaciones de bandas y en los flamencos de cocaína.",
+   "Vende la droga a un perista hasta cobrar 100 000 $ en total. Tyrone es el que mejor la paga."
+  ],
+  "tip": "Sale solo al limpiar las 39 operaciones.",
+  "mistakes": [
+   "Perder la bolsa por morir o ser detenido antes de vender."
+  ],
+  "mapKinds": [
+   "gang",
+   "flamingo",
+   "fence"
+  ],
+  "countingKinds": [],
+  "trophies": [],
+  "minutes": null,
+  "verification": "confirmed",
+  "doubts": [],
+  "sources": [
+   {
+    "title": "Pantalla real a medias, 76.5 % (vídeo de NorZZa, 5:40)",
+    "url": "https://www.youtube.com/watch?v=DAufAzv0mXQ&t=340s"
+   },
+   {
+    "title": "Pantalla real al 100 % en inglés (The Commissioner of Games, 0:45)",
+    "url": "https://www.youtube.com/watch?v=Jkgq6MUNx6A&t=45s"
+   },
+   {
+    "title": "Pantalla real en español de Latinoamérica (Pipiolovick, 12:10)",
+    "url": "https://www.youtube.com/watch?v=AnZNP_e2Hjg&t=730s"
+   },
+   {
+    "title": "Pantalla real en español de España, filas 1-10 (GPAP360, 0:59)",
+    "url": "https://www.youtube.com/watch?v=PZgfPDbCVe8&t=59s"
+   },
+   {
+    "title": "Vandal: cómo conseguir el 100 %, con los nombres del juego en español",
+    "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/como-conseguir-el-100"
+   },
+   {
+    "title": "PowerPyx: lista y guía del 100 %",
+    "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+   },
+   {
+    "title": "GTA Playbook: checklist con pesos",
+    "url": "https://gtaplaybook.com/gta6/checklist/"
+   },
+   {
+    "title": "GTABase: guía del 100 % con pesos",
+    "url": "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+   },
+   {
+    "title": "PowerPyx: peristas",
+    "url": "https://www.powerpyx.com/gta-6-all-fence-locations-how-to-fence-stolen-goods/"
+   },
+   {
+    "title": "Pantalla Estadísticas > Ganancias en el juego (TheAtalayonHack, 0:51)",
+    "url": "https://www.youtube.com/watch?v=JVvODj45ysE&t=51s"
+   }
+  ]
+ },
+ {
+  "id": "jewelry-fenced",
+  "order": 9,
+  "group": "story",
+  "name": "Jewelry Fenced",
+  "spanishName": "Joyas vendidas a peristas",
+  "texts": [
+   "JEWELRY FENCED",
+   "JOYAS VENDIDAS",
+   "JOYAS VENDIDAS A PERISTAS"
+  ],
+  "goal": 100000.0,
+  "total": null,
+  "unit": "$",
+  "weight": 2.0,
+  "weightNote": "2 % según GTABase (desde el 19-nov), GTA Playbook y ProgressBar; Rockstar y PowerPyx no lo publican y la pantalla no lo enseña. Comprobado en conjunto: con estos pesos y avance proporcional, los valores de la captura del 76.5 % suman 76,49. El reparto 45/45/10 por bloques que GTABase dio el 18-nov no cuadra.",
+  "unlocksAt": {
+   "chapter": 3,
+   "mission": "Yasmani's Jewelry Jobs"
+  },
+  "whereShown": "Progress > Stats > General > 100% Completion (solo tras acabar la historia). También, desde el principio: Progress > Stats > General > Earnings.",
+  "whatCounts": "El dinero que cobras al vender joyas robadas a un perista.",
+  "howTo": [
+   "Roba joyas en las joyerías.",
+   "Vende las joyas a un perista hasta cobrar 100 000 $ en total. Yasmani es el que mejor las paga."
+  ],
+  "tip": "Las joyerías que pide la línea de Smash 'n' Grabs te llevan hasta aquí.",
+  "mistakes": [],
+  "mapKinds": [
+   "smash",
+   "fence"
+  ],
+  "countingKinds": [],
+  "trophies": [
+   "sneakthief"
+  ],
+  "minutes": null,
+  "verification": "confirmed",
+  "doubts": [],
+  "sources": [
+   {
+    "title": "Pantalla real a medias, 76.5 % (vídeo de NorZZa, 5:40)",
+    "url": "https://www.youtube.com/watch?v=DAufAzv0mXQ&t=340s"
+   },
+   {
+    "title": "Pantalla real al 100 % en inglés (The Commissioner of Games, 0:45)",
+    "url": "https://www.youtube.com/watch?v=Jkgq6MUNx6A&t=45s"
+   },
+   {
+    "title": "Pantalla real en español de Latinoamérica (Pipiolovick, 12:10)",
+    "url": "https://www.youtube.com/watch?v=AnZNP_e2Hjg&t=730s"
+   },
+   {
+    "title": "Pantalla real en español de España, filas 1-10 (GPAP360, 0:59)",
+    "url": "https://www.youtube.com/watch?v=PZgfPDbCVe8&t=59s"
+   },
+   {
+    "title": "Vandal: cómo conseguir el 100 %, con los nombres del juego en español",
+    "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/como-conseguir-el-100"
+   },
+   {
+    "title": "PowerPyx: lista y guía del 100 %",
+    "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+   },
+   {
+    "title": "GTA Playbook: checklist con pesos",
+    "url": "https://gtaplaybook.com/gta6/checklist/"
+   },
+   {
+    "title": "GTABase: guía del 100 % con pesos",
+    "url": "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+   },
+   {
+    "title": "PowerPyx: peristas",
+    "url": "https://www.powerpyx.com/gta-6-all-fence-locations-how-to-fence-stolen-goods/"
+   },
+   {
+    "title": "Pantalla Estadísticas > Ganancias en el juego (TheAtalayonHack, 0:51)",
+    "url": "https://www.youtube.com/watch?v=JVvODj45ysE&t=51s"
+   }
+  ]
+ },
+ {
+  "id": "marked-bills-fenced",
+  "order": 10,
+  "group": "story",
+  "name": "Marked Bills Fenced",
+  "spanishName": "Billetes marcados vendidos a peristas",
+  "texts": [
+   "BILLETES MARCADOS VENDIDOS",
+   "BILLETES MARCADOS VENDIDOS A PERISTAS",
+   "MARKED BILLS FENCED"
+  ],
+  "goal": 250000.0,
+  "total": null,
+  "unit": "$",
+  "weight": 2.0,
+  "weightNote": "2 % según GTABase (desde el 19-nov), GTA Playbook y ProgressBar; Rockstar y PowerPyx no lo publican y la pantalla no lo enseña. Comprobado en conjunto: con estos pesos y avance proporcional, los valores de la captura del 76.5 % suman 76,49. El reparto 45/45/10 por bloques que GTABase dio el 18-nov no cuadra.",
+  "unlocksAt": {
+   "chapter": 3,
+   "mission": "Credit Check"
+  },
+  "whereShown": "Progress > Stats > General > 100% Completion (solo tras acabar la historia). También, desde el principio: Progress > Stats > General > Earnings.",
+  "whatCounts": "El dinero que cobras al vender billetes marcados de bancos y Payday Loans.",
+  "howTo": [
+   "Juega la misión Credit Check: te da el Dye Pack Jammer, que hace falta para vender billetes marcados.",
+   "Consigue billetes marcados robando bancos, locales de Payday Loans y cámaras acorazadas.",
+   "Vende los billetes marcados a Yasmani hasta cobrar 250 000 $ en total."
+  ],
+  "tip": "Según el banco, un golpe con cámara deja entre 65 000 y 205 000 $: con dos o tres de los grandes llegas.",
+  "mistakes": [],
+  "mapKinds": [
+   "bank",
+   "payday",
+   "fence"
+  ],
+  "countingKinds": [],
+  "trophies": [
+   "dime-on-the-dollar"
+  ],
+  "minutes": null,
+  "verification": "confirmed",
+  "doubts": [
+   "Alguna guía pide 100 000 $; la pantalla del juego dice 250 000 $.",
+   "La cifra por banco es la que marca el mapa e incluye más que la cámara, según Output Lag."
+  ],
+  "sources": [
+   {
+    "title": "Pantalla real a medias, 76.5 % (vídeo de NorZZa, 5:40)",
+    "url": "https://www.youtube.com/watch?v=DAufAzv0mXQ&t=340s"
+   },
+   {
+    "title": "Pantalla real al 100 % en inglés (The Commissioner of Games, 0:45)",
+    "url": "https://www.youtube.com/watch?v=Jkgq6MUNx6A&t=45s"
+   },
+   {
+    "title": "Pantalla real en español de Latinoamérica (Pipiolovick, 12:10)",
+    "url": "https://www.youtube.com/watch?v=AnZNP_e2Hjg&t=730s"
+   },
+   {
+    "title": "Pantalla real en español de España, filas 1-10 (GPAP360, 0:59)",
+    "url": "https://www.youtube.com/watch?v=PZgfPDbCVe8&t=59s"
+   },
+   {
+    "title": "Vandal: cómo conseguir el 100 %, con los nombres del juego en español",
+    "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/como-conseguir-el-100"
+   },
+   {
+    "title": "PowerPyx: lista y guía del 100 %",
+    "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+   },
+   {
+    "title": "GTA Playbook: checklist con pesos",
+    "url": "https://gtaplaybook.com/gta6/checklist/"
+   },
+   {
+    "title": "GTABase: guía del 100 % con pesos",
+    "url": "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+   },
+   {
+    "title": "PowerPyx: peristas",
+    "url": "https://www.powerpyx.com/gta-6-all-fence-locations-how-to-fence-stolen-goods/"
+   },
+   {
+    "title": "PowerPyx: 22 bancos",
+    "url": "https://www.powerpyx.com/gta-6-all-bank-jobs-locations-bank-vaults/"
+   },
+   {
+    "title": "Output Lag: cámaras acorazadas",
+    "url": "https://outputlag.com/guides/gta-6-bank-vaults/"
+   }
+  ]
+ },
+ {
+  "id": "vaults",
+  "order": 11,
+  "group": "story",
+  "name": "Vaults Hit",
+  "spanishName": "Bóvedas asaltadas",
+  "texts": [
+   "BÓVEDAS ASALTADAS",
+   "CÁMARAS ACORAZADAS FORZADAS",
+   "VAULTS HIT"
+  ],
+  "goal": 8.0,
+  "total": 8.0,
+  "unit": "cámaras",
+  "weight": 2.0,
+  "weightNote": "2 % según GTABase (desde el 19-nov), GTA Playbook y ProgressBar; Rockstar y PowerPyx no lo publican y la pantalla no lo enseña. Comprobado en conjunto: con estos pesos y avance proporcional, los valores de la captura del 76.5 % suman 76,49. El reparto 45/45/10 por bloques que GTABase dio el 18-nov no cuadra.",
+  "unlocksAt": {
+   "chapter": 4,
+   "mission": "That's Where The Money Is…"
+  },
+  "whereShown": "Progress > Stats > General > 100% Completion (solo tras acabar la historia). También: Map > Robberies > Bank Jobs, en los ocho bancos grandes.",
+  "whatCounts": "Vaciar la cámara acorazada de los 8 bancos grandes. El mismo golpe suma en la línea de bancos.",
+  "howTo": [
+   "Juega That's Where The Money Is…, al final del capítulo 4. La cámara acorazada de esa misión ya es la primera de las 8.",
+   "Sigue de lejos a un furgón blindado hasta que pare en un banco grande que te falte.",
+   "Entra en el banco cuando el guardia abra la cámara acorazada, llena las bolsas y escapa de las 4 estrellas.",
+   "Roba así la cámara acorazada de los 8 bancos grandes."
+  ],
+  "tip": "Yasmani vende chivatazos de furgones por 10 000 $ si ya hiciste sus encargos. Lleva a tu pareja y pásale una bolsa.",
+  "mistakes": [
+   "Ir sin plan de huida: siempre son 4 estrellas.",
+   "Pegarte al furgón: si te ve, no para en el banco."
+  ],
+  "mapKinds": [
+   "bank"
+  ],
+  "countingKinds": [],
+  "trophies": [
+   "maximum-withdrawal",
+   "hot-together",
+   "a-classic-blitz-play"
+  ],
+  "minutes": null,
+  "verification": "confirmed",
+  "doubts": [
+   "Hay quien no consigue que el furgón pare. Sin parche hasta la 1.003.001: cierra el juego del todo y carga una partida anterior a la misión (GTA Playbook)."
+  ],
+  "sources": [
+   {
+    "title": "Pantalla real a medias, 76.5 % (vídeo de NorZZa, 5:40)",
+    "url": "https://www.youtube.com/watch?v=DAufAzv0mXQ&t=340s"
+   },
+   {
+    "title": "Pantalla real al 100 % en inglés (The Commissioner of Games, 0:45)",
+    "url": "https://www.youtube.com/watch?v=Jkgq6MUNx6A&t=45s"
+   },
+   {
+    "title": "Pantalla real en español de Latinoamérica (Pipiolovick, 12:10)",
+    "url": "https://www.youtube.com/watch?v=AnZNP_e2Hjg&t=730s"
+   },
+   {
+    "title": "Vandal: cómo conseguir el 100 %, con los nombres del juego en español",
+    "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/como-conseguir-el-100"
+   },
+   {
+    "title": "PowerPyx: lista y guía del 100 %",
+    "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+   },
+   {
+    "title": "GTA Playbook: checklist con pesos",
+    "url": "https://gtaplaybook.com/gta6/checklist/"
+   },
+   {
+    "title": "GTABase: guía del 100 % con pesos",
+    "url": "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+   },
+   {
+    "title": "PowerPyx: 22 bancos",
+    "url": "https://www.powerpyx.com/gta-6-all-bank-jobs-locations-bank-vaults/"
+   },
+   {
+    "title": "GTA Playbook: cómo se abren las cámaras",
+    "url": "https://gtaplaybook.com/gta6/answers/bank-vaults/"
+   }
+  ]
+ },
+ {
+  "id": "vehicles-fenced",
+  "order": 12,
+  "group": "story",
+  "name": "Vehicles Fenced",
+  "spanishName": "Vehículos vendidos a peristas",
+  "texts": [
+   "VEHICLES FENCED",
+   "VEHÍCULOS VENDIDOS",
+   "VEHÍCULOS VENDIDOS A PERISTAS"
+  ],
+  "goal": 200000.0,
+  "total": null,
+  "unit": "$",
+  "weight": 2.0,
+  "weightNote": "2 % según GTABase (desde el 19-nov), GTA Playbook y ProgressBar; Rockstar y PowerPyx no lo publican y la pantalla no lo enseña. Comprobado en conjunto: con estos pesos y avance proporcional, los valores de la captura del 76.5 % suman 76,49. El reparto 45/45/10 por bloques que GTABase dio el 18-nov no cuadra.",
+  "unlocksAt": {
+   "chapter": 2,
+   "mission": "Moses"
+  },
+  "whereShown": "Progress > Stats > General > 100% Completion (solo tras acabar la historia). También, desde el principio: Progress > Stats > General > Earnings.",
+  "whatCounts": "El dinero que cobras por vender vehículos robados a Moses, a Randy o en un Pay 'n' Spray.",
+  "howTo": [
+   "Desde el capítulo 2, vende a Moses vehículos robados sin localizador.",
+   "Desde el capítulo 3, vende los que llevan localizador normal en cualquier Pay 'n' Spray.",
+   "Entrega a Randy los vehículos de su Wish List: paga 35 000 $ o más por los deportivos en buen estado.",
+   "Vende vehículos robados hasta cobrar 200 000 $ en total."
+  ],
+  "tip": "Con la lista de Randy llegas de sobra. Si buscas el desafío Carjacking Pro, guárdate varios para el mismo día.",
+  "mistakes": [
+   "Entregarlos golpeados: pagan menos."
+  ],
+  "mapKinds": [
+   "fence"
+  ],
+  "countingKinds": [],
+  "trophies": [
+   "supply-demand"
+  ],
+  "minutes": null,
+  "verification": "confirmed",
+  "doubts": [],
+  "sources": [
+   {
+    "title": "Pantalla real a medias, 76.5 % (vídeo de NorZZa, 5:40)",
+    "url": "https://www.youtube.com/watch?v=DAufAzv0mXQ&t=340s"
+   },
+   {
+    "title": "Pantalla real al 100 % en inglés (The Commissioner of Games, 0:45)",
+    "url": "https://www.youtube.com/watch?v=Jkgq6MUNx6A&t=45s"
+   },
+   {
+    "title": "Pantalla real en español de Latinoamérica (Pipiolovick, 12:10)",
+    "url": "https://www.youtube.com/watch?v=AnZNP_e2Hjg&t=730s"
+   },
+   {
+    "title": "Vandal: cómo conseguir el 100 %, con los nombres del juego en español",
+    "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/como-conseguir-el-100"
+   },
+   {
+    "title": "PowerPyx: lista y guía del 100 %",
+    "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+   },
+   {
+    "title": "GTA Playbook: checklist con pesos",
+    "url": "https://gtaplaybook.com/gta6/checklist/"
+   },
+   {
+    "title": "GTABase: guía del 100 % con pesos",
+    "url": "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+   },
+   {
+    "title": "PowerPyx: peristas",
+    "url": "https://www.powerpyx.com/gta-6-all-fence-locations-how-to-fence-stolen-goods/"
+   },
+   {
+    "title": "Pantalla Estadísticas > Ganancias en el juego (TheAtalayonHack, 0:51)",
+    "url": "https://www.youtube.com/watch?v=JVvODj45ysE&t=51s"
+   }
+  ]
+ },
+ {
+  "id": "kenton-sets",
+  "order": 13,
+  "group": "exploration",
+  "name": "Kenton Sets Completed",
+  "spanishName": "Solicitudes de Kenton completadas",
+  "texts": [
+   "ENCARGOS DE KENTON CUMPLIDOS",
+   "KENTON SETS COMPLETED",
+   "SOLICITUDES DE KENTON COMPLETADAS"
+  ],
+  "goal": 5.0,
+  "total": 7.0,
+  "unit": "pecios",
+  "weight": 1.0,
+  "weightNote": "1 % según GTABase (desde el 19-nov), GTA Playbook y ProgressBar; Rockstar y PowerPyx no lo publican y la pantalla no lo enseña. Comprobado en conjunto: con estos pesos y avance proporcional, los valores de la captura del 76.5 % suman 76,49. El reparto 45/45/10 por bloques que GTABase dio el 18-nov no cuadra.",
+  "unlocksAt": {
+   "chapter": 1,
+   "mission": "Island Dreams"
+  },
+  "whereShown": "Progress > Stats > General > 100% Completion (solo tras acabar la historia). También: Progress > Contacts > Kenton Rees y Progress > Collections > Exploration.",
+  "whatCounts": "Recoger todos los tesoros de un pecio marcado por Kenton. Cinco de los siete.",
+  "howTo": [
+   "Termina la misión Island Dreams: Kenton te marca tres pecios en el mapa con cofres morados.",
+   "Bucea en cada pecio marcado y recoge todos sus tesoros con el detector de metales.",
+   "Cuando Kenton te escriba, vuelve a por el resto de los pecios: los marca a partir del capítulo 3.",
+   "Vacía 5 de los 7 pecios de Kenton."
+  ],
+  "tip": "Haz los siete: los necesitas de todos modos como hallazgos submarinos.",
+  "mistakes": [
+   "Creer que el pecio de la propia misión cuenta: no es uno de los siete.",
+   "Pensar que se pierde: Kenton se va tras el capítulo 1 y vuelve."
+  ],
+  "mapKinds": [
+   "underwater",
+   "treasure"
+  ],
+  "countingKinds": [],
+  "trophies": [
+   "this-was-no-boat-accident"
+  ],
+  "minutes": null,
+  "verification": "confirmed",
+  "doubts": [],
+  "sources": [
+   {
+    "title": "Pantalla real a medias, 76.5 % (vídeo de NorZZa, 5:40)",
+    "url": "https://www.youtube.com/watch?v=DAufAzv0mXQ&t=340s"
+   },
+   {
+    "title": "Pantalla real al 100 % en inglés (The Commissioner of Games, 0:45)",
+    "url": "https://www.youtube.com/watch?v=Jkgq6MUNx6A&t=45s"
+   },
+   {
+    "title": "Pantalla real en español de Latinoamérica (Pipiolovick, 12:10)",
+    "url": "https://www.youtube.com/watch?v=AnZNP_e2Hjg&t=730s"
+   },
+   {
+    "title": "Vandal: cómo conseguir el 100 %, con los nombres del juego en español",
+    "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/como-conseguir-el-100"
+   },
+   {
+    "title": "PowerPyx: lista y guía del 100 %",
+    "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+   },
+   {
+    "title": "GTA Playbook: checklist con pesos",
+    "url": "https://gtaplaybook.com/gta6/checklist/"
+   },
+   {
+    "title": "GTABase: guía del 100 % con pesos",
+    "url": "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+   },
+   {
+    "title": "PowerPyx: sets de Kenton",
+    "url": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+   }
+  ]
+ },
+ {
+  "id": "card-sets",
+  "order": 14,
+  "group": "exploration",
+  "name": "Collectible Card Sets Found",
+  "spanishName": "Conjuntos de tarjetas coleccionables encontrados",
+  "texts": [
+   "COLLECTIBLE CARD SETS FOUND",
+   "CONJUNTOS DE CROMOS COLECCIONABLES ENCONTRADOS",
+   "CONJUNTOS DE TARJETAS COLECCIONABLES ENCONTRADOS"
+  ],
+  "goal": 15.0,
+  "total": 18.0,
+  "unit": "conjuntos",
+  "weight": 1.0,
+  "weightNote": "1 % según GTABase (desde el 19-nov), GTA Playbook y ProgressBar; Rockstar y PowerPyx no lo publican y la pantalla no lo enseña. Comprobado en conjunto: con estos pesos y avance proporcional, los valores de la captura del 76.5 % suman 76,49. El reparto 45/45/10 por bloques que GTABase dio el 18-nov no cuadra.",
+  "unlocksAt": null,
+  "whereShown": "Progress > Stats > General > 100% Completion (solo tras acabar la historia). También: Progress > Collections > Collectible Cards.",
+  "whatCounts": "Conjuntos enteros. Hay 480 cartas; cada color de una carta cuenta como distinta.",
+  "howTo": [
+   "Empieza por los conjuntos de cartas más pequeños: Backyard Wrestling y Delights Dancers.",
+   "Completa 15 conjuntos. Sáltate tres de los de 36 cartas: los otros quince suman 372 cartas."
+  ],
+  "tip": "Vender una carta no te la quita del conjunto.",
+  "mistakes": [
+   "Contar cartas en vez de conjuntos."
+  ],
+  "mapKinds": [
+   "card"
+  ],
+  "countingKinds": [],
+  "trophies": [
+   "dont-touch-my-deck"
+  ],
+  "minutes": null,
+  "verification": "confirmed",
+  "doubts": [
+   "Nuestro mapa tiene 596 marcas para 480 cartas: muchas salen en varios sitios. Cuenta cartas, no marcas.",
+   "En la captura del 76.5 % esta línea estaba a cero: su peso sale de lo publicado, no de esa medida."
+  ],
+  "sources": [
+   {
+    "title": "Pantalla real a medias, 76.5 % (vídeo de NorZZa, 5:40)",
+    "url": "https://www.youtube.com/watch?v=DAufAzv0mXQ&t=340s"
+   },
+   {
+    "title": "Pantalla real al 100 % en inglés (The Commissioner of Games, 0:45)",
+    "url": "https://www.youtube.com/watch?v=Jkgq6MUNx6A&t=45s"
+   },
+   {
+    "title": "Pantalla real en español de Latinoamérica (Pipiolovick, 12:10)",
+    "url": "https://www.youtube.com/watch?v=AnZNP_e2Hjg&t=730s"
+   },
+   {
+    "title": "Vandal: cómo conseguir el 100 %, con los nombres del juego en español",
+    "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/como-conseguir-el-100"
+   },
+   {
+    "title": "PowerPyx: lista y guía del 100 %",
+    "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+   },
+   {
+    "title": "GTA Playbook: checklist con pesos",
+    "url": "https://gtaplaybook.com/gta6/checklist/"
+   },
+   {
+    "title": "GTABase: guía del 100 % con pesos",
+    "url": "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+   },
+   {
+    "title": "Pantalla real al 99.7 % (IAMLEGEND091, 1:00)",
+    "url": "https://www.youtube.com/watch?v=SoVYnYStNNo&t=60s"
+   }
+  ]
+ },
+ {
+  "id": "waink-locations",
+  "order": 15,
+  "group": "exploration",
+  "name": "WAiNK Locations Scanned",
+  "spanishName": "Ubicaciones de WAiNK escaneadas",
+  "texts": [
+   "UBICACIONES DE WAiNK ESCANEADAS",
+   "WAiNK LOCATIONS SCANNED"
+  ],
+  "goal": 100.0,
+  "total": 108.0,
+  "unit": "escaneos",
+  "weight": 1.0,
+  "weightNote": "1 % según GTABase (desde el 19-nov), GTA Playbook y ProgressBar; Rockstar y PowerPyx no lo publican y la pantalla no lo enseña. Comprobado en conjunto: con estos pesos y avance proporcional, los valores de la captura del 76.5 % suman 76,49. El reparto 45/45/10 por bloques que GTABase dio el 18-nov no cuadra.",
+  "unlocksAt": null,
+  "whereShown": "Progress > Stats > General > 100% Completion (solo tras acabar la historia). También: Progress > Collections > WAiNK Locations, con un contador por tipo.",
+  "whatCounts": "31 lugares emblemáticos, 35 curiosidades, 23 esculturas, 4 vallas de Peewees y 15 marcas No Flusher.",
+  "howTo": [
+   "Ve a pie cerca de lugares emblemáticos, curiosidades, esculturas, vallas de Peewees y marcas No Flusher: el mando vibra y sale un aviso cuando hay uno cerca.",
+   "Abre WAiNK con {dpad-up} y escanea el lugar con {R1}.",
+   "Escanea 100 lugares. Las marcas No Flusher solo se pueden escanear cuando Cal escribe sobre los símbolos de las alcantarillas, a partir del capítulo 3."
+  ],
+  "tip": "Ve por tipos: el contador de cada uno te dice dónde te falta.",
+  "mistakes": [
+   "Dejar las marcas No Flusher: sin ellas te quedas en 93. No se pueden escanear hasta que Cal escribe sobre los símbolos de las alcantarillas, a partir del capítulo 3.",
+   "Contar los 1010 Murals o el arte de AHOL: van aparte."
+  ],
+  "mapKinds": [
+   "waink"
+  ],
+  "countingKinds": [
+   "waink"
+  ],
+  "trophies": [
+   "you-wainker"
+  ],
+  "minutes": null,
+  "verification": "confirmed",
+  "doubts": [
+   "Nuestro mapa trae 127 marcas de este tipo. Sobran 21 (códigos QR, folletos y pintadas sueltas) y 2 marcas No Flusher están en otro tipo. La lista exacta de 108 está en la guía de You WAiNKer!"
+  ],
+  "sources": [
+   {
+    "title": "Pantalla real a medias, 76.5 % (vídeo de NorZZa, 5:40)",
+    "url": "https://www.youtube.com/watch?v=DAufAzv0mXQ&t=340s"
+   },
+   {
+    "title": "Pantalla real al 100 % en inglés (The Commissioner of Games, 0:45)",
+    "url": "https://www.youtube.com/watch?v=Jkgq6MUNx6A&t=45s"
+   },
+   {
+    "title": "Pantalla real en español de Latinoamérica (Pipiolovick, 12:10)",
+    "url": "https://www.youtube.com/watch?v=AnZNP_e2Hjg&t=730s"
+   },
+   {
+    "title": "Vandal: cómo conseguir el 100 %, con los nombres del juego en español",
+    "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/como-conseguir-el-100"
+   },
+   {
+    "title": "PowerPyx: lista y guía del 100 %",
+    "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+   },
+   {
+    "title": "GTA Playbook: checklist con pesos",
+    "url": "https://gtaplaybook.com/gta6/checklist/"
+   },
+   {
+    "title": "GTABase: guía del 100 % con pesos",
+    "url": "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+   },
+   {
+    "title": "GTA Playbook: ubicaciones de WAiNK",
+    "url": "https://gtaplaybook.com/gta6/answers/waink-locations/"
+   },
+   {
+    "title": "Contador de WAiNK por tipo (GPAP360, 0:50)",
+    "url": "https://www.youtube.com/watch?v=JVhSBpQoWJ8&t=50s"
+   },
+   {
+    "title": "GTA Playbook: marcas No Flusher",
+    "url": "https://gtaplaybook.com/gta6/answers/no-flusher/"
+   }
+  ]
+ },
+ {
+  "id": "underwater-discoveries",
+  "order": 16,
+  "group": "exploration",
+  "name": "Underwater Discoveries Found",
+  "spanishName": "Hallazgos submarinos encontrados",
+  "texts": [
+   "DESCUBRIMIENTOS SUBMARINOS ENCONTRADOS",
+   "HALLAZGOS SUBMARINOS ENCONTRADOS",
+   "UNDERWATER DISCOVERIES FOUND"
+  ],
+  "goal": 33.0,
+  "total": 33.0,
+  "unit": "hallazgos",
+  "weight": 1.0,
+  "weightNote": "1 % según GTABase (desde el 19-nov), GTA Playbook y ProgressBar; Rockstar y PowerPyx no lo publican y la pantalla no lo enseña. Comprobado en conjunto: con estos pesos y avance proporcional, los valores de la captura del 76.5 % suman 76,49. El reparto 45/45/10 por bloques que GTABase dio el 18-nov no cuadra.",
+  "unlocksAt": null,
+  "whereShown": "Progress > Stats > General > 100% Completion (solo tras acabar la historia). También: Progress > Collections > Exploration > Underwater Discoveries y Map > Exploration.",
+  "whatCounts": "Llegar a los 33 pecios y restos del fondo. Basta con visitarlos; el tesoro es para otras líneas.",
+  "howTo": [
+   "Consigue equipo de buceo: algunos barcos lo llevan en la parte de atrás.",
+   "Ve en barco hasta un pecio o resto hundido y baja hasta que salga el aviso de hallazgo.",
+   "Visita los 33 hallazgos del fondo. Deja para el final los 11 que están en agujeros profundos."
+  ],
+  "tip": "De paso recoge doblones: el desafío Underwater Treasures pide 85.",
+  "mistakes": [],
+  "mapKinds": [
+   "underwater"
+  ],
+  "countingKinds": [
+   "underwater"
+  ],
+  "trophies": [
+   "this-was-no-boat-accident"
+  ],
+  "minutes": null,
+  "verification": "confirmed",
+  "doubts": [],
+  "sources": [
+   {
+    "title": "Pantalla real a medias, 76.5 % (vídeo de NorZZa, 5:40)",
+    "url": "https://www.youtube.com/watch?v=DAufAzv0mXQ&t=340s"
+   },
+   {
+    "title": "Pantalla real al 100 % en inglés (The Commissioner of Games, 0:45)",
+    "url": "https://www.youtube.com/watch?v=Jkgq6MUNx6A&t=45s"
+   },
+   {
+    "title": "Pantalla real en español de Latinoamérica (Pipiolovick, 12:10)",
+    "url": "https://www.youtube.com/watch?v=AnZNP_e2Hjg&t=730s"
+   },
+   {
+    "title": "Vandal: cómo conseguir el 100 %, con los nombres del juego en español",
+    "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/como-conseguir-el-100"
+   },
+   {
+    "title": "PowerPyx: lista y guía del 100 %",
+    "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+   },
+   {
+    "title": "GTA Playbook: checklist con pesos",
+    "url": "https://gtaplaybook.com/gta6/checklist/"
+   },
+   {
+    "title": "GTABase: guía del 100 % con pesos",
+    "url": "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+   },
+   {
+    "title": "PowerPyx: 33 hallazgos submarinos",
+    "url": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+   }
+  ]
+ },
+ {
+  "id": "magazines",
+  "order": 17,
+  "group": "exploration",
+  "name": "Magazines, Books & Comics Found",
+  "spanishName": "Revistas, libros y cómics",
+  "texts": [
+   "MAGAZINES, BOOKS & COMICS FOUND",
+   "REVISTAS, LIBROS Y CÓMICS",
+   "REVISTAS, LIBROS Y CÓMICS ENCONTRADOS"
+  ],
+  "goal": 30.0,
+  "total": 34.0,
+  "unit": "títulos",
+  "weight": 1.0,
+  "weightNote": "1 % según GTABase (desde el 19-nov), GTA Playbook y ProgressBar; Rockstar y PowerPyx no lo publican y la pantalla no lo enseña. Comprobado en conjunto: con estos pesos y avance proporcional, los valores de la captura del 76.5 % suman 76,49. El reparto 45/45/10 por bloques que GTABase dio el 18-nov no cuadra.",
+  "unlocksAt": null,
+  "whereShown": "Progress > Stats > General > 100% Completion (solo tras acabar la historia). También: Progress > Collections > Exploration, en Magazines, Books & Comics y en Book Swaps.",
+  "whatCounts": "27 títulos distintos para leer más los 7 intercambios de libros.",
+  "howTo": [
+   "Haz los 7 intercambios de libros (Book Swaps): los siete cuentan seguro.",
+   "Lee 23 títulos distintos de revistas, libros o cómics. Casi todos tienen copias en varios sitios, y releer uno no suma."
+  ],
+  "tip": "El juego no dice cuáles llevas leídos: apúntalos aquí.",
+  "mistakes": [
+   "Releer copias del mismo título.",
+   "Confundirlas con las revistas de estilo, que se escanean y van en otra línea."
+  ],
+  "mapKinds": [
+   "magazine",
+   "bookswap"
+  ],
+  "countingKinds": [],
+  "trophies": [],
+  "minutes": null,
+  "verification": "confirmed",
+  "doubts": [
+   "Nuestro mapa tiene 161 marcas de lectura para 27 títulos: casi todas son copias, y 5 son en realidad revistas de estilo. Book Swap son 7; la octava marca (book-swap-010) repite la de Key Lento."
+  ],
+  "sources": [
+   {
+    "title": "Pantalla real a medias, 76.5 % (vídeo de NorZZa, 5:40)",
+    "url": "https://www.youtube.com/watch?v=DAufAzv0mXQ&t=340s"
+   },
+   {
+    "title": "Pantalla real al 100 % en inglés (The Commissioner of Games, 0:45)",
+    "url": "https://www.youtube.com/watch?v=Jkgq6MUNx6A&t=45s"
+   },
+   {
+    "title": "Pantalla real en español de Latinoamérica (Pipiolovick, 12:10)",
+    "url": "https://www.youtube.com/watch?v=AnZNP_e2Hjg&t=730s"
+   },
+   {
+    "title": "Vandal: cómo conseguir el 100 %, con los nombres del juego en español",
+    "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/como-conseguir-el-100"
+   },
+   {
+    "title": "PowerPyx: lista y guía del 100 %",
+    "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+   },
+   {
+    "title": "GTA Playbook: checklist con pesos",
+    "url": "https://gtaplaybook.com/gta6/checklist/"
+   },
+   {
+    "title": "GTABase: guía del 100 % con pesos",
+    "url": "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+   },
+   {
+    "title": "PowerPyx: 27 revistas, libros y cómics",
+    "url": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+   }
+  ]
+ },
+ {
+  "id": "meditation-spots",
+  "order": 18,
+  "group": "exploration",
+  "name": "Meditation Spots Completed",
+  "spanishName": "Ubicaciones de meditación completadas",
+  "texts": [
+   "MEDITATION SPOTS COMPLETED",
+   "PUNTOS DE MEDITACIÓN COMPLETADOS",
+   "UBICACIONES DE MEDITACIÓN COMPLETADAS"
+  ],
+  "goal": 15.0,
+  "total": 18.0,
+  "unit": "meditaciones",
+  "weight": 1.0,
+  "weightNote": "1 % según GTABase (desde el 19-nov), GTA Playbook y ProgressBar; Rockstar y PowerPyx no lo publican y la pantalla no lo enseña. Comprobado en conjunto: con estos pesos y avance proporcional, los valores de la captura del 76.5 % suman 76,49. El reparto 45/45/10 por bloques que GTABase dio el 18-nov no cuadra.",
+  "unlocksAt": null,
+  "whereShown": "Progress > Stats > General > 100% Completion (solo tras acabar la historia). También: Progress > Collections > Exploration > Meditations.",
+  "whatCounts": "Cada meditación de cada personaje. Ocho puntos valen dos, el último vale una y la del balcón del capítulo 1, otra.",
+  "howTo": [
+   "Si no ves los iconos de meditación, aprende antes a meditar: con Lucia en el balcón (capítulo 1) o en la misión Learn to Meditate Together (capítulo 2).",
+   "Ve con tu pareja a un punto de meditación.",
+   "Medita con un personaje, cambia al otro y medita también con él: cada punto vale dos.",
+   "Medita en los nueve puntos del mapa con los dos: basta con sumar 15. El de la cima de Mount Kalaga aparece al terminar los demás."
+  ],
+  "tip": "Haz los nueve puntos del mapa con los dos y llegas a 17: basta para el trofeo y además suman como tareas opcionales.",
+  "mistakes": [
+   "Hacer cada punto con un solo personaje: te quedas en la mitad.",
+   "Buscar el último antes de tiempo: el de la cima de Mount Kalaga sale al acabar los demás."
+  ],
+  "mapKinds": [
+   "meditation"
+  ],
+  "countingKinds": [],
+  "trophies": [
+   "positive-mental-attitude"
+  ],
+  "minutes": null,
+  "verification": "confirmed",
+  "doubts": [
+   "Nuestro mapa tiene 11 marcas: los nueve puntos, el balcón del capítulo 1 y la clase alternativa, que solo sale si te saltaste el balcón.",
+   "La del balcón solo se puede hacer en el capítulo 1. No hace falta ni para el 100 % ni para el trofeo (PowerPyx y GTA Playbook)."
+  ],
+  "sources": [
+   {
+    "title": "Pantalla real a medias, 76.5 % (vídeo de NorZZa, 5:40)",
+    "url": "https://www.youtube.com/watch?v=DAufAzv0mXQ&t=340s"
+   },
+   {
+    "title": "Pantalla real al 100 % en inglés (The Commissioner of Games, 0:45)",
+    "url": "https://www.youtube.com/watch?v=Jkgq6MUNx6A&t=45s"
+   },
+   {
+    "title": "Pantalla real en español de Latinoamérica (Pipiolovick, 12:10)",
+    "url": "https://www.youtube.com/watch?v=AnZNP_e2Hjg&t=730s"
+   },
+   {
+    "title": "Vandal: cómo conseguir el 100 %, con los nombres del juego en español",
+    "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/como-conseguir-el-100"
+   },
+   {
+    "title": "PowerPyx: lista y guía del 100 %",
+    "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+   },
+   {
+    "title": "GTA Playbook: checklist con pesos",
+    "url": "https://gtaplaybook.com/gta6/checklist/"
+   },
+   {
+    "title": "GTABase: guía del 100 % con pesos",
+    "url": "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+   },
+   {
+    "title": "PowerPyx: meditaciones",
+    "url": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/"
+   },
+   {
+    "title": "GTA Playbook: meditaciones",
+    "url": "https://gtaplaybook.com/gta6/answers/meditation-spots/"
+   }
+  ]
+ },
+ {
+  "id": "cocaine-flamingos",
+  "order": 19,
+  "group": "exploration",
+  "name": "Cocaine Flamingos Destroyed",
+  "spanishName": "Flamencos de cocaína destruidos",
+  "texts": [
+   "COCAINE FLAMINGOS DESTROYED",
+   "FLAMENCOS CON COCAÍNA DESTRUIDOS",
+   "FLAMENCOS DE COCAÍNA DESTRUIDOS"
+  ],
+  "goal": 100.0,
+  "total": 125.0,
+  "unit": "flamencos",
+  "weight": 1.0,
+  "weightNote": "1 % según GTABase (desde el 19-nov), GTA Playbook y ProgressBar; Rockstar y PowerPyx no lo publican y la pantalla no lo enseña. Comprobado en conjunto: con estos pesos y avance proporcional, los valores de la captura del 76.5 % suman 76,49. El reparto 45/45/10 por bloques que GTABase dio el 18-nov no cuadra.",
+  "unlocksAt": null,
+  "whereShown": "Progress > Stats > General > 100% Completion (solo tras acabar la historia). También: Progress > Collections > Exploration > Cocaine Flamingos, cuando rompas el primero. Ahí cuenta sobre 125.",
+  "whatCounts": "Romper flamencos de jardín de pico blanco y negro. Recoger la droga es opcional.",
+  "howTo": [
+   "Busca flamencos de jardín con el pico blanco y negro. Los de pico amarillo no cuentan.",
+   "Dispara al cuerpo del flamenco para romperlo.",
+   "Rompe 100 flamencos. Opcional: recoge la droga y véndela, porque suma en la línea de narcóticos."
+  ],
+  "tip": "El juego no marca cuáles llevas: apúntalos en el mapa de la app desde el primero.",
+  "mistakes": [
+   "Perder tiempo con los de pico amarillo: son adorno."
+  ],
+  "mapKinds": [
+   "flamingo"
+  ],
+  "countingKinds": [
+   "flamingo"
+  ],
+  "trophies": [],
+  "minutes": null,
+  "verification": "confirmed",
+  "doubts": [
+   "Nuestro mapa tiene 132 marcas y el juego cuenta 125. Cotejadas con GTA Playbook, sobran 7: hidden-package-029, 071, 110 y 155 y cocaine-flamingo-016, 022 y 068."
+  ],
+  "sources": [
+   {
+    "title": "Pantalla real a medias, 76.5 % (vídeo de NorZZa, 5:40)",
+    "url": "https://www.youtube.com/watch?v=DAufAzv0mXQ&t=340s"
+   },
+   {
+    "title": "Pantalla real al 100 % en inglés (The Commissioner of Games, 0:45)",
+    "url": "https://www.youtube.com/watch?v=Jkgq6MUNx6A&t=45s"
+   },
+   {
+    "title": "Pantalla real en español de Latinoamérica (Pipiolovick, 12:10)",
+    "url": "https://www.youtube.com/watch?v=AnZNP_e2Hjg&t=730s"
+   },
+   {
+    "title": "Vandal: cómo conseguir el 100 %, con los nombres del juego en español",
+    "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/como-conseguir-el-100"
+   },
+   {
+    "title": "PowerPyx: lista y guía del 100 %",
+    "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+   },
+   {
+    "title": "GTA Playbook: checklist con pesos",
+    "url": "https://gtaplaybook.com/gta6/checklist/"
+   },
+   {
+    "title": "GTABase: guía del 100 % con pesos",
+    "url": "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+   },
+   {
+    "title": "PowerPyx: 125 flamencos",
+    "url": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Contador de flamencos en el juego (GPAP360, 0:40)",
+    "url": "https://www.youtube.com/watch?v=o12ztwIMpWw&t=40s"
+   }
+  ]
+ },
+ {
+  "id": "unique-playlists",
+  "order": 20,
+  "group": "exploration",
+  "name": "Unique Playlists Completed",
+  "spanishName": "Listas de reproducción únicas completadas",
+  "texts": [
+   "LISTAS DE REPRODUCCIÓN ÚNICAS COMPLETADAS",
+   "UNIQUE PLAYLISTS COMPLETED"
+  ],
+  "goal": 2.0,
+  "total": 2.0,
+  "unit": "listas",
+  "weight": 1.0,
+  "weightNote": "1 % según GTABase (desde el 19-nov), GTA Playbook y ProgressBar; Rockstar y PowerPyx no lo publican y la pantalla no lo enseña. Comprobado en conjunto: con estos pesos y avance proporcional, los valores de la captura del 76.5 % suman 76,49. El reparto 45/45/10 por bloques que GTABase dio el 18-nov no cuadra.",
+  "unlocksAt": null,
+  "whereShown": "Progress > Stats > General > 100% Completion (solo tras acabar la historia). También: Progress > Collections > Exploration > Unique Playlists, cuando encuentres la primera.",
+  "whatCounts": "Escanear los carteles que abren The Sniper of La Perle (cuatro) y The Vault Radio (uno).",
+  "howTo": [
+   "En La Perle, escanea los carteles de Aunt Zola's Soul Food, TWA Ponya Tattoo y Drip Drops.",
+   "En Crosstown, escanea el cartel de la cabina de grabación, en la planta alta de Jack of Hearts. Con los cuatro abres The Sniper of La Perle.",
+   "En Downtown, escanea el cartel rojo de la entrada de The Vault: abre The Vault Radio."
+  ],
+  "tip": "Los cinco están en Vice City: una sola vuelta.",
+  "mistakes": [
+   "Olvidar cuál llevas: el juego no te lo dice."
+  ],
+  "mapKinds": [
+   "playlist"
+  ],
+  "countingKinds": [],
+  "trophies": [],
+  "minutes": null,
+  "verification": "confirmed",
+  "doubts": [
+   "Nuestro mapa tiene 7 marcas para 5 carteles: playlist-005 y playlist-006 repiten The Vault."
+  ],
+  "sources": [
+   {
+    "title": "Pantalla real a medias, 76.5 % (vídeo de NorZZa, 5:40)",
+    "url": "https://www.youtube.com/watch?v=DAufAzv0mXQ&t=340s"
+   },
+   {
+    "title": "Pantalla real al 100 % en inglés (The Commissioner of Games, 0:45)",
+    "url": "https://www.youtube.com/watch?v=Jkgq6MUNx6A&t=45s"
+   },
+   {
+    "title": "Pantalla real en español de Latinoamérica (Pipiolovick, 12:10)",
+    "url": "https://www.youtube.com/watch?v=AnZNP_e2Hjg&t=730s"
+   },
+   {
+    "title": "Vandal: cómo conseguir el 100 %, con los nombres del juego en español",
+    "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/como-conseguir-el-100"
+   },
+   {
+    "title": "PowerPyx: lista y guía del 100 %",
+    "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+   },
+   {
+    "title": "GTA Playbook: checklist con pesos",
+    "url": "https://gtaplaybook.com/gta6/checklist/"
+   },
+   {
+    "title": "GTABase: guía del 100 % con pesos",
+    "url": "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+   },
+   {
+    "title": "PowerPyx: 2 listas únicas",
+    "url": "https://www.powerpyx.com/gta-6-all-unique-playlist-collectible-locations/"
+   }
+  ]
+ },
+ {
+  "id": "discovered-styles",
+  "order": 21,
+  "group": "exploration",
+  "name": "Discovered Styles",
+  "spanishName": "Estilos descubiertos",
+  "texts": [
+   "DISCOVERED STYLES",
+   "ESTILOS DESCUBIERTOS"
+  ],
+  "goal": 70.0,
+  "total": 79.0,
+  "unit": "estilos",
+  "weight": 1.0,
+  "weightNote": "1 % según GTABase (desde el 19-nov), GTA Playbook y ProgressBar; Rockstar y PowerPyx no lo publican y la pantalla no lo enseña. Comprobado en conjunto: con estos pesos y avance proporcional, los valores de la captura del 76.5 % suman 76,49. El reparto 45/45/10 por bloques que GTABase dio el 18-nov no cuadra.",
+  "unlocksAt": null,
+  "whereShown": "Progress > Stats > General > 100% Completion (solo tras acabar la historia). También: Progress > Collections > Exploration > Discovered Styles, con un contador por tipo.",
+  "whatCounts": "13 estilos de revista de Jason, 15 de Lucia, 17 tatuajes de revista y 34 relojes de lujo.",
+  "howTo": [
+   "Escanea con WAiNK las 45 revistas de estilo: 13 de Jason, 15 de Lucia y 17 de tatuajes. Hojearlas sin escanearlas no cuenta.",
+   "Recoge 25 relojes de lujo de los 34 que hay: con las 45 revistas suman los 70. Casi todos están en operaciones de bandas."
+  ],
+  "tip": "Haz las 45 revistas y te bastan 25 relojes.",
+  "mistakes": [
+   "Hojear la revista sin escanearla."
+  ],
+  "mapKinds": [
+   "watch",
+   "magazine",
+   "gang"
+  ],
+  "countingKinds": [],
+  "trophies": [],
+  "minutes": null,
+  "verification": "confirmed",
+  "doubts": [
+   "Revistas de estilo: nuestro mapa marca 41 y valen 39 (sobran magazine-033 y magazine-143, repetidas). Otras 5 están como revista normal: magazine-036, 047, 053, 083 y 111.",
+   "Falta una en el mapa: el tatuaje Home Sweet Home, hacia x=324.4, y=408.1, en el campamento entre Port Gellhorn y el Starlet Motel (posición de GTA Playbook).",
+   "Relojes: 45 marcas para 34 modelos; varias son el mismo reloj."
+  ],
+  "sources": [
+   {
+    "title": "Pantalla real a medias, 76.5 % (vídeo de NorZZa, 5:40)",
+    "url": "https://www.youtube.com/watch?v=DAufAzv0mXQ&t=340s"
+   },
+   {
+    "title": "Pantalla real al 100 % en inglés (The Commissioner of Games, 0:45)",
+    "url": "https://www.youtube.com/watch?v=Jkgq6MUNx6A&t=45s"
+   },
+   {
+    "title": "Pantalla real en español de Latinoamérica (Pipiolovick, 12:10)",
+    "url": "https://www.youtube.com/watch?v=AnZNP_e2Hjg&t=730s"
+   },
+   {
+    "title": "Vandal: cómo conseguir el 100 %, con los nombres del juego en español",
+    "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/como-conseguir-el-100"
+   },
+   {
+    "title": "PowerPyx: lista y guía del 100 %",
+    "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+   },
+   {
+    "title": "GTA Playbook: checklist con pesos",
+    "url": "https://gtaplaybook.com/gta6/checklist/"
+   },
+   {
+    "title": "GTABase: guía del 100 % con pesos",
+    "url": "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+   },
+   {
+    "title": "PowerPyx: 79 estilos",
+    "url": "https://www.powerpyx.com/gta-6-all-styles-locations/"
+   },
+   {
+    "title": "GTA Playbook: mapa con los estilos",
+    "url": "https://gtaplaybook.com/gta6/map/"
+   }
+  ]
+ },
+ {
+  "id": "unique-races",
+  "order": 22,
+  "group": "exploration",
+  "name": "Unique Races Won",
+  "spanishName": "Carreras únicas ganadas",
+  "texts": [
+   "CARRERAS ESPECIALES GANADAS",
+   "CARRERAS ÚNICAS GANADAS",
+   "UNIQUE RACES WON"
+  ],
+  "goal": 30.0,
+  "total": 40.0,
+  "unit": "carreras",
+  "weight": 1.0,
+  "weightNote": "1 % según GTABase (desde el 19-nov), GTA Playbook y ProgressBar; Rockstar y PowerPyx no lo publican y la pantalla no lo enseña. Comprobado en conjunto: con estos pesos y avance proporcional, los valores de la captura del 76.5 % suman 76,49. El reparto 45/45/10 por bloques que GTABase dio el 18-nov no cuadra.",
+  "unlocksAt": null,
+  "whereShown": "Progress > Stats > General > 100% Completion (solo tras acabar la historia). También: Progress > Activities > Racing y Map > Activities > Racing.",
+  "whatCounts": "Carreras distintas ganadas. Repetir una no suma y quedar segundo tampoco.",
+  "howTo": [
+   "Acércate a menos de unos 100 m de una carrera para que salga su icono azul en el mapa.",
+   "Gana la carrera: quedar segundo no suma. Al ganarla se abre la siguiente del mismo sitio.",
+   "Gana 30 carreras distintas. Puedes saltarte las diez que peor se te den."
+  ],
+  "tip": "Alterna un muscle car, un deportivo y un superdeportivo y sacas el desafío Winning Streak.",
+  "mistakes": [],
+  "mapKinds": [
+   "race"
+  ],
+  "countingKinds": [
+   "race"
+  ],
+  "trophies": [
+   "earn-cash-not-kudos",
+   "master-of-none"
+  ],
+  "minutes": null,
+  "verification": "confirmed",
+  "doubts": [
+   "El tipo «race» de nuestro mapa mezcla 56 marcas: 40 carreras, 13 desafíos, la introducción de Gellhorn, una repetida (race-054) y un dron (race-056)."
+  ],
+  "sources": [
+   {
+    "title": "Pantalla real a medias, 76.5 % (vídeo de NorZZa, 5:40)",
+    "url": "https://www.youtube.com/watch?v=DAufAzv0mXQ&t=340s"
+   },
+   {
+    "title": "Pantalla real al 100 % en inglés (The Commissioner of Games, 0:45)",
+    "url": "https://www.youtube.com/watch?v=Jkgq6MUNx6A&t=45s"
+   },
+   {
+    "title": "Pantalla real en español de Latinoamérica (Pipiolovick, 12:10)",
+    "url": "https://www.youtube.com/watch?v=AnZNP_e2Hjg&t=730s"
+   },
+   {
+    "title": "Vandal: cómo conseguir el 100 %, con los nombres del juego en español",
+    "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/como-conseguir-el-100"
+   },
+   {
+    "title": "PowerPyx: lista y guía del 100 %",
+    "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+   },
+   {
+    "title": "GTA Playbook: checklist con pesos",
+    "url": "https://gtaplaybook.com/gta6/checklist/"
+   },
+   {
+    "title": "GTABase: guía del 100 % con pesos",
+    "url": "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+   },
+   {
+    "title": "PowerPyx: 40 carreras",
+    "url": "https://www.powerpyx.com/gta-6-all-unique-race-locations-racing-activities/"
+   }
+  ]
+ },
+ {
+  "id": "race-challenge-golds",
+  "order": 23,
+  "group": "exploration",
+  "name": "Race Challenge Gold Medals",
+  "spanishName": "Medallas de oro en desafíos de carreras",
+  "texts": [
+   "MEDALLAS DE ORO EN DESAFÍOS DE CARRERAS",
+   "RACE CHALLENGE GOLD MEDALS"
+  ],
+  "goal": 10.0,
+  "total": 13.0,
+  "unit": "oros",
+  "weight": 1.0,
+  "weightNote": "1 % según GTABase (desde el 19-nov), GTA Playbook y ProgressBar; Rockstar y PowerPyx no lo publican y la pantalla no lo enseña. Comprobado en conjunto: con estos pesos y avance proporcional, los valores de la captura del 76.5 % suman 76,49. El reparto 45/45/10 por bloques que GTABase dio el 18-nov no cuadra.",
+  "unlocksAt": null,
+  "whereShown": "Progress > Stats > General > 100% Completion (solo tras acabar la historia). También: Progress > Activities > Race Challenges; la medalla sale abajo a la derecha.",
+  "whatCounts": "Pruebas en solitario contra el reloj o por puntos. Solo vale el oro.",
+  "howTo": [
+   "Empieza por las seis pruebas en solitario de Thrillbilly Mud Club.",
+   "Repite la prueba sin salir de ella hasta conseguir el oro: la plata no suma.",
+   "Consigue 10 oros en pruebas distintas. Puedes saltarte tres."
+  ],
+  "tip": "Para las de barro, mejora al máximo una Maibatsu Sanchez con nitro en Dirt Merchants (Port Gellhorn): el nitro marca la diferencia.",
+  "mistakes": [
+   "Conformarse con la plata: no suma."
+  ],
+  "mapKinds": [
+   "race"
+  ],
+  "countingKinds": [],
+  "trophies": [],
+  "minutes": null,
+  "verification": "confirmed",
+  "doubts": [
+   "Las 13 comparten tipo con las carreras en nuestro mapa: son las que llevan «Trial» o «Stunt Run» en el nombre.",
+   "En la captura del 76.5 % esta línea estaba a cero: su peso sale de lo publicado, no de esa medida."
+  ],
+  "sources": [
+   {
+    "title": "Pantalla real a medias, 76.5 % (vídeo de NorZZa, 5:40)",
+    "url": "https://www.youtube.com/watch?v=DAufAzv0mXQ&t=340s"
+   },
+   {
+    "title": "Pantalla real al 100 % en inglés (The Commissioner of Games, 0:45)",
+    "url": "https://www.youtube.com/watch?v=Jkgq6MUNx6A&t=45s"
+   },
+   {
+    "title": "Pantalla real en español de Latinoamérica (Pipiolovick, 12:10)",
+    "url": "https://www.youtube.com/watch?v=AnZNP_e2Hjg&t=730s"
+   },
+   {
+    "title": "Vandal: cómo conseguir el 100 %, con los nombres del juego en español",
+    "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/como-conseguir-el-100"
+   },
+   {
+    "title": "PowerPyx: lista y guía del 100 %",
+    "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+   },
+   {
+    "title": "GTA Playbook: checklist con pesos",
+    "url": "https://gtaplaybook.com/gta6/checklist/"
+   },
+   {
+    "title": "GTABase: guía del 100 % con pesos",
+    "url": "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+   },
+   {
+    "title": "PowerPyx: 13 desafíos de carreras",
+    "url": "https://www.powerpyx.com/gta-6-all-race-challenge-locations-gold-medals/"
+   }
+  ]
+ },
+ {
+  "id": "shooting-range-golds",
+  "order": 24,
+  "group": "exploration",
+  "name": "Shooting Range Gold Medals",
+  "spanishName": "Medallas de oro en galerías de tiro",
+  "texts": [
+   "MEDALLAS DE ORO EN GALERÍAS DE TIRO",
+   "SHOOTING RANGE GOLD MEDALS"
+  ],
+  "goal": 42.0,
+  "total": 42.0,
+  "unit": "oros",
+  "weight": 1.0,
+  "weightNote": "1 % según GTABase (desde el 19-nov), GTA Playbook y ProgressBar; Rockstar y PowerPyx no lo publican y la pantalla no lo enseña. Comprobado en conjunto: con estos pesos y avance proporcional, los valores de la captura del 76.5 % suman 76,49. El reparto 45/45/10 por bloques que GTABase dio el 18-nov no cuadra.",
+  "unlocksAt": null,
+  "whereShown": "Progress > Stats > General > 100% Completion (solo tras acabar la historia). También: Progress > Activities > Shooting Ranges.",
+  "whatCounts": "Todos los oros: 18 en Griffin y 24 en Rodgers Ranch.",
+  "howTo": [
+   "Paga el Waiver Pass de 5 $ en el mostrador de la galería de tiro. Hay dos galerías: Griffin y Rodgers Ranch.",
+   "Si no llevas el arma que pide la prueba, alquílala allí por 10 $.",
+   "Consigue los 18 oros de Griffin. Son circuitos: usa a Lucia, que corre más.",
+   "Consigue los 24 oros de Rodgers Ranch. Vale con cualquiera de los dos personajes."
+  ],
+  "tip": "Vale con un personaje. Cada intento sube además tu Focus de forma permanente.",
+  "mistakes": [
+   "Frenar para afinar: casi siempre gana la velocidad."
+  ],
+  "mapKinds": [
+   "range"
+  ],
+  "countingKinds": [],
+  "trophies": [
+   "the-shootist",
+   "master-of-none"
+  ],
+  "minutes": null,
+  "verification": "confirmed",
+  "doubts": [
+   "Nuestro mapa tiene 15 marcas para 12 pruebas: las otras tres son los dos mostradores y el tiro libre de Griffin."
+  ],
+  "sources": [
+   {
+    "title": "Pantalla real a medias, 76.5 % (vídeo de NorZZa, 5:40)",
+    "url": "https://www.youtube.com/watch?v=DAufAzv0mXQ&t=340s"
+   },
+   {
+    "title": "Pantalla real al 100 % en inglés (The Commissioner of Games, 0:45)",
+    "url": "https://www.youtube.com/watch?v=Jkgq6MUNx6A&t=45s"
+   },
+   {
+    "title": "Pantalla real en español de Latinoamérica (Pipiolovick, 12:10)",
+    "url": "https://www.youtube.com/watch?v=AnZNP_e2Hjg&t=730s"
+   },
+   {
+    "title": "Vandal: cómo conseguir el 100 %, con los nombres del juego en español",
+    "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/como-conseguir-el-100"
+   },
+   {
+    "title": "PowerPyx: lista y guía del 100 %",
+    "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+   },
+   {
+    "title": "GTA Playbook: checklist con pesos",
+    "url": "https://gtaplaybook.com/gta6/checklist/"
+   },
+   {
+    "title": "GTABase: guía del 100 % con pesos",
+    "url": "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+   },
+   {
+    "title": "PowerPyx: 42 oros de tiro",
+    "url": "https://www.powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges/"
+   }
+  ]
+ },
+ {
+  "id": "video-games",
+  "order": 25,
+  "group": "exploration",
+  "name": "Video Games Played",
+  "spanishName": "Videojuegos jugados",
+  "texts": [
+   "VIDEO GAMES PLAYED",
+   "VIDEOJUEGOS JUGADOS"
+  ],
+  "goal": 4.0,
+  "total": 4.0,
+  "unit": "juegos",
+  "weight": 1.0,
+  "weightNote": "1 % según GTABase (desde el 19-nov), GTA Playbook y ProgressBar; Rockstar y PowerPyx no lo publican y la pantalla no lo enseña. Comprobado en conjunto: con estos pesos y avance proporcional, los valores de la captura del 76.5 % suman 76,49. El reparto 45/45/10 por bloques que GTABase dio el 18-nov no cuadra.",
+  "unlocksAt": null,
+  "whereShown": "Progress > Stats > General > 100% Completion (solo tras acabar la historia). También: Progress > Activities > Games.",
+  "whatCounts": "Empezar una partida de cada uno. No hace falta terminarla.",
+  "howTo": [
+   "En la tele de casa, empieza una partida de Tenebrae Lux, otra de Street Trash III y otra de Time Jackers Rewind. La consola no está disponible en el capítulo 2.",
+   "En una máquina recreativa, empieza una partida de Bang For Your Buck.",
+   "Puedes salir de cada juego nada más empezar: no hace falta terminarlo."
+  ],
+  "tip": "Termina uno entero y tienes el trofeo Stick Fiddler.",
+  "mistakes": [
+   "Buscar la consola en el capítulo 2: no está disponible."
+  ],
+  "mapKinds": [
+   "arcade"
+  ],
+  "countingKinds": [],
+  "trophies": [
+   "stick-fiddler",
+   "master-of-none"
+  ],
+  "minutes": null,
+  "verification": "confirmed",
+  "doubts": [],
+  "sources": [
+   {
+    "title": "Pantalla real a medias, 76.5 % (vídeo de NorZZa, 5:40)",
+    "url": "https://www.youtube.com/watch?v=DAufAzv0mXQ&t=340s"
+   },
+   {
+    "title": "Pantalla real al 100 % en inglés (The Commissioner of Games, 0:45)",
+    "url": "https://www.youtube.com/watch?v=Jkgq6MUNx6A&t=45s"
+   },
+   {
+    "title": "Pantalla real en español de Latinoamérica (Pipiolovick, 12:10)",
+    "url": "https://www.youtube.com/watch?v=AnZNP_e2Hjg&t=730s"
+   },
+   {
+    "title": "Vandal: cómo conseguir el 100 %, con los nombres del juego en español",
+    "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/como-conseguir-el-100"
+   },
+   {
+    "title": "PowerPyx: lista y guía del 100 %",
+    "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+   },
+   {
+    "title": "GTA Playbook: checklist con pesos",
+    "url": "https://gtaplaybook.com/gta6/checklist/"
+   },
+   {
+    "title": "GTABase: guía del 100 % con pesos",
+    "url": "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+   },
+   {
+    "title": "PowerPyx: 4 videojuegos",
+    "url": "https://www.powerpyx.com/gta-6-all-video-game-locations/"
+   }
+  ]
+ },
+ {
+  "id": "pool-opponents",
+  "order": 26,
+  "group": "exploration",
+  "name": "Pool Opponents Defeated",
+  "spanishName": "Oponentes de billar derrotados",
+  "texts": [
+   "OPONENTES DE BILLAR DERROTADOS",
+   "POOL OPPONENTS DEFEATED",
+   "RIVALES EN EL BILLAR VENCIDOS"
+  ],
+  "goal": 5.0,
+  "total": 7.0,
+  "unit": "rivales",
+  "weight": 1.0,
+  "weightNote": "1 % según GTABase (desde el 19-nov), GTA Playbook y ProgressBar; Rockstar y PowerPyx no lo publican y la pantalla no lo enseña. Comprobado en conjunto: con estos pesos y avance proporcional, los valores de la captura del 76.5 % suman 76,49. El reparto 45/45/10 por bloques que GTABase dio el 18-nov no cuadra.",
+  "unlocksAt": null,
+  "whereShown": "Progress > Stats > General > 100% Completion (solo tras acabar la historia). También: Progress > Activities > Sports > Pool.",
+  "whatCounts": "Ganar a rivales fijos distintos en bares y cafés.",
+  "howTo": [
+   "Busca al rival de billar en uno de estos locales: The Rusty Anchor, Skeeter's, Zotico's, The Thirsty Wolf, Jacob's Tavern, Delights Cabaret o Kowaachobee Cafe & Bar.",
+   "Gana al billar a 5 rivales distintos. Jugar contra tu pareja no cuenta."
+  ],
+  "tip": "Gana en Zotico's, Kowaachobee y The Thirsty Wolf el mismo día y sale el desafío Pool Streak.",
+  "mistakes": [
+   "Jugar contra tu pareja: no cuenta para esta línea."
+  ],
+  "mapKinds": [
+   "arcade"
+  ],
+  "countingKinds": [],
+  "trophies": [
+   "master-of-none"
+  ],
+  "minutes": null,
+  "verification": "confirmed",
+  "doubts": [
+   "Nuestro mapa marca las 17 mesas del juego. Solo cuentan las 7 que se llaman «Opponent Pool».",
+   "En la captura del 76.5 % esta línea estaba a cero: su peso sale de lo publicado, no de esa medida."
+  ],
+  "sources": [
+   {
+    "title": "Pantalla real a medias, 76.5 % (vídeo de NorZZa, 5:40)",
+    "url": "https://www.youtube.com/watch?v=DAufAzv0mXQ&t=340s"
+   },
+   {
+    "title": "Pantalla real al 100 % en inglés (The Commissioner of Games, 0:45)",
+    "url": "https://www.youtube.com/watch?v=Jkgq6MUNx6A&t=45s"
+   },
+   {
+    "title": "Pantalla real en español de Latinoamérica (Pipiolovick, 12:10)",
+    "url": "https://www.youtube.com/watch?v=AnZNP_e2Hjg&t=730s"
+   },
+   {
+    "title": "Vandal: cómo conseguir el 100 %, con los nombres del juego en español",
+    "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/como-conseguir-el-100"
+   },
+   {
+    "title": "PowerPyx: lista y guía del 100 %",
+    "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+   },
+   {
+    "title": "GTA Playbook: checklist con pesos",
+    "url": "https://gtaplaybook.com/gta6/checklist/"
+   },
+   {
+    "title": "GTABase: guía del 100 % con pesos",
+    "url": "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+   },
+   {
+    "title": "PowerPyx: 7 rivales de billar",
+    "url": "https://www.powerpyx.com/gta-6-all-pool-opponent-locations/"
+   }
+  ]
+ },
+ {
+  "id": "mini-golf",
+  "order": 27,
+  "group": "exploration",
+  "name": "Mini Golf Locations Played",
+  "spanishName": "Campos de minigolf visitados",
+  "texts": [
+   "CAMPOS DE MINIGOLF VISITADOS",
+   "MINI GOLF LOCATIONS PLAYED",
+   "UBICACIONES DE MINIGOLF JUGADAS"
+  ],
+  "goal": 2.0,
+  "total": 3.0,
+  "unit": "campos",
+  "weight": 1.0,
+  "weightNote": "1 % según GTABase (desde el 19-nov), GTA Playbook y ProgressBar; Rockstar y PowerPyx no lo publican y la pantalla no lo enseña. Comprobado en conjunto: con estos pesos y avance proporcional, los valores de la captura del 76.5 % suman 76,49. El reparto 45/45/10 por bloques que GTABase dio el 18-nov no cuadra.",
+  "unlocksAt": null,
+  "whereShown": "Progress > Stats > General > 100% Completion (solo tras acabar la historia). También: Progress > Activities > Sports, en cada campo.",
+  "whatCounts": "Jugar una ronda en dos de los tres minigolfs. Da igual el resultado.",
+  "howTo": [
+   "Juega una ronda en dos de estos tres minigolfs: King Gator Adventure Golf, Frontier Adventure Golf y Dino Golf Challenge. Da igual el resultado."
+  ],
+  "tip": "Elige King Gator y Frontier: son los que valen para los desafíos de golf.",
+  "mistakes": [
+   "Jugar en los dos campos grandes: no cuentan."
+  ],
+  "mapKinds": [
+   "arcade"
+  ],
+  "countingKinds": [],
+  "trophies": [
+   "master-of-none"
+  ],
+  "minutes": null,
+  "verification": "confirmed",
+  "doubts": [
+   "Alguna guía dice jugar «en los dos campos de golf»; la pantalla pone Mini Golf y 2."
+  ],
+  "sources": [
+   {
+    "title": "Pantalla real a medias, 76.5 % (vídeo de NorZZa, 5:40)",
+    "url": "https://www.youtube.com/watch?v=DAufAzv0mXQ&t=340s"
+   },
+   {
+    "title": "Pantalla real al 100 % en inglés (The Commissioner of Games, 0:45)",
+    "url": "https://www.youtube.com/watch?v=Jkgq6MUNx6A&t=45s"
+   },
+   {
+    "title": "Pantalla real en español de Latinoamérica (Pipiolovick, 12:10)",
+    "url": "https://www.youtube.com/watch?v=AnZNP_e2Hjg&t=730s"
+   },
+   {
+    "title": "Vandal: cómo conseguir el 100 %, con los nombres del juego en español",
+    "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/como-conseguir-el-100"
+   },
+   {
+    "title": "PowerPyx: lista y guía del 100 %",
+    "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+   },
+   {
+    "title": "GTA Playbook: checklist con pesos",
+    "url": "https://gtaplaybook.com/gta6/checklist/"
+   },
+   {
+    "title": "GTABase: guía del 100 % con pesos",
+    "url": "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+   }
+  ]
+ },
+ {
+  "id": "basketball-hoops",
+  "order": 28,
+  "group": "exploration",
+  "name": "Basketball Hoops",
+  "spanishName": "Canastas de básquetbol",
+  "texts": [
+   "BASKETBALL HOOPS",
+   "CANASTAS DE BALONCESTO",
+   "CANASTAS DE BÁSQUETBOL"
+  ],
+  "goal": 90.0,
+  "total": 100.0,
+  "unit": "canastas",
+  "weight": 1.0,
+  "weightNote": "1 % según GTABase (desde el 19-nov), GTA Playbook y ProgressBar; Rockstar y PowerPyx no lo publican y la pantalla no lo enseña. Comprobado en conjunto: con estos pesos y avance proporcional, los valores de la captura del 76.5 % suman 76,49. El reparto 45/45/10 por bloques que GTABase dio el 18-nov no cuadra.",
+  "unlocksAt": null,
+  "whereShown": "Progress > Stats > General > 100% Completion (solo tras acabar la historia). También: Progress > Activities > Sports > Basketball, por condados con {R3}. Ahí cuenta sobre 100.",
+  "whatCounts": "Encestar una vez en canastas distintas. Jason y Lucia comparten la cuenta.",
+  "howTo": [
+   "Ve a una canasta de baloncesto y coge el balón que hay al lado.",
+   "Encesta una vez. Si en pantalla pone Throw en vez de Shoot, acércate más.",
+   "Encesta en 90 canastas distintas. Hay 49 en Vice-Dale, 18 en Mariana, 14 en Leonard, 14 en Kelly y 5 en Lummox."
+  ],
+  "tip": "Las que haces se quedan marcadas en el mapa del juego.",
+  "mistakes": [
+   "Repetir en la misma canasta.",
+   "Tirar desde lejos: si pone Throw en vez de Shoot, acércate."
+  ],
+  "mapKinds": [
+   "hoop"
+  ],
+  "countingKinds": [
+   "hoop"
+  ],
+  "trophies": [
+   "master-of-none"
+  ],
+  "minutes": null,
+  "verification": "confirmed",
+  "doubts": [],
+  "sources": [
+   {
+    "title": "Pantalla real a medias, 76.5 % (vídeo de NorZZa, 5:40)",
+    "url": "https://www.youtube.com/watch?v=DAufAzv0mXQ&t=340s"
+   },
+   {
+    "title": "Pantalla real al 100 % en inglés (The Commissioner of Games, 0:45)",
+    "url": "https://www.youtube.com/watch?v=Jkgq6MUNx6A&t=45s"
+   },
+   {
+    "title": "Pantalla real en español de Latinoamérica (Pipiolovick, 12:10)",
+    "url": "https://www.youtube.com/watch?v=AnZNP_e2Hjg&t=730s"
+   },
+   {
+    "title": "Vandal: cómo conseguir el 100 %, con los nombres del juego en español",
+    "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/como-conseguir-el-100"
+   },
+   {
+    "title": "PowerPyx: lista y guía del 100 %",
+    "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+   },
+   {
+    "title": "GTA Playbook: checklist con pesos",
+    "url": "https://gtaplaybook.com/gta6/checklist/"
+   },
+   {
+    "title": "GTABase: guía del 100 % con pesos",
+    "url": "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+   },
+   {
+    "title": "PowerPyx: 100 canastas",
+    "url": "https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/"
+   },
+   {
+    "title": "Contador de canastas por condado (GPAP360, 0:37)",
+    "url": "https://www.youtube.com/watch?v=XRv1lazO39E&t=37s"
+   }
+  ]
+ },
+ {
+  "id": "drone-time-trials",
+  "order": 29,
+  "group": "exploration",
+  "name": "Drone Time Trials Completed",
+  "spanishName": "Pruebas contrarreloj con drones completadas",
+  "texts": [
+   "CONTRARRELOJES CON DRON COMPLETADAS",
+   "DRONE TIME TRIALS COMPLETED",
+   "PRUEBAS CONTRARRELOJ CON DRONES COMPLETADAS"
+  ],
+  "goal": 42.0,
+  "total": 42.0,
+  "unit": "pruebas",
+  "weight": 1.0,
+  "weightNote": "1 % según GTABase (desde el 19-nov), GTA Playbook y ProgressBar; Rockstar y PowerPyx no lo publican y la pantalla no lo enseña. Comprobado en conjunto: con estos pesos y avance proporcional, los valores de la captura del 76.5 % suman 76,49. El reparto 45/45/10 por bloques que GTABase dio el 18-nov no cuadra.",
+  "unlocksAt": null,
+  "whereShown": "Progress > Stats > General > 100% Completion (solo tras acabar la historia). También: Progress > Activities > Top Fun Drones; {R3} cambia de prueba.",
+  "whatCounts": "14 furgonetas Top Fun con tres pruebas cada una. En las dos primeras hay que batir el tiempo; la tercera basta con terminarla.",
+  "howTo": [
+   "Ve a una furgoneta Top Fun y paga 250 $. Solo se paga una vez por furgoneta.",
+   "Vuela el dron por los aros: empuja {left-stick} a fondo y gira con {right-stick}. Basta con tocar cada aro.",
+   "Haz las tres pruebas de la furgoneta: en las dos primeras tienes que batir el tiempo; la tercera basta con terminarla.",
+   "Completa las tres pruebas en las 14 furgonetas Top Fun."
+  ],
+  "tip": "Solo son 28 tiempos que batir.",
+  "mistakes": [
+   "Repetir la tercera por el tiempo: no hace falta."
+  ],
+  "mapKinds": [
+   "drone"
+  ],
+  "countingKinds": [
+   "drone"
+  ],
+  "trophies": [
+   "top-fun"
+  ],
+  "minutes": null,
+  "verification": "confirmed",
+  "doubts": [],
+  "sources": [
+   {
+    "title": "Pantalla real a medias, 76.5 % (vídeo de NorZZa, 5:40)",
+    "url": "https://www.youtube.com/watch?v=DAufAzv0mXQ&t=340s"
+   },
+   {
+    "title": "Pantalla real al 100 % en inglés (The Commissioner of Games, 0:45)",
+    "url": "https://www.youtube.com/watch?v=Jkgq6MUNx6A&t=45s"
+   },
+   {
+    "title": "Pantalla real en español de Latinoamérica (Pipiolovick, 12:10)",
+    "url": "https://www.youtube.com/watch?v=AnZNP_e2Hjg&t=730s"
+   },
+   {
+    "title": "Vandal: cómo conseguir el 100 %, con los nombres del juego en español",
+    "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/como-conseguir-el-100"
+   },
+   {
+    "title": "PowerPyx: lista y guía del 100 %",
+    "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+   },
+   {
+    "title": "GTA Playbook: checklist con pesos",
+    "url": "https://gtaplaybook.com/gta6/checklist/"
+   },
+   {
+    "title": "GTABase: guía del 100 % con pesos",
+    "url": "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+   },
+   {
+    "title": "PowerPyx: 42 contrarreloj de dron",
+    "url": "https://www.powerpyx.com/gta-6-all-top-fun-drone-race-time-trial-locations/"
+   }
+  ]
+ },
+ {
+  "id": "stunts",
+  "order": 30,
+  "group": "exploration",
+  "name": "Stunts Completed",
+  "spanishName": "Acrobacias completadas",
+  "texts": [
+   "ACROBACIAS COMPLETADAS",
+   "STUNTS COMPLETED"
+  ],
+  "goal": 300.0,
+  "total": 397.0,
+  "unit": "acrobacias",
+  "weight": 1.0,
+  "weightNote": "1 % según GTABase (desde el 19-nov), GTA Playbook y ProgressBar; Rockstar y PowerPyx no lo publican y la pantalla no lo enseña. Comprobado en conjunto: con estos pesos y avance proporcional, los valores de la captura del 76.5 % suman 76,49. El reparto 45/45/10 por bloques que GTABase dio el 18-nov no cuadra.",
+  "unlocksAt": null,
+  "whereShown": "Progress > Stats > General > 100% Completion (solo tras acabar la historia). También: Progress > Activities > Stunts, por condados con {R3}, y Map > Exploration > Stunt Spots.",
+  "whatCounts": "130 saltos, 202 vuelos bajo puentes, 40 vuelos de canto y 25 saltos base, mezclados como quieras.",
+  "howTo": [
+   "Vuela por debajo de los puentes con un Lapwing Mallard, el avión más estrecho. Si rozas el puente o tocas el agua, no cuenta.",
+   "Suma saltos acrobáticos con vehículo hasta llegar a 300 acrobacias en total. También cuentan los vuelos de canto y los saltos base."
+  ],
+  "tip": "Vuela bajo los puentes de carretera de noche: hay menos tráfico.",
+  "mistakes": [
+   "Rozar el puente o tocar el agua: no cuenta.",
+   "Hacer el reto extra de cada icono: es opcional."
+  ],
+  "mapKinds": [
+   "bridge",
+   "stunt",
+   "knife",
+   "basejump"
+  ],
+  "countingKinds": [
+   "stunt",
+   "bridge",
+   "knife",
+   "basejump"
+  ],
+  "trophies": [
+   "cunning-stunts",
+   "master-of-none"
+  ],
+  "minutes": null,
+  "verification": "confirmed",
+  "doubts": [
+   "Hasta la versión 1.003.000 algunos saltos no se registraban: con el juego al día, mira la cuenta real y repite los que falten.",
+   "En nuestro mapa el tipo «basejump» trae 86 marcas: cuentan las 25 «BASE jump»; las otras 61 son paracaídas sueltos."
+  ],
+  "sources": [
+   {
+    "title": "Pantalla real a medias, 76.5 % (vídeo de NorZZa, 5:40)",
+    "url": "https://www.youtube.com/watch?v=DAufAzv0mXQ&t=340s"
+   },
+   {
+    "title": "Pantalla real al 100 % en inglés (The Commissioner of Games, 0:45)",
+    "url": "https://www.youtube.com/watch?v=Jkgq6MUNx6A&t=45s"
+   },
+   {
+    "title": "Pantalla real en español de Latinoamérica (Pipiolovick, 12:10)",
+    "url": "https://www.youtube.com/watch?v=AnZNP_e2Hjg&t=730s"
+   },
+   {
+    "title": "Vandal: cómo conseguir el 100 %, con los nombres del juego en español",
+    "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/como-conseguir-el-100"
+   },
+   {
+    "title": "PowerPyx: lista y guía del 100 %",
+    "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+   },
+   {
+    "title": "GTA Playbook: checklist con pesos",
+    "url": "https://gtaplaybook.com/gta6/checklist/"
+   },
+   {
+    "title": "GTABase: guía del 100 % con pesos",
+    "url": "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+   },
+   {
+    "title": "PowerPyx: 202 puentes",
+    "url": "https://www.powerpyx.com/gta-6-all-under-the-bridges-locations/"
+   }
+  ]
+ },
+ {
+  "id": "challenges",
+  "order": 31,
+  "group": "exploration",
+  "name": "Challenges Completed",
+  "spanishName": "Desafíos completados",
+  "texts": [
+   "CHALLENGES COMPLETED",
+   "DESAFÍOS COMPLETADOS"
+  ],
+  "goal": 70.0,
+  "total": 80.0,
+  "unit": "desafíos",
+  "weight": 1.0,
+  "weightNote": "1 % según GTABase (desde el 19-nov), GTA Playbook y ProgressBar; Rockstar y PowerPyx no lo publican y la pantalla no lo enseña. Comprobado en conjunto: con estos pesos y avance proporcional, los valores de la captura del 76.5 % suman 76,49. El reparto 45/45/10 por bloques que GTABase dio el 18-nov no cuadra.",
+  "unlocksAt": {
+   "chapter": 1,
+   "mission": "Gone Fishing"
+  },
+  "whereShown": "Progress > Stats > General > 100% Completion (solo tras acabar la historia). También: Progress > Challenges; cada uno enseña una marca abajo a la derecha.",
+  "whatCounts": "Los 80 desafíos en ocho grupos de diez. Puedes saltarte diez.",
+  "howTo": [
+   "Completa la misión Gone Fishing: abre el menú de desafíos.",
+   "Juega con normalidad: muchos desafíos se completan solos.",
+   "Al final, mira el menú y haz los desafíos más fáciles que te falten hasta completar 70 de los 80."
+  ],
+  "tip": "Los que más cuestan: Helipad Flyovers, Stick Up Spree, Double Hole In One, Pro Marksman y Rally Winner.",
+  "mistakes": [
+   "Confundirlos con los retos de los saltos o los desafíos de carreras."
+  ],
+  "mapKinds": [],
+  "countingKinds": [],
+  "trophies": [
+   "one-last-thing"
+  ],
+  "minutes": null,
+  "verification": "confirmed",
+  "doubts": [],
+  "sources": [
+   {
+    "title": "Pantalla real a medias, 76.5 % (vídeo de NorZZa, 5:40)",
+    "url": "https://www.youtube.com/watch?v=DAufAzv0mXQ&t=340s"
+   },
+   {
+    "title": "Pantalla real al 100 % en inglés (The Commissioner of Games, 0:45)",
+    "url": "https://www.youtube.com/watch?v=Jkgq6MUNx6A&t=45s"
+   },
+   {
+    "title": "Pantalla real en español de Latinoamérica (Pipiolovick, 12:10)",
+    "url": "https://www.youtube.com/watch?v=AnZNP_e2Hjg&t=730s"
+   },
+   {
+    "title": "Vandal: cómo conseguir el 100 %, con los nombres del juego en español",
+    "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/como-conseguir-el-100"
+   },
+   {
+    "title": "PowerPyx: lista y guía del 100 %",
+    "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+   },
+   {
+    "title": "GTA Playbook: checklist con pesos",
+    "url": "https://gtaplaybook.com/gta6/checklist/"
+   },
+   {
+    "title": "GTABase: guía del 100 % con pesos",
+    "url": "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+   },
+   {
+    "title": "PowerPyx: 80 desafíos",
+    "url": "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+   },
+   {
+    "title": "GTA Playbook: 80 desafíos",
+    "url": "https://gtaplaybook.com/gta6/answers/challenges/"
+   },
+   {
+    "title": "Menú Progress al empezar la partida (kevinsmak, 2:55)",
+    "url": "https://www.youtube.com/watch?v=49lIuHPHMBs&t=175s"
+   }
+  ]
+ },
+ {
+  "id": "brets-target-decks",
+  "order": 32,
+  "group": "exploration",
+  "name": "Bret's Target Decks",
+  "spanishName": "Listas de objetivos de Bret",
+  "texts": [
+   "BRET'S TARGET DECKS",
+   "LISTAS DE CAZA DE BRET",
+   "LISTAS DE OBJETIVOS DE BRET"
+  ],
+  "goal": 15.0,
+  "total": 15.0,
+  "unit": "listas",
+  "weight": 1.0,
+  "weightNote": "1 % según GTABase (desde el 19-nov), GTA Playbook y ProgressBar; Rockstar y PowerPyx no lo publican y la pantalla no lo enseña. Comprobado en conjunto: con estos pesos y avance proporcional, los valores de la captura del 76.5 % suman 76,49. El reparto 45/45/10 por bloques que GTABase dio el 18-nov no cuadra.",
+  "unlocksAt": {
+   "chapter": 2,
+   "mission": "Veteran Hunted"
+  },
+  "whereShown": "Progress > Stats > General > 100% Completion (solo tras acabar la historia). También: Map > Activities > Target Deck y Progress > Contacts > Bret Vogel.",
+  "whatCounts": "Las 15 listas de caza, solo con Jason. Las tres últimas son animales únicos.",
+  "howTo": [
+   "Después de Coffee Break, juega como Jason, sin Lucia, hasta que Bret te escriba, y haz su misión Veteran Hunted.",
+   "Caza los animales de la lista de Bret con un tiro limpio, en los puntos rojos que se ven con Focus.",
+   "Entrega a Bret todos los animales de la lista: la siguiente llega al acabar la anterior.",
+   "Completa las 15 listas de caza de Bret. Las tres últimas son animales únicos."
+  ],
+  "tip": "Si llueve fuerte, duerme: con mal tiempo los animales desaparecen.",
+  "mistakes": [
+   "Ir con Lucia o con ella al lado: Bret no escribe.",
+   "Coser al animal a tiros: la pieza tiene que quedar en buen estado."
+  ],
+  "mapKinds": [
+   "bret",
+   "hunting"
+  ],
+  "countingKinds": [
+   "bret"
+  ],
+  "trophies": [
+   "fair-game",
+   "master-of-none"
+  ],
+  "minutes": null,
+  "verification": "confirmed",
+  "doubts": [
+   "En la captura del 76.5 % esta línea estaba a cero: su peso sale de lo publicado, no de esa medida."
+  ],
+  "sources": [
+   {
+    "title": "Pantalla real a medias, 76.5 % (vídeo de NorZZa, 5:40)",
+    "url": "https://www.youtube.com/watch?v=DAufAzv0mXQ&t=340s"
+   },
+   {
+    "title": "Pantalla real al 100 % en inglés (The Commissioner of Games, 0:45)",
+    "url": "https://www.youtube.com/watch?v=Jkgq6MUNx6A&t=45s"
+   },
+   {
+    "title": "Pantalla real en español de Latinoamérica (Pipiolovick, 12:10)",
+    "url": "https://www.youtube.com/watch?v=AnZNP_e2Hjg&t=730s"
+   },
+   {
+    "title": "Vandal: cómo conseguir el 100 %, con los nombres del juego en español",
+    "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/como-conseguir-el-100"
+   },
+   {
+    "title": "PowerPyx: lista y guía del 100 %",
+    "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+   },
+   {
+    "title": "GTA Playbook: checklist con pesos",
+    "url": "https://gtaplaybook.com/gta6/checklist/"
+   },
+   {
+    "title": "GTABase: guía del 100 % con pesos",
+    "url": "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+   },
+   {
+    "title": "PowerPyx: 15 encargos de Bret",
+    "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/"
+   }
+  ]
+ },
+ {
+  "id": "base-model-vehicles",
+  "order": 33,
+  "group": "discovery",
+  "name": "Base Model Vehicles",
+  "spanishName": "Vehículos modelo base",
+  "texts": [
+   "BASE MODEL VEHICLES",
+   "MODELOS BÁSICOS DE VEHÍCULOS",
+   "VEHÍCULOS MODELO BASE"
+  ],
+  "goal": 200.0,
+  "total": 277.0,
+  "unit": "modelos",
+  "weight": 1.0,
+  "weightNote": "1 % según GTABase (desde el 19-nov), GTA Playbook y ProgressBar; Rockstar y PowerPyx no lo publican y la pantalla no lo enseña. Comprobado en conjunto: con estos pesos y avance proporcional, los valores de la captura del 76.5 % suman 76,49. El reparto 45/45/10 por bloques que GTABase dio el 18-nov no cuadra.",
+  "unlocksAt": null,
+  "whereShown": "Progress > Stats > General > 100% Completion (solo tras acabar la historia). También: Progress > Vehicles, por clases.",
+  "whatCounts": "Modelos normales distintos, escaneados con WAiNK o conducidos. Cuentan barcos, aviones y helicópteros.",
+  "howTo": [
+   "Abre WAiNK con {dpad-up} y escanea con {R1} cada vehículo que no tengas. Conducirlo también cuenta.",
+   "Párate en un cruce con tráfico para escanear muchos vehículos seguidos y cambia de zona a menudo.",
+   "Consigue 200 modelos normales distintos. Cuentan también barcos, aviones y helicópteros."
+  ],
+  "tip": "Empieza el primer día: en la historia sale casi solo.",
+  "mistakes": [
+   "Contar los Standout Vehicles: van aparte."
+  ],
+  "mapKinds": [],
+  "countingKinds": [],
+  "trophies": [
+   "whip-it-good"
+  ],
+  "minutes": null,
+  "verification": "confirmed",
+  "doubts": [
+   "PowerPyx escribe 557 en la introducción y 277 en su lista: 557 suma los 280 destacados, que no cuentan.",
+   "Splaze cuenta 273 modelos en vez de 277. No cambia nada: piden 200."
+  ],
+  "sources": [
+   {
+    "title": "Pantalla real a medias, 76.5 % (vídeo de NorZZa, 5:40)",
+    "url": "https://www.youtube.com/watch?v=DAufAzv0mXQ&t=340s"
+   },
+   {
+    "title": "Pantalla real al 100 % en inglés (The Commissioner of Games, 0:45)",
+    "url": "https://www.youtube.com/watch?v=Jkgq6MUNx6A&t=45s"
+   },
+   {
+    "title": "Pantalla real en español de Latinoamérica (Pipiolovick, 12:10)",
+    "url": "https://www.youtube.com/watch?v=AnZNP_e2Hjg&t=730s"
+   },
+   {
+    "title": "Vandal: cómo conseguir el 100 %, con los nombres del juego en español",
+    "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/como-conseguir-el-100"
+   },
+   {
+    "title": "PowerPyx: lista y guía del 100 %",
+    "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+   },
+   {
+    "title": "GTA Playbook: checklist con pesos",
+    "url": "https://gtaplaybook.com/gta6/checklist/"
+   },
+   {
+    "title": "GTABase: guía del 100 % con pesos",
+    "url": "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+   },
+   {
+    "title": "Contador de WAiNK por tipo (GPAP360, 0:50)",
+    "url": "https://www.youtube.com/watch?v=JVhSBpQoWJ8&t=50s"
+   }
+  ]
+ },
+ {
+  "id": "standard-weapons",
+  "order": 34,
+  "group": "discovery",
+  "name": "Standard Issue Weapons",
+  "spanishName": "Armas estándar",
+  "texts": [
+   "ARMAS ESTÁNDAR",
+   "STANDARD ISSUE WEAPONS"
+  ],
+  "goal": 50.0,
+  "total": 66.0,
+  "unit": "armas",
+  "weight": 1.0,
+  "weightNote": "1 % según GTABase (desde el 19-nov), GTA Playbook y ProgressBar; Rockstar y PowerPyx no lo publican y la pantalla no lo enseña. Comprobado en conjunto: con estos pesos y avance proporcional, los valores de la captura del 76.5 % suman 76,49. El reparto 45/45/10 por bloques que GTABase dio el 18-nov no cuadra.",
+  "unlocksAt": null,
+  "whereShown": "Progress > Stats > General > 100% Completion (solo tras acabar la historia). También: Progress > Weapons.",
+  "whatCounts": "53 de fuego, 9 cuerpo a cuerpo y 4 explosivos. Basta con tener cada una en la mano una vez.",
+  "howTo": [
+   "Recoge las armas que sueltan los enemigos: basta con tener cada una en la mano una vez.",
+   "Compra las que te falten en un Ammu-Nation con la etiqueta Expanded, hasta llegar a 50 armas distintas."
+  ],
+  "tip": null,
+  "mistakes": [
+   "Contar las 130 variantes únicas como armas nuevas."
+  ],
+  "mapKinds": [
+   "shop",
+   "weapon"
+  ],
+  "countingKinds": [],
+  "trophies": [
+   "treat-yo-self"
+  ],
+  "minutes": null,
+  "verification": "confirmed",
+  "doubts": [
+   "El nombre en español es el de España; falta ver esta fila en la versión de Latinoamérica.",
+   "Vandal dice que las variantes también valen; PowerPyx, que no. Solo está claro que cada modelo cuenta una vez."
+  ],
+  "sources": [
+   {
+    "title": "Pantalla real a medias, 76.5 % (vídeo de NorZZa, 5:40)",
+    "url": "https://www.youtube.com/watch?v=DAufAzv0mXQ&t=340s"
+   },
+   {
+    "title": "Pantalla real al 100 % en inglés (The Commissioner of Games, 0:45)",
+    "url": "https://www.youtube.com/watch?v=Jkgq6MUNx6A&t=45s"
+   },
+   {
+    "title": "Vandal: cómo conseguir el 100 %, con los nombres del juego en español",
+    "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/como-conseguir-el-100"
+   },
+   {
+    "title": "PowerPyx: lista y guía del 100 %",
+    "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+   },
+   {
+    "title": "GTA Playbook: checklist con pesos",
+    "url": "https://gtaplaybook.com/gta6/checklist/"
+   },
+   {
+    "title": "GTABase: guía del 100 % con pesos",
+    "url": "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+   },
+   {
+    "title": "PowerPyx: armas",
+    "url": "https://www.powerpyx.com/gta-6-all-weapons/"
+   }
+  ]
+ },
+ {
+  "id": "animals",
+  "order": 35,
+  "group": "discovery",
+  "name": "Animals",
+  "spanishName": "Animales",
+  "texts": [
+   "ANIMALES",
+   "ANIMALS"
+  ],
+  "goal": 100.0,
+  "total": 255.0,
+  "unit": "animales",
+  "weight": 1.0,
+  "weightNote": "1 % según GTABase (desde el 19-nov), GTA Playbook y ProgressBar; Rockstar y PowerPyx no lo publican y la pantalla no lo enseña. Comprobado en conjunto: con estos pesos y avance proporcional, los valores de la captura del 76.5 % suman 76,49. El reparto 45/45/10 por bloques que GTABase dio el 18-nov no cuadra.",
+  "unlocksAt": null,
+  "whereShown": "Progress > Stats > General > 100% Completion (solo tras acabar la historia). También: Progress > Animals, por clases.",
+  "whatCounts": "Especies y razas distintas estudiadas. Cada raza de perro y gato cuenta, y también aves y peces.",
+  "howTo": [
+   "Saca los prismáticos, acerca la vista a un animal y mantén {R1} hasta llenar el círculo.",
+   "Para estudiar un pez, nada a su lado.",
+   "Estudia 100 especies o razas distintas. Cada raza de perro y de gato cuenta por separado."
+  ],
+  "tip": "No hace falta cazarlos. Pueblos para perros y gatos; pantano y norte para lo salvaje.",
+  "mistakes": [
+   "Dejarlo para el final: es de lo que más sale jugando."
+  ],
+  "mapKinds": [
+   "hunting",
+   "fishing"
+  ],
+  "countingKinds": [],
+  "trophies": [],
+  "minutes": null,
+  "verification": "confirmed",
+  "doubts": [
+   "El nombre en español es el de España; falta ver esta fila en la versión de Latinoamérica."
+  ],
+  "sources": [
+   {
+    "title": "Pantalla real a medias, 76.5 % (vídeo de NorZZa, 5:40)",
+    "url": "https://www.youtube.com/watch?v=DAufAzv0mXQ&t=340s"
+   },
+   {
+    "title": "Pantalla real al 100 % en inglés (The Commissioner of Games, 0:45)",
+    "url": "https://www.youtube.com/watch?v=Jkgq6MUNx6A&t=45s"
+   },
+   {
+    "title": "Vandal: cómo conseguir el 100 %, con los nombres del juego en español",
+    "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/como-conseguir-el-100"
+   },
+   {
+    "title": "PowerPyx: lista y guía del 100 %",
+    "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+   },
+   {
+    "title": "GTA Playbook: checklist con pesos",
+    "url": "https://gtaplaybook.com/gta6/checklist/"
+   },
+   {
+    "title": "GTABase: guía del 100 % con pesos",
+    "url": "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+   },
+   {
+    "title": "PowerPyx: 255 animales",
+    "url": "https://www.powerpyx.com/gta-6-all-animals/"
+   }
+  ]
+ }
+]

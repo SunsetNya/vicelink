@@ -1,0 +1,76 @@
+[
+ {
+  "number": 1,
+  "name": "Just Like Paradise",
+  "safeSummary": "Los Cayos de Leonida. Juegas casi todo con Jason y aprendes lo básico. Al final pierdes el dinero que no esté en Family Savings.",
+  "approxHours": "12",
+  "newFeatures": [
+   "Modo libre en los Cayos",
+   "Peristas de Brian y Donnie",
+   "Escáner de la policía",
+   "App BuckMe y Family Savings (máximo 5000 $)",
+   "Relación de Jason y Lucia",
+   "Buceo con Kenton",
+   "Pesca",
+   "Lugares de meditación"
+  ]
+ },
+ {
+  "number": 2,
+  "name": "Paradise Lost",
+  "safeSummary": "Port Gellhorn y un motel como base. Empiezas con Lucia y a mitad ya cambias entre los dos. Necesitas 15 000 $ para salir.",
+  "approxHours": "6",
+  "newFeatures": [
+   "Llevar a Lucia en modo libre",
+   "Slim Jim: abrir vehículos sin alarma",
+   "Vender y registrar vehículos sin localizador",
+   "Garajes y Scooter Bros",
+   "Cambiar entre Jason y Lucia (tras Coffee Break)",
+   "Actividades en pareja",
+   "Caza con Bret",
+   "Casas de empeños"
+  ]
+ },
+ {
+  "number": 3,
+  "name": "Tits Ass Drug Money",
+  "safeSummary": "Llegada a Vice City. Es el capítulo que más cosas abre. Muchas misiones salen a la vez, así que ve sin prisa.",
+  "approxHours": "17",
+  "newFeatures": [
+   "Registrar vehículos con localizador estándar en Pay 'n' Spray",
+   "Cut-off Tool para contenedores SCOOP",
+   "Snap Gun y joyerías (Yasmani)",
+   "Laboratorios de Kitty Litter (Tyrone)",
+   "Dye Pack Jammer: bancos pequeños, Payday Loans y cajeros",
+   "Key Cloner y encargos de Randy",
+   "Carreras ilegales",
+   "Cadenas de Yago, Andy, Papa Audacity y Dodos Rising"
+  ]
+ },
+ {
+  "number": 4,
+  "name": "Vice City, Baby",
+  "safeSummary": "Nueva base junto a la playa. Es el capítulo más largo. Durante un tramo, Jason y Lucia no pueden verse en público.",
+  "approxHours": "19",
+  "newFeatures": [
+   "BuckMe Black: 2 000 000 $ de límite",
+   "Un vehículo de lujo para cada uno",
+   "Encargos de Pilot Pete",
+   "Registrar localizadores avanzados (tras ¡Dale Mamba!)",
+   "Cámaras acorazadas (al final del capítulo)",
+   "Soplos de furgones de Yasmani"
+  ]
+ },
+ {
+  "number": 5,
+  "name": "Top of the World, Ma",
+  "safeSummary": "El desenlace. Las primeras misiones van seguidas, sin modo libre. Luego hay un último descanso antes del final.",
+  "approxHours": "6",
+  "newFeatures": [
+   "Ático de Pegassi Residences",
+   "Elegir final",
+   "Lista del 100 % (tras los créditos)",
+   "Trucos (tras los créditos)"
+  ]
+ }
+]

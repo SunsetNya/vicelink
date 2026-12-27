@@ -1,0 +1,16 @@
+name: Wrong or missing data
+description: "A location, code, trophy or guide that is not right"
+labels: [data]
+body:
+  - type: input
+    id: entry
+    attributes: { label: "Which entry?", placeholder: "Trophy Little Boxes, step 3" }
+    validations: { required: true }
+  - type: textarea
+    id: wrong
+    attributes: { label: "What is wrong and what should it say?" }
+    validations: { required: true }
+  - type: textarea
+    id: source
+    attributes: { label: "Where does it come from?", description: "A link, a video or your own screenshot. It cannot be changed without a source." }
+    validations: { required: true }

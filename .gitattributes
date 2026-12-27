@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.webp binary
+*.png binary
+*.jpg binary
+*.bin binary
+app/Resources/data/*.json linguist-generated
+app/Resources/map/*.geojson linguist-generated

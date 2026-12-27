@@ -1,0 +1,33 @@
+# Checks syntax, texts and guides, and runs the core (search, plans, routes, clock and screenshot reader) on Linux with the real data.
+name: Core
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  core:
+    runs-on: ubuntu-latest
+    container: swift:latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - name: Texts and guides
+        run: |
+          apt-get -qq update && apt-get -qq install -y python3 > /dev/null
+          python3 -I tools/check_strings.py && python3 -I tools/validate.py
+          python3 -I tools/bundle.py > /dev/null && git config --global --add safe.directory "$PWD"
+      - name: Syntax of the whole app
+        shell: bash
+        run: |
+          find app tools -name '*.swift' -print0 | xargs -0 -P 4 -n 1 sh -c 'swiftc -frontend -parse -swift-version 5 -enable-bare-slash-regex "$0" 2>&1' | grep "error:" | sort -u > e.txt || true
+          cat e.txt; test ! -s e.txt && echo "no syntax errors"
+      - name: Run the core with the real data
+        shell: bash
+        run: |
+          mkdir -p n && cp app/Shared/Localization.swift app/ViceLink/Core/{LeonidaClock,Gps,Planner,Models,SearchEngine,SearchLanguage,ControllerButtons}.swift app/ViceLink/Capture/ProgressReader.swift tools/linux/*.swift n/
+          sed -i -E '/^import (CoreLocation|Vision|CoreGraphics|NaturalLanguage|Observation)/d' n/*.swift
+          sed -i -e '/^    @concurrent$/d' -e '/static func read(_ image: CGImage/,/^    }$/d' n/ProgressReader.swift
+          (echo "import Foundation"; awk '/^\/\/\/ Where a piece of progress comes from/{p=1} /^nonisolated struct Mark:/{p=0} /^nonisolated struct Tally:/{p=1} /^nonisolated struct CustomMarker:/{p=0} /^\/\/\/ Something that can be done/{p=1} /^nonisolated struct ActiveGoal:/{p=0} p' app/ViceLink/Core/SaveGame.swift) > n/parts.swift
+          swiftc -O -swift-version 5 -enable-bare-slash-regex -enable-upcoming-feature NonisolatedNonsendingByDefault -default-isolation MainActor n/*.swift -o core 2>&1 > c.txt || (grep "error:" c.txt | sort -u; exit 1)
+          cp -r app/Resources/map . && ./core app/Resources en && ./core app/Resources es

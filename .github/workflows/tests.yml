@@ -1,0 +1,54 @@
+# Runs the unit tests and the UI tours on a simulated iPhone, split over several Macs at once.
+name: Tests
+on:
+  push:
+    branches: [main]
+    paths: ["app/**", "tools/ci_tests.sh", ".github/workflows/tests.yml"]
+  workflow_dispatch:
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  simulator:
+    name: ${{ matrix.group }}
+    runs-on: ${{ vars.RUNNER || 'macos-26-intel' }}
+    timeout-minutes: 50
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { group: unit, only: "" }
+          - { group: screens, only: "testWelcome testScreens testPlanAndSearch testSpanishAndXbox" }
+          - { group: map, only: "testMap testDragging" }
+          - { group: trophy, only: "testCelebration testDoubleTappingTheCelebration testTrophyWhileGuideIsOpen" }
+    env: { ONLY: "${{ matrix.only }}" }
+    defaults: { run: { working-directory: app } }
+    steps:
+      - uses: actions/checkout@v5
+      - name: Prepare
+        run: bash ../tools/ci_tests.sh prepare
+      - name: Build the tests
+        timeout-minutes: 16
+        run: bash ../tools/ci_tests.sh build
+      - name: Boot the simulator
+        timeout-minutes: 18
+        run: bash ../tools/ci_tests.sh boot
+      - name: Unit tests
+        if: matrix.group == 'unit'
+        timeout-minutes: 7
+        run: bash ../tools/ci_tests.sh unit
+      - name: UI tour with pictures
+        if: matrix.group != 'unit'
+        timeout-minutes: 15
+        run: bash ../tools/ci_tests.sh tour
+      - if: always()
+        uses: actions/upload-artifact@v5
+        with:
+          name: tests-${{ matrix.group }}
+          path: |
+            /tmp/vicelink-shots
+            app/*.log
+            app/*.ips
+          retention-days: 7

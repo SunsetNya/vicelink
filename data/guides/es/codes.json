@@ -1,0 +1,4549 @@
+[
+ {
+  "id": "kingpin-bowling",
+  "kind": "safe",
+  "what": "Caja fuerte de Kingpin Bowling",
+  "safeWhat": "Caja fuerte de Kingpin Bowling",
+  "value": "0300",
+  "place": "Despacho del fondo, junto al estante con dos bolos",
+  "region": "Port Gellhorn",
+  "note": "Funciona aunque no hayas visto el mapa.",
+  "whereTheClueIs": "En el mapa de pared del despacho de arriba de Brooks Boatworks, abajo a la derecha. La nota de la bolera solo tiene códigos tachados.",
+  "possible": [],
+  "seenList": [],
+  "loc": "safe-015",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "Output Lag: cajas, garajes y puertas",
+    "url": "https://outputlag.com/guides/gta-6-safe-garage-codes/"
+   },
+   {
+    "title": "GTA Boss: códigos de cajas",
+    "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/kingpin-bowling/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-015/"
+   }
+  ]
+ },
+ {
+  "id": "brooks-boatworks",
+  "kind": "safe",
+  "what": "Caja fuerte de Brooks Boatworks",
+  "safeWhat": "Caja fuerte de Brooks Boatworks",
+  "value": "6823",
+  "place": "Planta alta del almacén principal, pasada la mesa de billar",
+  "region": "Port Gellhorn",
+  "note": "Hay otra caja sin teclado en el complejo: se abre con Break Open.",
+  "whereTheClueIs": "En el mapa de pared del despacho de arriba, en el edificio gris del este. También en el cuaderno de la caja de la Stash House de Kolt.",
+  "possible": [],
+  "seenList": [],
+  "loc": "safe-004",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "Output Lag: cajas, garajes y puertas",
+    "url": "https://outputlag.com/guides/gta-6-safe-garage-codes/"
+   },
+   {
+    "title": "GTA Boss: códigos de cajas",
+    "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/brooks-boatworks/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-004/"
+   }
+  ]
+ },
+ {
+  "id": "la-cascara-motel",
+  "kind": "safe",
+  "what": "Caja fuerte de La Cascara Motel",
+  "safeWhat": "Caja fuerte de La Cascara Motel",
+  "value": "6969",
+  "place": "Habitación del teniente, planta alta, tras la puerta de malla",
+  "region": "Port Gellhorn",
+  "note": null,
+  "whereTheClueIs": "En el mapa de pared de Brooks Boatworks.",
+  "possible": [],
+  "seenList": [],
+  "loc": "safe-009",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "Output Lag: cajas, garajes y puertas",
+    "url": "https://outputlag.com/guides/gta-6-safe-garage-codes/"
+   },
+   {
+    "title": "GTA Boss: códigos de cajas",
+    "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/la-cascara-motel/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-009/"
+   }
+  ]
+ },
+ {
+  "id": "sunrise-rv-park",
+  "kind": "safe",
+  "what": "Caja fuerte del embarcadero de Sunrise RV Park",
+  "safeWhat": "Caja fuerte del embarcadero de Sunrise RV Park",
+  "value": "6769",
+  "place": "Almacén del muelle, al lado del cartel Live Bait & Tackle",
+  "region": "Grassrivers",
+  "note": null,
+  "whereTheClueIs": "En el cuaderno de la cabaña con el cartel del parque, junto a la caja pequeña: el número está rodeado en rojo.",
+  "possible": [],
+  "seenList": [],
+  "loc": "safe-039",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "Output Lag: cajas, garajes y puertas",
+    "url": "https://outputlag.com/guides/gta-6-safe-garage-codes/"
+   },
+   {
+    "title": "GTA Boss: códigos de cajas",
+    "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/sunrise-rv-park/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-039/"
+   }
+  ]
+ },
+ {
+  "id": "nova-auto-junkyard",
+  "kind": "safe",
+  "what": "Caja fuerte de Nova Auto Junkyard",
+  "safeWhat": "Caja fuerte de Nova Auto Junkyard",
+  "value": "7777",
+  "place": "Oficina del garaje, junto al autobús escolar amarillo",
+  "region": "Hamlet",
+  "note": null,
+  "whereTheClueIs": "Pintado en la pared, detrás de la caja. Es también la matrícula del Teniente Manana del garaje contiguo.",
+  "possible": [],
+  "seenList": [],
+  "loc": "safe-036",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "Output Lag: cajas, garajes y puertas",
+    "url": "https://outputlag.com/guides/gta-6-safe-garage-codes/"
+   },
+   {
+    "title": "GTA Boss: códigos de cajas",
+    "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/nova-auto-junkyard/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-036/"
+   }
+  ]
+ },
+ {
+  "id": "farm-fix",
+  "kind": "safe",
+  "what": "Caja fuerte del laboratorio Farm Fix",
+  "safeWhat": "Caja fuerte del laboratorio Farm Fix",
+  "value": "2121",
+  "place": "Oficina de arriba",
+  "region": "Leonard County",
+  "note": null,
+  "whereTheClueIs": "En una libreta del laboratorio de abajo, rodeado en rojo.",
+  "possible": [],
+  "seenList": [],
+  "loc": "safe-012",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "Output Lag: cajas, garajes y puertas",
+    "url": "https://outputlag.com/guides/gta-6-safe-garage-codes/"
+   },
+   {
+    "title": "GTA Boss: códigos de cajas",
+    "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/farm-fix-meth-lab/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-012/"
+   }
+  ]
+ },
+ {
+  "id": "thirsty-wolf",
+  "kind": "safe",
+  "what": "Caja fuerte de The Thirsty Wolf",
+  "safeWhat": "Caja fuerte de The Thirsty Wolf",
+  "value": "1982",
+  "place": "Sala trasera del bar, junto al sofá y la puerta del patio",
+  "region": "Ambrosia",
+  "note": null,
+  "whereTheClueIs": "Es el año de fundación de la banda, en la bandera negra de la sala trasera.",
+  "possible": [],
+  "seenList": [],
+  "loc": "safe-011",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "Output Lag: cajas, garajes y puertas",
+    "url": "https://outputlag.com/guides/gta-6-safe-garage-codes/"
+   },
+   {
+    "title": "GTA Boss: códigos de cajas",
+    "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/biker-hideout/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-011/"
+   }
+  ]
+ },
+ {
+  "id": "janjaks-garage",
+  "kind": "safe",
+  "what": "Caja fuerte de Janjak's Garage",
+  "safeWhat": "Caja fuerte de Janjak's Garage",
+  "value": "4444",
+  "place": "Oficina trasera, entre estantes",
+  "region": "La Perle, Vice City",
+  "note": null,
+  "whereTheClueIs": "En una nota de la nevera, junto a la oficina. También en la matrícula del Tulip rosa.",
+  "possible": [],
+  "seenList": [],
+  "loc": "safe-022",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "Output Lag: cajas, garajes y puertas",
+    "url": "https://outputlag.com/guides/gta-6-safe-garage-codes/"
+   },
+   {
+    "title": "GTA Boss: códigos de cajas",
+    "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/janjaks-garage/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-022/"
+   }
+  ]
+ },
+ {
+  "id": "drip-drops",
+  "kind": "safe",
+  "what": "Segunda caja de Drip Drops",
+  "safeWhat": "Segunda caja de Drip Drops",
+  "value": "4124",
+  "place": "Al otro lado del callejón: apartamento 12 de la planta alta, tercera puerta por la derecha",
+  "region": "La Perle, Vice City",
+  "note": null,
+  "whereTheClueIs": "En la libreta que hay dentro de la primera caja, la pequeña de la trastienda, que se fuerza sin código.",
+  "possible": [],
+  "seenList": [],
+  "loc": "safe-018",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "Output Lag: cajas, garajes y puertas",
+    "url": "https://outputlag.com/guides/gta-6-safe-garage-codes/"
+   },
+   {
+    "title": "GTA Boss: códigos de cajas",
+    "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/illegal-sneaker-trade/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-018/"
+   }
+  ]
+ },
+ {
+  "id": "casa-guardia-safe",
+  "kind": "safe",
+  "what": "Caja fuerte de Casa Guardia",
+  "safeWhat": "Caja fuerte de Casa Guardia",
+  "value": "1965",
+  "place": "Oficina de la planta alta",
+  "region": "Little Cuba, Vice City",
+  "note": null,
+  "whereTheClueIs": "En el mapa de pared de la oficina de Saber Shipping Facility (Balsero), junto a «Meetup Spot».",
+  "possible": [],
+  "seenList": [],
+  "loc": "safe-027",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "GTA BOOM: cajas, garajes y contraseñas",
+    "url": "https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af"
+   },
+   {
+    "title": "GTA Boss: códigos de cajas",
+    "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/casa-guardia/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-027/"
+   }
+  ]
+ },
+ {
+  "id": "saber-shipping-yard",
+  "kind": "safe",
+  "what": "Caja fuerte de Saber Shipping Yard",
+  "safeWhat": "Caja fuerte de Saber Shipping Yard",
+  "value": "8046",
+  "place": "Oficina del almacén, en el muelle",
+  "region": "Little Cuba, Vice City",
+  "note": "No la confundas con Saber Shipping Facility: son dos sitios.",
+  "whereTheClueIs": "En el mapa de pared de la oficina de Saber Shipping Facility (Balsero), junto a «Botas».",
+  "possible": [],
+  "seenList": [],
+  "loc": "safe-029",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "GTA BOOM: cajas, garajes y contraseñas",
+    "url": "https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af"
+   },
+   {
+    "title": "GTA Boss: códigos de cajas",
+    "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/saber-shipping-yard/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-029/"
+   }
+  ]
+ },
+ {
+  "id": "saber-shipping-facility",
+  "kind": "safe",
+  "what": "Caja fuerte de Saber Shipping Facility",
+  "safeWhat": "Caja fuerte de Saber Shipping Facility",
+  "value": "1122",
+  "place": "Oficina del edificio principal",
+  "region": "Balsero, Vice City",
+  "note": "A veces la caja ya está abierta.",
+  "whereTheClueIs": "En el mapa de pared de su propia oficina, junto a «Oficina».",
+  "possible": [],
+  "seenList": [],
+  "loc": "safe-026",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "GTA BOOM: cajas, garajes y contraseñas",
+    "url": "https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af"
+   },
+   {
+    "title": "Alcast HQ: códigos",
+    "url": "https://alcasthq.com/gta-6-codes/"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/saber-shipping-facility/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-026/"
+   }
+  ]
+ },
+ {
+  "id": "leonida-carrier",
+  "kind": "safe",
+  "what": "Caja fuerte de Leonida Carrier Warehouse",
+  "safeWhat": "Caja fuerte de Leonida Carrier Warehouse",
+  "value": "9256",
+  "place": "Oficina verde; se entra por la trampilla del tejado",
+  "region": "Balsero, Vice City",
+  "note": null,
+  "whereTheClueIs": "En un correo del portátil de la oficina que hay entre la caja y el almacén.",
+  "possible": [],
+  "seenList": [],
+  "loc": "safe-023",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "Output Lag: cajas, garajes y puertas",
+    "url": "https://outputlag.com/guides/gta-6-safe-garage-codes/"
+   },
+   {
+    "title": "FinalBoss: cajas fuertes",
+    "url": "https://finalboss.io/gta-6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/leonida-carrier-warehouse/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-023/"
+   }
+  ]
+ },
+ {
+  "id": "watson-bay-safehouse",
+  "kind": "safe",
+  "what": "Caja fuerte de Watson Bay Safehouse",
+  "safeWhat": "Caja fuerte de Watson Bay Safehouse",
+  "value": "1819",
+  "place": "Cocina, debajo del microondas",
+  "region": "Watson Bay",
+  "note": null,
+  "whereTheClueIs": "Última línea de un correo del ordenador de la cocina.",
+  "possible": [],
+  "seenList": [],
+  "loc": "safe-034",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "GTA BOOM: cajas, garajes y contraseñas",
+    "url": "https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af"
+   },
+   {
+    "title": "GTA Boss: códigos de cajas",
+    "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/watson-bay-safehouse/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-034/"
+   }
+  ]
+ },
+ {
+  "id": "palmer-fishing",
+  "kind": "safe",
+  "what": "Caja fuerte de Palmer Fishing Warehouse",
+  "safeWhat": "Caja fuerte de Palmer Fishing Warehouse",
+  "value": "1886",
+  "place": "Esquina de la planta alta",
+  "region": "Bobcat Key",
+  "note": null,
+  "whereTheClueIs": "En el ordenador de la planta baja del edificio norte.",
+  "possible": [],
+  "seenList": [],
+  "loc": "safe-035",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "FinalBoss: cajas fuertes",
+    "url": "https://finalboss.io/gta-6-safe-codes"
+   },
+   {
+    "title": "Alcast HQ: códigos",
+    "url": "https://alcasthq.com/gta-6-codes/"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/palmer-fishing-warehouse/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-035/"
+   }
+  ]
+ },
+ {
+  "id": "chatfield-storage",
+  "kind": "safe",
+  "what": "Caja fuerte de Chatfield Storage & Logistics",
+  "safeWhat": "Caja fuerte de Chatfield Storage & Logistics",
+  "value": "5800",
+  "place": "Oficina de obra, subiendo la escalera exterior",
+  "region": "Waxman Island, Vice City",
+  "note": null,
+  "whereTheClueIs": "En un correo del portátil que hay dentro de un contenedor abierto del patio.",
+  "possible": [],
+  "seenList": [],
+  "loc": "safe-028",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "GTA BOOM: cajas, garajes y contraseñas",
+    "url": "https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af"
+   },
+   {
+    "title": "GTA Boss: códigos de cajas",
+    "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/chatfield-storage/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-028/"
+   }
+  ]
+ },
+ {
+  "id": "black-eagle-office-door",
+  "kind": "door",
+  "what": "Puerta de la oficina de Black Eagle",
+  "safeWhat": "Puerta de la oficina de Black Eagle",
+  "value": "789987",
+  "place": "Almacén contiguo a la armería",
+  "region": "Balsero, Vice City",
+  "note": null,
+  "whereTheClueIs": "En la armería Black Eagle de al lado: una nota de la sala de personal lleva a una diana; lee sus números de izquierda a derecha.",
+  "possible": [],
+  "seenList": [],
+  "loc": "weapon-spawn-050",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "Output Lag: cajas, garajes y puertas",
+    "url": "https://outputlag.com/guides/gta-6-safe-garage-codes/"
+   },
+   {
+    "title": "GTA BOOM: cajas, garajes y contraseñas",
+    "url": "https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/black-eagle-warehouse-door/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/weapon-spawn-050/"
+   }
+  ]
+ },
+ {
+  "id": "black-eagle-safe",
+  "kind": "safe",
+  "what": "Caja fuerte de Black Eagle",
+  "safeWhat": "Caja fuerte de Black Eagle",
+  "value": "031462",
+  "place": "Oficina del almacén, tras la puerta con teclado",
+  "region": "Balsero, Vice City",
+  "note": null,
+  "whereTheClueIs": "En el ordenador de la misma oficina. Seis cifras, con el cero delante.",
+  "possible": [],
+  "seenList": [],
+  "loc": "safe-305",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "Output Lag: cajas, garajes y puertas",
+    "url": "https://outputlag.com/guides/gta-6-safe-garage-codes/"
+   },
+   {
+    "title": "GTA BOOM: cajas, garajes y contraseñas",
+    "url": "https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/black-eagle-warehouse-safe/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-305/"
+   }
+  ]
+ },
+ {
+  "id": "cigar-import-front",
+  "kind": "door",
+  "what": "Trastienda de Palmis Liquor (Cigar Import Front)",
+  "safeWhat": "Trastienda de Palmis Liquor (Cigar Import Front)",
+  "value": "1426",
+  "place": "Puerta trasera y puerta de detrás del mostrador",
+  "region": "La Perle, Vice City",
+  "note": null,
+  "whereTheClueIs": "Mira al empleado cuando teclea en la puerta, o sácaselo amenazándolo.",
+  "possible": [],
+  "seenList": [],
+  "loc": "gang-operation-029",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "GTA BOOM: cajas, garajes y contraseñas",
+    "url": "https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af"
+   },
+   {
+    "title": "GTA Boss: códigos de cajas",
+    "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/cigar-import-front/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/gang-operation-029/"
+   }
+  ]
+ },
+ {
+  "id": "moonstone-boutique",
+  "kind": "door",
+  "what": "Laboratorio de Moonstone Boutique",
+  "safeWhat": "Laboratorio de Moonstone Boutique",
+  "value": "0420",
+  "place": "Puerta con reja del fondo de la tienda",
+  "region": "Key Lento",
+  "note": "Misión Lab Fees.",
+  "whereTheClueIs": "Te lo dice la dependienta; también está en la libreta del taller.",
+  "possible": [],
+  "seenList": [],
+  "loc": null,
+  "point": {
+   "x": 420.03,
+   "y": 711.58
+  },
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "Output Lag: cajas, garajes y puertas",
+    "url": "https://outputlag.com/guides/gta-6-safe-garage-codes/"
+   },
+   {
+    "title": "GTA BOOM: cajas, garajes y contraseñas",
+    "url": "https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/moonstone-boutique/"
+   }
+  ]
+ },
+ {
+  "id": "brians-lockup",
+  "kind": "door",
+  "what": "Puerta de Brian's Lockup",
+  "safeWhat": "Puerta de Brian's Lockup",
+  "value": "7700",
+  "place": "Trastero junto al club Isla Tropical",
+  "region": "Key Lento",
+  "note": null,
+  "whereTheClueIs": "Te lo da Brian por teléfono durante Lab Fees.",
+  "possible": [],
+  "seenList": [],
+  "loc": "fence-005",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "Output Lag: cajas, garajes y puertas",
+    "url": "https://outputlag.com/guides/gta-6-safe-garage-codes/"
+   },
+   {
+    "title": "GTA BOOM: cajas, garajes y contraseñas",
+    "url": "https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/brians-lockup/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/fence-005/"
+   }
+  ]
+ },
+ {
+  "id": "vamos-grayson",
+  "kind": "garage",
+  "what": "Garaje del Vamos de 1974",
+  "safeWhat": "Garaje del Vamos de 1974",
+  "value": "2727",
+  "place": "Puerta pequeña que mira a la casa",
+  "region": "Grayson, Lummox County",
+  "note": "Abre la puerta grande desde dentro.",
+  "whereTheClueIs": "En las matrículas y números colgados por toda la casa de al lado.",
+  "possible": [],
+  "seenList": [],
+  "loc": "vehicle-request-001",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "Output Lag: cajas, garajes y puertas",
+    "url": "https://outputlag.com/guides/gta-6-safe-garage-codes/"
+   },
+   {
+    "title": "GTA Playbook: códigos de garajes",
+    "url": "https://gtaplaybook.com/gta6/answers/garage-codes/"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/vamos-garage/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/vehicle-request-001/"
+   }
+  ]
+ },
+ {
+  "id": "delights-cabaret",
+  "kind": "safe",
+  "what": "Caja del despacho de Delights",
+  "safeWhat": "Caja del despacho de Delights",
+  "value": "2008",
+  "place": "Despacho de Frankie, pasando por la cocina",
+  "region": "Port Gellhorn",
+  "note": null,
+  "whereTheClueIs": "Te lo manda Vicki por mensaje durante Afternoon Delight.",
+  "possible": [],
+  "seenList": [],
+  "loc": "safe-303",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "Output Lag: cajas, garajes y puertas",
+    "url": "https://outputlag.com/guides/gta-6-safe-garage-codes/"
+   },
+   {
+    "title": "GTA BOOM: cajas, garajes y contraseñas",
+    "url": "https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/delights-cabaret/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-303/"
+   }
+  ]
+ },
+ {
+  "id": "casa-de-empeno-safe-yasmani",
+  "kind": "safe",
+  "what": "Caja de Casa de Empeño (encargo de Yasmani)",
+  "safeWhat": "Caja de Casa de Empeño (encargo de Yasmani)",
+  "value": "1680",
+  "place": "Oficina trasera",
+  "region": "Ocean Beach, Vice City",
+  "note": "Solo vale durante el encargo. Si vuelves a robar, el código cambia.",
+  "whereTheClueIs": "En la tarjeta del encargo, en el mapa.",
+  "possible": [],
+  "seenList": [],
+  "loc": "safe-163",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "GTA BOOM: cajas, garajes y contraseñas",
+    "url": "https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af"
+   },
+   {
+    "title": "Output Lag: cajas, garajes y puertas",
+    "url": "https://outputlag.com/guides/gta-6-safe-garage-codes/"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/casa-de-empeno/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-163/"
+   }
+  ]
+ },
+ {
+  "id": "richardson-jewelry",
+  "kind": "safe",
+  "what": "Caja de Richardson Jewelry (encargo de Yasmani)",
+  "safeWhat": "Caja de Richardson Jewelry (encargo de Yasmani)",
+  "value": "6815",
+  "place": "Esquina noreste de la sala trasera central",
+  "region": "Downtown, Vice City",
+  "note": "Solo vale durante el encargo.",
+  "whereTheClueIs": "En la tarjeta del encargo y en una nota verde de la trastienda.",
+  "possible": [],
+  "seenList": [],
+  "loc": "safe-111",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "GTA BOOM: cajas, garajes y contraseñas",
+    "url": "https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af"
+   },
+   {
+    "title": "Output Lag: cajas, garajes y puertas",
+    "url": "https://outputlag.com/guides/gta-6-safe-garage-codes/"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/richardson-jewelry/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-111/"
+   }
+  ]
+ },
+ {
+  "id": "donovan-banks",
+  "kind": "safe",
+  "what": "Caja de Donovan Banks & Co. (encargo de Yasmani)",
+  "safeWhat": "Caja de Donovan Banks & Co. (encargo de Yasmani)",
+  "value": "0104",
+  "place": "Mitad del pasillo largo de atrás",
+  "region": "Peacock Bay, Vice City",
+  "note": "Solo vale durante el encargo.",
+  "whereTheClueIs": "En la tarjeta del encargo y en una nota del despacho.",
+  "possible": [],
+  "seenList": [
+   "1822"
+  ],
+  "loc": "safe-151",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "GTA BOOM: cajas, garajes y contraseñas",
+    "url": "https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af"
+   },
+   {
+    "title": "Output Lag: cajas, garajes y puertas",
+    "url": "https://outputlag.com/guides/gta-6-safe-garage-codes/"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/donovan-banks/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-151/"
+   }
+  ]
+ },
+ {
+  "id": "first-impressions",
+  "kind": "garage",
+  "what": "Persiana del garaje de First Impressions",
+  "safeWhat": "Persiana del garaje de First Impressions",
+  "value": "2404",
+  "place": "Panel junto a la persiana",
+  "region": "Waxman Island, Vice City",
+  "note": null,
+  "whereTheClueIs": "Se guarda solo en Notas, en tu teléfono, durante la misión.",
+  "possible": [],
+  "seenList": [],
+  "loc": null,
+  "point": {
+   "x": 525.81,
+   "y": 505.68
+  },
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "Output Lag: cajas, garajes y puertas",
+    "url": "https://outputlag.com/guides/gta-6-safe-garage-codes/"
+   },
+   {
+    "title": "GTA BOOM: cajas, garajes y contraseñas",
+    "url": "https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/first-impressions-garage/"
+   }
+  ]
+ },
+ {
+  "id": "kitty-litter-balsero",
+  "kind": "garage",
+  "what": "Laboratorio Kitty Litter del norte de Balsero",
+  "safeWhat": "Laboratorio Kitty Litter del norte de Balsero",
+  "value": "1999",
+  "place": "Teclado a la izquierda de la persiana, tras la verja con la furgoneta de lavandería",
+  "region": "Balsero, Vice City",
+  "note": null,
+  "whereTheClueIs": "En la valla publicitaria de la derecha: son las cuatro primeras cifras del teléfono del anuncio.",
+  "possible": [],
+  "seenList": [],
+  "loc": "kitty-litter-lab-008",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "GTA BOOM: cajas, garajes y contraseñas",
+    "url": "https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af"
+   },
+   {
+    "title": "FinalBoss: cajas fuertes",
+    "url": "https://finalboss.io/gta-6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/kitty-litter-lab/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/kitty-litter-lab-008/"
+   }
+  ]
+ },
+ {
+  "id": "bayside-apartment-laptop",
+  "kind": "computer",
+  "what": "Portátil del apartamento de Bayside",
+  "safeWhat": "Portátil del apartamento de Bayside",
+  "value": "MUFFINS / QUEEN / 15",
+  "place": "Dormitorio del apartamento del capítulo 3",
+  "region": "Bayside, Vice City",
+  "note": null,
+  "whereTheClueIs": "En el propio dormitorio: el perro de la foto, su dibujo con corona y el año del reverso. Se eligen tres respuestas en ese orden.",
+  "possible": [],
+  "seenList": [],
+  "loc": "safehouse-002",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de garajes",
+    "url": "https://gtaplaybook.com/gta6/answers/garage-codes/"
+   },
+   {
+    "title": "GTA BOOM: cajas, garajes y contraseñas",
+    "url": "https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af"
+   },
+   {
+    "title": "Output Lag: cajas, garajes y puertas",
+    "url": "https://outputlag.com/guides/gta-6-safe-garage-codes/"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/chapter-3-laptop-password/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safehouse-002/"
+   }
+  ]
+ },
+ {
+  "id": "del-rio-boulevard-garage",
+  "kind": "garage",
+  "what": "Garaje de Del Rio Boulevard",
+  "safeWhat": "Garaje de Del Rio Boulevard",
+  "value": "92665",
+  "place": "Teclado bajo un lazo rosa pintado, cerca de Auntie’s Place",
+  "region": "La Perle, Vice City",
+  "note": "Ábrelo durante el capítulo 3.",
+  "whereTheClueIs": "En el chat con «Unknown» del portátil del apartamento de Bayside.",
+  "possible": [],
+  "seenList": [],
+  "loc": "garage-016",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de garajes",
+    "url": "https://gtaplaybook.com/gta6/answers/garage-codes/"
+   },
+   {
+    "title": "Output Lag: cajas, garajes y puertas",
+    "url": "https://outputlag.com/guides/gta-6-safe-garage-codes/"
+   },
+   {
+    "title": "GTA BOOM: cajas, garajes y contraseñas",
+    "url": "https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/del-rio-boulevard-garage/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/garage-016/"
+   }
+  ]
+ },
+ {
+  "id": "mall-rats",
+  "kind": "safe",
+  "what": "Caja de la joyería de Mall Rats",
+  "safeWhat": "Caja de la joyería de Mall Rats",
+  "value": "4207",
+  "place": "Trastienda de Legendary Custom Jewelry",
+  "region": "Ocean Beach, Vice City",
+  "note": null,
+  "whereTheClueIs": "La consigue Billy del personal y aparece en pantalla y en Notas.",
+  "possible": [],
+  "seenList": [],
+  "loc": "smash-n-grab-029",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA BOOM: cajas, garajes y contraseñas",
+    "url": "https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af"
+   },
+   {
+    "title": "The Click: cajas fuertes",
+    "url": "https://www.theclick.gg/gta-6-safe-locations/"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/mall-rats-jewelry-store/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/smash-n-grab-029/"
+   }
+  ]
+ },
+ {
+  "id": "hangar-pete",
+  "kind": "safe",
+  "what": "Caja del hangar de Sundown Private Airfield",
+  "safeWhat": "Caja del hangar de Sundown Private Airfield",
+  "value": "3718",
+  "place": "Cuarto trasero, por la puerta roja del hangar",
+  "region": "Leonard County",
+  "note": null,
+  "whereTheClueIs": "Se guarda en Notas durante The Last Mile: Passing the Torch.",
+  "possible": [],
+  "seenList": [],
+  "loc": "safe-307",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "GTA BOOM: cajas, garajes y contraseñas",
+    "url": "https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af"
+   },
+   {
+    "title": "TechWiser: cajas fuertes",
+    "url": "https://techwiser.com/gta-6-safe-code-locations/"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/sundown-airfield-hangar/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-307/"
+   }
+  ]
+ },
+ {
+  "id": "crosstown-police-station-side-door",
+  "kind": "door",
+  "what": "Puerta lateral de la comisaría de Crosstown",
+  "safeWhat": "Puerta lateral de la comisaría de Crosstown",
+  "value": "5270",
+  "place": "Puerta a la derecha de la garita del aparcamiento",
+  "region": "Crosstown, Vice City",
+  "note": null,
+  "whereTheClueIs": "En el mensaje de Randy con el encargo del Infernus.",
+  "possible": [],
+  "seenList": [],
+  "loc": "vehicle-request-011",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA BOOM: cajas, garajes y contraseñas",
+    "url": "https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af"
+   },
+   {
+    "title": "TechWiser: puertas",
+    "url": "https://techwiser.com/gta-6-doors-codes-locations/"
+   },
+   {
+    "title": "OP.GG: códigos",
+    "url": "https://op.gg/gta6/codes"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/vehicle-request-011/"
+   }
+  ]
+ },
+ {
+  "id": "yasmani-rococo-rich",
+  "kind": "safe",
+  "what": "Rococo Rich (soplo de Yasmani)",
+  "safeWhat": "Rococo Rich (soplo de Yasmani)",
+  "value": "5853",
+  "place": "Zona de personal del fondo",
+  "region": "Ocean Beach, Vice City",
+  "note": "Solo vale con el soplo de Yasmani comprado. Sin él, la caja lleva otro código.",
+  "whereTheClueIs": "En la tarjeta del golpe, en el mapa. Yasmani vende el soplo.",
+  "possible": [],
+  "seenList": [],
+  "loc": "safe-166",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: golpes de Yasmani",
+    "url": "https://gtaplaybook.com/gta6/answers/yasmani-robbery-tips/"
+   },
+   {
+    "title": "TechWiser: cajas fuertes",
+    "url": "https://techwiser.com/gta-6-safe-code-locations/"
+   },
+   {
+    "title": "OP.GG: códigos",
+    "url": "https://op.gg/gta6/codes"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/rococo-rich/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-166/"
+   }
+  ]
+ },
+ {
+  "id": "yasmani-icegem",
+  "kind": "safe",
+  "what": "Icegem Diamonds & Watches (soplo de Yasmani)",
+  "safeWhat": "Icegem Diamonds & Watches (soplo de Yasmani)",
+  "value": "2532",
+  "place": "Oficina cerrada, bajo el cartel grande de relojes",
+  "region": "Downtown, Vice City",
+  "note": "Solo vale con el soplo de Yasmani comprado. Sin él, la caja lleva otro código.",
+  "whereTheClueIs": "En la tarjeta del golpe, en el mapa. Yasmani vende el soplo.",
+  "possible": [],
+  "seenList": [],
+  "loc": "smash-n-grab-010",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: golpes de Yasmani",
+    "url": "https://gtaplaybook.com/gta6/answers/yasmani-robbery-tips/"
+   },
+   {
+    "title": "OP.GG: códigos",
+    "url": "https://op.gg/gta6/codes"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/icegem-diamonds-watches/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/smash-n-grab-010/"
+   }
+  ]
+ },
+ {
+  "id": "yasmani-kowalski",
+  "kind": "safe",
+  "what": "Kowalski (soplo de Yasmani)",
+  "safeWhat": "Kowalski (soplo de Yasmani)",
+  "value": "1282",
+  "place": "Oficina tras la puerta de personal",
+  "region": "Waning Sands",
+  "note": "Solo vale con el soplo de Yasmani comprado. Sin él, la caja lleva otro código.",
+  "whereTheClueIs": "En la tarjeta del golpe, en el mapa. Yasmani vende el soplo.",
+  "possible": [],
+  "seenList": [
+   "0601",
+   "9665",
+   "8041",
+   "1887"
+  ],
+  "loc": "safe-118",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: golpes de Yasmani",
+    "url": "https://gtaplaybook.com/gta6/answers/yasmani-robbery-tips/"
+   },
+   {
+    "title": "OP.GG: códigos",
+    "url": "https://op.gg/gta6/codes"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/kowalski-jewelry/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-118/"
+   }
+  ]
+ },
+ {
+  "id": "yasmani-skala",
+  "kind": "safe",
+  "what": "Skala (soplo de Yasmani)",
+  "safeWhat": "Skala (soplo de Yasmani)",
+  "value": "2407",
+  "place": "Cuarto pequeño tras la puerta de personal",
+  "region": "Waning Sands",
+  "note": "Solo vale con el soplo de Yasmani comprado. Sin él, la caja lleva otro código.",
+  "whereTheClueIs": "En la tarjeta del golpe, en el mapa. Yasmani vende el soplo.",
+  "possible": [],
+  "seenList": [
+   "5319"
+  ],
+  "loc": "smash-n-grab-031",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: golpes de Yasmani",
+    "url": "https://gtaplaybook.com/gta6/answers/yasmani-robbery-tips/"
+   },
+   {
+    "title": "OP.GG: códigos",
+    "url": "https://op.gg/gta6/codes"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/skala-diamonds/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/smash-n-grab-031/"
+   }
+  ]
+ },
+ {
+  "id": "yasmani-blanc-giroux",
+  "kind": "safe",
+  "what": "Blanc & Giroux (soplo de Yasmani)",
+  "safeWhat": "Blanc & Giroux (soplo de Yasmani)",
+  "value": "1632",
+  "place": "Oficina de la segunda planta",
+  "region": "Decor District, Vice City",
+  "note": "Solo vale con el soplo de Yasmani comprado. Sin él, la caja lleva otro código.",
+  "whereTheClueIs": "En la tarjeta del golpe, en el mapa. Yasmani vende el soplo.",
+  "possible": [],
+  "seenList": [
+   "2025",
+   "9650"
+  ],
+  "loc": "safe-315",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: golpes de Yasmani",
+    "url": "https://gtaplaybook.com/gta6/answers/yasmani-robbery-tips/"
+   },
+   {
+    "title": "OP.GG: códigos",
+    "url": "https://op.gg/gta6/codes"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-315/"
+   }
+  ]
+ },
+ {
+  "id": "yasmani-roval",
+  "kind": "safe",
+  "what": "Roval Jewelry (soplo de Yasmani)",
+  "safeWhat": "Roval Jewelry (soplo de Yasmani)",
+  "value": "7256",
+  "place": "Cuarto «Office», al final del pasillo de personal",
+  "region": "Decor District, Vice City",
+  "note": "Solo vale con el soplo de Yasmani comprado. Sin él, la caja lleva otro código.",
+  "whereTheClueIs": "En la tarjeta del golpe, en el mapa. Yasmani vende el soplo.",
+  "possible": [],
+  "seenList": [
+   "5734",
+   "3378"
+  ],
+  "loc": "smash-n-grab-023",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: golpes de Yasmani",
+    "url": "https://gtaplaybook.com/gta6/answers/yasmani-robbery-tips/"
+   },
+   {
+    "title": "OP.GG: códigos",
+    "url": "https://op.gg/gta6/codes"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/roval-jewelry/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/smash-n-grab-023/"
+   }
+  ]
+ },
+ {
+  "id": "yasmani-covgari",
+  "kind": "safe",
+  "what": "Covgari (soplo de Yasmani)",
+  "safeWhat": "Covgari (soplo de Yasmani)",
+  "value": "0502",
+  "place": "Taller, tras la puerta blanca del mostrador",
+  "region": "Decor District, Vice City",
+  "note": "Solo vale con el soplo de Yasmani comprado. Sin él, la caja lleva otro código.",
+  "whereTheClueIs": "En la tarjeta del golpe, en el mapa. Yasmani vende el soplo.",
+  "possible": [],
+  "seenList": [
+   "5200",
+   "8429",
+   "7880"
+  ],
+  "loc": "smash-n-grab-024",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "disputed",
+  "sources": [
+   {
+    "title": "GTA Playbook: golpes de Yasmani",
+    "url": "https://gtaplaybook.com/gta6/answers/yasmani-robbery-tips/"
+   },
+   {
+    "title": "OP.GG: códigos",
+    "url": "https://op.gg/gta6/codes"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/covgari-jewelry/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/smash-n-grab-024/"
+   }
+  ]
+ },
+ {
+  "id": "yasmani-fleeca-ocean-beach",
+  "kind": "safe",
+  "what": "Fleeca pequeño de Ocean Beach (soplo de Yasmani)",
+  "safeWhat": "Fleeca pequeño de Ocean Beach (soplo de Yasmani)",
+  "value": "9283",
+  "place": "Cuarto pequeño, junto al baño",
+  "region": "Ocean Beach, Vice City",
+  "note": "Solo vale con el soplo de Yasmani comprado. Sin él, la caja lleva otro código.",
+  "whereTheClueIs": "En la tarjeta del golpe, en el mapa. Yasmani vende el soplo.",
+  "possible": [],
+  "seenList": [],
+  "loc": "safe-190",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: golpes de Yasmani",
+    "url": "https://gtaplaybook.com/gta6/answers/yasmani-robbery-tips/"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/fleeca-credit-check/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-190/"
+   }
+  ]
+ },
+ {
+  "id": "research-station-computer",
+  "kind": "computer",
+  "what": "Ordenador del puesto de investigación",
+  "safeWhat": "Ordenador del puesto de investigación",
+  "value": "CLEAVES",
+  "place": "Casa principal del puesto abandonado",
+  "region": "Pelican Valley",
+  "note": null,
+  "whereTheClueIs": "Rayado en el suelo de una habitación, entre otras palabras tachadas. Antes hay que dar la luz en el cuadro exterior.",
+  "possible": [],
+  "seenList": [],
+  "loc": "safe-070",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "GTA BOOM: cajas, garajes y contraseñas",
+    "url": "https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af"
+   },
+   {
+    "title": "PowerPyx: Pelican Valley Outpost",
+    "url": "https://www.powerpyx.com/gta-6-pelican-valley-outpost-walkthrough/"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/pelican-valley-computer/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-070/"
+   }
+  ]
+ },
+ {
+  "id": "research-station-safe",
+  "kind": "safe",
+  "what": "Caja del puesto de investigación",
+  "safeWhat": "Caja del puesto de investigación",
+  "value": "0072",
+  "place": "Al lado del ordenador",
+  "region": "Pelican Valley",
+  "note": null,
+  "whereTheClueIs": "El ordenador dice «doble éxito»: el único espécimen con éxito es el 0036; dóblalo.",
+  "possible": [],
+  "seenList": [],
+  "loc": "safe-070",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "GTA BOOM: cajas, garajes y contraseñas",
+    "url": "https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af"
+   },
+   {
+    "title": "PowerPyx: Pelican Valley Outpost",
+    "url": "https://www.powerpyx.com/gta-6-pelican-valley-outpost-walkthrough/"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/pelican-valley-outpost/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-070/"
+   }
+  ]
+ },
+ {
+  "id": "station-dock-hut",
+  "kind": "door",
+  "what": "Caseta del muelle del puesto",
+  "safeWhat": "Caseta del muelle del puesto",
+  "value": "0212",
+  "place": "Final de la pasarela",
+  "region": "Pelican Valley",
+  "note": null,
+  "whereTheClueIs": "En la nota que hay dentro de la caja 0072.",
+  "possible": [],
+  "seenList": [],
+  "loc": "weapon-spawn-024",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "GTA BOOM: cajas, garajes y contraseñas",
+    "url": "https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af"
+   },
+   {
+    "title": "PowerPyx: Pelican Valley Outpost",
+    "url": "https://www.powerpyx.com/gta-6-pelican-valley-outpost-walkthrough/"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/pelican-valley-boathouse/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/weapon-spawn-024/"
+   }
+  ]
+ },
+ {
+  "id": "burned-trailer-cottonmouth-lake",
+  "kind": "safe",
+  "what": "Caravana quemada de Cottonmouth Lake",
+  "safeWhat": "Caravana quemada de Cottonmouth Lake",
+  "value": "44017",
+  "place": "Encima de la nevera pequeña, debajo del microondas",
+  "region": "Grassrivers",
+  "note": null,
+  "whereTheClueIs": "En las fotos y postales de la pared del dormitorio: una cifra en cada una, de izquierda a derecha. Son cinco.",
+  "possible": [],
+  "seenList": [],
+  "loc": "safe-041",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "GTA BOOM: cajas, garajes y contraseñas",
+    "url": "https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af"
+   },
+   {
+    "title": "GTA Boss: códigos de cajas",
+    "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/cottonmouth-lake-trailer/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-041/"
+   }
+  ]
+ },
+ {
+  "id": "marbelle-hotel",
+  "kind": "safe",
+  "what": "Caja del Marbelle Hotel",
+  "safeWhat": "Caja del Marbelle Hotel",
+  "value": "955214",
+  "place": "Planta baja, por la puerta trasera",
+  "region": "Crosstown, Vice City",
+  "note": null,
+  "whereTheClueIs": "En una nota vieja de la azotea.",
+  "possible": [],
+  "seenList": [],
+  "loc": "safe-102",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "TechWiser: cajas fuertes",
+    "url": "https://techwiser.com/gta-6-safe-code-locations/"
+   },
+   {
+    "title": "GTA Boss: códigos de cajas",
+    "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/marbelle-hotel/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-102/"
+   }
+  ]
+ },
+ {
+  "id": "abandoned-laundromat-belville",
+  "kind": "safe",
+  "what": "Lavandería abandonada de Belville",
+  "safeWhat": "Lavandería abandonada de Belville",
+  "value": "62412",
+  "place": "Caja reforzada de pared",
+  "region": "Belville",
+  "note": null,
+  "whereTheClueIs": "Escrito debajo de la carta coleccionable que hay en un estante.",
+  "possible": [],
+  "seenList": [],
+  "loc": "safe-052",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "TechWiser: cajas fuertes",
+    "url": "https://techwiser.com/gta-6-safe-code-locations/"
+   },
+   {
+    "title": "GTA Boss: códigos de cajas",
+    "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/belville-abandoned-laundry/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-052/"
+   }
+  ]
+ },
+ {
+  "id": "abandoned-house-emerald-springs",
+  "kind": "safe",
+  "what": "Casa abandonada de Emerald Springs",
+  "safeWhat": "Casa abandonada de Emerald Springs",
+  "value": "23554",
+  "place": "Planta baja; se entra por el agujero del tejado",
+  "region": "Kelly County",
+  "note": null,
+  "whereTheClueIs": "Pintado en el tejado de la letrina de al lado; se lee desde el tejado de la casa.",
+  "possible": [],
+  "seenList": [],
+  "loc": "safe-056",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "TechWiser: cajas fuertes",
+    "url": "https://techwiser.com/gta-6-safe-code-locations/"
+   },
+   {
+    "title": "GTA Boss: códigos de cajas",
+    "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/deserted-home/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-056/"
+   }
+  ]
+ },
+ {
+  "id": "capsized-yacht-belpoint",
+  "kind": "safe",
+  "what": "Yate volcado de Belpoint",
+  "safeWhat": "Yate volcado de Belpoint",
+  "value": "731997",
+  "place": "Cabina central del yate",
+  "region": "Capri Sound",
+  "note": null,
+  "whereTheClueIs": "En la pared, junto a la esquina del cuadro verde.",
+  "possible": [],
+  "seenList": [],
+  "loc": "safe-045",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "TechWiser: cajas fuertes",
+    "url": "https://techwiser.com/gta-6-safe-code-locations/"
+   },
+   {
+    "title": "FinalBoss: cajas fuertes",
+    "url": "https://finalboss.io/gta-6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/belpoint-shipwreck/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-045/"
+   }
+  ]
+ },
+ {
+  "id": "gabriella",
+  "kind": "safe",
+  "what": "Caja del carguero Gabriella",
+  "safeWhat": "Caja del carguero Gabriella",
+  "value": "0521",
+  "place": "Cuarto detrás del puente",
+  "region": "Leonida Bay",
+  "note": "El barco se hunde al acabar Maritime Dispute, de Kenton. No se abre con explosivos.",
+  "whereTheClueIs": "Pintado en el barco: 05 en la puerta por la que entras buceando y 21 en la bodega de carga.",
+  "possible": [],
+  "seenList": [],
+  "loc": "safe-057",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "TechWiser: cajas fuertes",
+    "url": "https://techwiser.com/gta-6-safe-code-locations/"
+   },
+   {
+    "title": "The Click: cajas fuertes",
+    "url": "https://www.theclick.gg/gta-6-safe-locations/"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/sunken-ship-gabriella/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-057/"
+   }
+  ]
+ },
+ {
+  "id": "burg-facility-1",
+  "kind": "safe",
+  "what": "Caja de la base submarina BURG",
+  "safeWhat": "Caja de la base submarina",
+  "value": "80085",
+  "place": "Estante, junto al ordenador",
+  "region": "Al oeste de Mile Zero Air Station",
+  "note": null,
+  "whereTheClueIs": "En un correo del ordenador de la misma sala.",
+  "possible": [],
+  "seenList": [],
+  "loc": "safe-336",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "TechWiser: cajas fuertes",
+    "url": "https://techwiser.com/gta-6-safe-code-locations/"
+   },
+   {
+    "title": "The Click: cajas fuertes",
+    "url": "https://www.theclick.gg/gta-6-safe-locations/"
+   },
+   {
+    "title": "Cuaderno Mysteries of Leonida: Four Horsemen",
+    "url": "https://github.com/BeCyberNL/MysteriesOfLeonida/blob/main/mysteries/four-horsemen.md"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/burg-facility-1/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-336/"
+   }
+  ]
+ },
+ {
+  "id": "evergreen-cabin",
+  "kind": "door",
+  "what": "Puerta de arriba de Evergreen Cabin",
+  "safeWhat": "Puerta de arriba de la cabaña del lago",
+  "value": "7304",
+  "place": "Planta alta de la cabaña",
+  "region": "Lake Tallaloko",
+  "note": "No basta con el código: antes hay que fotografiar los correos con el teléfono del juego. El de Marcus Fielding es imprescindible; haz también el de Zanda Burg por si acaso.",
+  "whereTheClueIs": "Cada cifra es un símbolo de un monumento; la tabla está en el correo de Marcus Fielding, en Poppers Convenience Store.",
+  "possible": [],
+  "seenList": [],
+  "loc": "unique-weapon-018",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: Evergreen Cabin",
+    "url": "https://gtaplaybook.com/gta6/answers/evergreen-cabin/"
+   },
+   {
+    "title": "OP.GG: códigos",
+    "url": "https://op.gg/gta6/codes"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/lake-tallaloko-ritual-room/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/unique-weapon-018/"
+   }
+  ]
+ },
+ {
+  "id": "sharktooth-island-bunker-door",
+  "kind": "door",
+  "what": "Puerta del búnker de Sharktooth Island",
+  "safeWhat": "Puerta de un búnker en una isla",
+  "value": "010317",
+  "place": "Entrada del túnel",
+  "region": "Leonard County",
+  "note": null,
+  "whereTheClueIs": "Es la fecha de nacimiento de Russo (mes, día y año). La dice la grabación del piso de José Bermúdez.",
+  "possible": [],
+  "seenList": [],
+  "loc": "easter-egg-151",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "GTA BOOM: cajas, garajes y contraseñas",
+    "url": "https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af"
+   },
+   {
+    "title": "Cuaderno Mysteries of Leonida: Project Rumba",
+    "url": "https://github.com/BeCyberNL/MysteriesOfLeonida/blob/main/mysteries/project-rumba.md"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/presidents-bunker-door/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/easter-egg-151/"
+   }
+  ]
+ },
+ {
+  "id": "russos-safe",
+  "kind": "safe",
+  "what": "Caja fuerte de Russo",
+  "safeWhat": "Caja fuerte del búnker de la isla",
+  "value": "2975",
+  "place": "Despacho del búnker",
+  "region": "Leonard County",
+  "note": null,
+  "whereTheClueIs": "La radio da 5297 y el documento del cajón manda cambiar el orden: 2-3-4-1.",
+  "possible": [],
+  "seenList": [],
+  "loc": "safe-306",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "GTA BOOM: cajas, garajes y contraseñas",
+    "url": "https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af"
+   },
+   {
+    "title": "Cuaderno Mysteries of Leonida: Project Rumba",
+    "url": "https://github.com/BeCyberNL/MysteriesOfLeonida/blob/main/mysteries/project-rumba.md"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/presidents-bunker-safe/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-306/"
+   }
+  ]
+ },
+ {
+  "id": "big-pine-hatch",
+  "kind": "door",
+  "what": "Trampilla de Big Pine",
+  "safeWhat": "Trampilla escondida en un bosque",
+  "value": "085355",
+  "place": "El teclado está en un árbol, al lado",
+  "region": "Mariana County",
+  "note": null,
+  "whereTheClueIs": "La foto de la caja de Russo dice OBSESS: escrito con cifras de calculadora es 085355.",
+  "possible": [],
+  "seenList": [],
+  "loc": "easter-egg-325",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Boss: códigos de cajas",
+    "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-safe-codes"
+   },
+   {
+    "title": "TechWiser: puertas",
+    "url": "https://techwiser.com/gta-6-doors-codes-locations/"
+   },
+   {
+    "title": "Cuaderno Mysteries of Leonida: Project Rumba",
+    "url": "https://github.com/BeCyberNL/MysteriesOfLeonida/blob/main/mysteries/project-rumba.md"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/iaa-black-site-hatch/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/easter-egg-325/"
+   }
+  ]
+ },
+ {
+  "id": "door-next-reception-russos-program",
+  "kind": "door",
+  "what": "Puerta junto a la recepción del programa de Russo",
+  "safeWhat": "Puerta dentro de un búnker secreto",
+  "value": "090607",
+  "place": "Pasillo a la derecha de recepción",
+  "region": "Mariana County",
+  "note": null,
+  "whereTheClueIs": "Los números de las tres camas que siguen enteras en la versión en ruinas, en el orden que dice el teléfono rojo.",
+  "possible": [],
+  "seenList": [],
+  "loc": "easter-egg-325",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Boss: códigos de cajas",
+    "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-safe-codes"
+   },
+   {
+    "title": "Cuaderno Mysteries of Leonida: Project Rumba",
+    "url": "https://github.com/BeCyberNL/MysteriesOfLeonida/blob/main/mysteries/project-rumba.md"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/brainwashing-puzzle-keypad/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/easter-egg-325/"
+   }
+  ]
+ },
+ {
+  "id": "control-room-computer",
+  "kind": "computer",
+  "what": "Ordenador de la sala de control",
+  "safeWhat": "Ordenador de un búnker secreto",
+  "value": "PRESIDENT RUSSO / 0612",
+  "place": "Sala de control, tras la puerta 090607",
+  "region": "Mariana County",
+  "note": null,
+  "whereTheClueIs": "Se resuelve dentro del mismo programa.",
+  "possible": [],
+  "seenList": [],
+  "loc": "easter-egg-325",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "Cuaderno Mysteries of Leonida: Project Rumba",
+    "url": "https://github.com/BeCyberNL/MysteriesOfLeonida/blob/main/mysteries/project-rumba.md"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/easter-egg-325/"
+   },
+   {
+    "title": "Pindrop: códigos",
+    "url": "https://pindrop.gg/gta-6/safe-codes"
+   }
+  ]
+ },
+ {
+  "id": "frampton-bunker",
+  "kind": "door",
+  "what": "Búnker de Frampton Islands",
+  "safeWhat": "Puerta de un búnker en una isla del norte",
+  "value": "3612",
+  "place": "Puerta en la ladera, orilla noroeste",
+  "region": "Frampton Islands",
+  "note": null,
+  "whereTheClueIs": "En una pizarra del laboratorio al que lleva The Final Flush.",
+  "possible": [],
+  "seenList": [],
+  "loc": "easter-egg-064",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA BOOM: cajas, garajes y contraseñas",
+    "url": "https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af"
+   },
+   {
+    "title": "Cuaderno Mysteries of Leonida: Frampton",
+    "url": "https://github.com/BeCyberNL/MysteriesOfLeonida/blob/main/mysteries/frampton-bunker.md"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/frampton-island-bunker/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/easter-egg-064/"
+   }
+  ]
+ },
+ {
+  "id": "password-franks-waffles-contact",
+  "kind": "message",
+  "what": "Contraseña para el contacto de Frank’s Waffles",
+  "safeWhat": "Contraseña de una cita nocturna",
+  "value": "00-00-02",
+  "place": "Frank's Waffles, de noche",
+  "region": "Tequesta, Vice City",
+  "note": null,
+  "whereTheClueIs": "Te llega por mensaje al contestar TRUTH tras escanear un cartel NoFlushers.",
+  "possible": [],
+  "seenList": [],
+  "loc": "random-event-122",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "Output Lag: The Final Flush",
+    "url": "https://outputlag.com/guides/gta-6-the-final-flush-mission/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/random-event-122/"
+   }
+  ]
+ },
+ {
+  "id": "no-flusher-hq",
+  "kind": "garage",
+  "what": "Trastero de CantCloneThis89",
+  "safeWhat": "Trastero al final de las marcas de las alcantarillas",
+  "value": "8554013",
+  "place": "Persiana gris",
+  "region": "Ocean Beach, Vice City",
+  "note": null,
+  "whereTheClueIs": "En el reverso de la nota que hay junto al teclado: dale la vuelta.",
+  "possible": [],
+  "seenList": [],
+  "loc": "waink-curiosity-059",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "Alcast HQ: códigos",
+    "url": "https://alcasthq.com/gta-6-codes/"
+   },
+   {
+    "title": "OP.GG: códigos",
+    "url": "https://op.gg/gta6/codes"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/waink-curiosity-059/"
+   }
+  ]
+ },
+ {
+  "id": "stone-hills",
+  "kind": "door",
+  "what": "Cobertizo de la torre de Stone Hills",
+  "safeWhat": "Cobertizo de la torre de Stone Hills",
+  "value": "69185",
+  "place": "Al pie de la torre de vigilancia",
+  "region": "Mount Kalaga",
+  "note": null,
+  "whereTheClueIs": "En una nota morada del corcho de la cabina de arriba.",
+  "possible": [],
+  "seenList": [],
+  "loc": "yellow-loot-box-231",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de garajes",
+    "url": "https://gtaplaybook.com/gta6/answers/garage-codes/"
+   },
+   {
+    "title": "GTA BOOM: cajas, garajes y contraseñas",
+    "url": "https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af"
+   },
+   {
+    "title": "Alcast HQ: códigos",
+    "url": "https://alcasthq.com/gta-6-codes/"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/mount-kalaga-firewatch-shed/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/yellow-loot-box-231/"
+   }
+  ]
+ },
+ {
+  "id": "nancys-green-garage",
+  "kind": "garage",
+  "what": "Garaje verde de Nancy, cerca de Moreau",
+  "safeWhat": "Garaje verde de Nancy, cerca de Moreau",
+  "value": "6156",
+  "place": "Teclado a la derecha de la puerta lateral",
+  "region": "Lummox County",
+  "note": "Si lo abres sin haber leído el ordenador, el garaje está vacío.",
+  "whereTheClueIs": "En una nota del ordenador de la caseta de la torre de Manifest Canyon. La primera visita está cerrada: vuelve dos días de juego después.",
+  "possible": [],
+  "seenList": [],
+  "loc": "standout-vehicle-006",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de garajes",
+    "url": "https://gtaplaybook.com/gta6/answers/garage-codes/"
+   },
+   {
+    "title": "Output Lag: cajas, garajes y puertas",
+    "url": "https://outputlag.com/guides/gta-6-safe-garage-codes/"
+   },
+   {
+    "title": "GTA BOOM: cajas, garajes y contraseñas",
+    "url": "https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/moreau-garage-nancys-crawler/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/standout-vehicle-006/"
+   }
+  ]
+ },
+ {
+  "id": "red-apple-orchard",
+  "kind": "garage",
+  "what": "Garaje de Red Apple Orchard",
+  "safeWhat": "Garaje de Red Apple Orchard",
+  "value": "360782",
+  "place": "Teclado a la derecha de la persiana",
+  "region": "Manifest Canyon",
+  "note": null,
+  "whereTheClueIs": "En la portada de una revista ManlyGaze del altillo del granero: número 36, julio del 82.",
+  "possible": [],
+  "seenList": [],
+  "loc": "standout-vehicle-294",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de garajes",
+    "url": "https://gtaplaybook.com/gta6/answers/garage-codes/"
+   },
+   {
+    "title": "Output Lag: cajas, garajes y puertas",
+    "url": "https://outputlag.com/guides/gta-6-safe-garage-codes/"
+   },
+   {
+    "title": "GTA Boss: códigos de cajas",
+    "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/red-apple-orchard-garage/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/standout-vehicle-294/"
+   }
+  ]
+ },
+ {
+  "id": "ambrosia-wooden-garage",
+  "kind": "garage",
+  "what": "Garaje de madera al oeste de Ambrosia",
+  "safeWhat": "Garaje de madera al oeste de Ambrosia",
+  "value": "120113",
+  "place": "Junto a la puerta blanca lateral, en Swamp Cabbage Rd",
+  "region": "Frogswater",
+  "note": null,
+  "whereTheClueIs": "En una tarjeta de taller, al final del túnel de fuga al norte de Leonida State Prison.",
+  "possible": [],
+  "seenList": [],
+  "loc": "standout-vehicle-028",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de garajes",
+    "url": "https://gtaplaybook.com/gta6/answers/garage-codes/"
+   },
+   {
+    "title": "Alcast HQ: códigos",
+    "url": "https://alcasthq.com/gta-6-codes/"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/prison-tunnel-garage/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/standout-vehicle-028/"
+   }
+  ]
+ },
+ {
+  "id": "garage-party-house",
+  "kind": "garage",
+  "what": "Garaje de la casa de la fiesta",
+  "safeWhat": "Garaje de la casa de la fiesta",
+  "value": "092319",
+  "place": "Puerta metálica de la planta baja, en Dolphin Drive",
+  "region": "Key Lento",
+  "note": null,
+  "whereTheClueIs": "Es la fecha de una foto enmarcada del vehículo rojo, en la planta alta: 09/23/19.",
+  "possible": [],
+  "seenList": [],
+  "loc": "standout-vehicle-107",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de garajes",
+    "url": "https://gtaplaybook.com/gta6/answers/garage-codes/"
+   },
+   {
+    "title": "Output Lag: cajas, garajes y puertas",
+    "url": "https://outputlag.com/guides/gta-6-safe-garage-codes/"
+   },
+   {
+    "title": "GTA Boss: códigos de cajas",
+    "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-safe-codes"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/key-lento-party-house/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/standout-vehicle-107/"
+   }
+  ]
+ },
+ {
+  "id": "southside-storage",
+  "kind": "garage",
+  "what": "Garaje Southside Storage",
+  "safeWhat": "Garaje Southside Storage",
+  "value": "1010",
+  "place": "Sur de Salton",
+  "region": "Salton, Vice City",
+  "note": null,
+  "whereTheClueIs": "Es el número de los cinco murales 1010. El teclado solo responde cuando los has fotografiado todos.",
+  "possible": [],
+  "seenList": [],
+  "loc": "garage-017",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de garajes",
+    "url": "https://gtaplaybook.com/gta6/answers/garage-codes/"
+   },
+   {
+    "title": "Alcast HQ: códigos",
+    "url": "https://alcasthq.com/gta-6-codes/"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/southside-storage-garage/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/garage-017/"
+   }
+  ]
+ },
+ {
+  "id": "247-ocean-beach",
+  "kind": "safe",
+  "what": "Caja del cuarto morado del 247 de Ocean Beach",
+  "safeWhat": "Caja del cuarto morado del 247 de Ocean Beach",
+  "value": "1739",
+  "place": "Cuarto trasero con luz ultravioleta",
+  "region": "Ocean Beach, Vice City",
+  "note": "La otra caja de la tienda, la de la oficina, cambia en cada partida.",
+  "whereTheClueIs": "Imanes de la nevera: 0, 6, un hueco y 8; el 2 está en el suelo. La libreta manda sumar 1 a cada cifra: 0628 pasa a 1739.",
+  "possible": [],
+  "seenList": [],
+  "loc": "convenience-store-050",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "OP.GG: códigos",
+    "url": "https://op.gg/gta6/codes"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/247-ocean-beach/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/convenience-store-050/"
+   }
+  ]
+ },
+ {
+  "id": "uncle-jacks-bayside",
+  "kind": "safe",
+  "what": "Caja de Uncle Jack’s Liquor de Bayside",
+  "safeWhat": "Caja de Uncle Jack’s Liquor de Bayside",
+  "value": "7869",
+  "place": "Oficina pequeña detrás del almacén",
+  "region": "Bayside, Vice City",
+  "note": "Algunas guías la llaman «Stormy».",
+  "whereTheClueIs": "En un mensaje de Tyson Kowalski, o preguntando al dependiente.",
+  "possible": [],
+  "seenList": [],
+  "loc": "safe-053",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "TechWiser: cajas fuertes",
+    "url": "https://techwiser.com/gta-6-safe-code-locations/"
+   },
+   {
+    "title": "Alcast HQ: códigos",
+    "url": "https://alcasthq.com/gta-6-codes/"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/uncle-jacks-liquor/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-053/"
+   }
+  ]
+ },
+ {
+  "id": "big-day-motel-115",
+  "kind": "safe",
+  "what": "Habitación 115 del Big Day Motel",
+  "safeWhat": "Habitación 115 del Big Day Motel",
+  "value": "4242",
+  "place": "Fondo de la habitación",
+  "region": "Ambrosia",
+  "note": null,
+  "whereTheClueIs": "Lo murmura el hombre de la bañera: activa los subtítulos.",
+  "possible": [],
+  "seenList": [],
+  "loc": "safe-055",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "TechWiser: cajas fuertes",
+    "url": "https://techwiser.com/gta-6-safe-code-locations/"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/big-day-motel-room-115/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-055/"
+   }
+  ]
+ },
+ {
+  "id": "mount-hailes",
+  "kind": "safe",
+  "what": "Tienda de golf de Mount Hailes",
+  "safeWhat": "Tienda de golf de Mount Hailes",
+  "value": "1818",
+  "place": "Despacho del edificio pequeño al norte de la casa club",
+  "region": "Waning Sands",
+  "note": null,
+  "whereTheClueIs": "No hay nota: el número 18 está enmarcado a los dos lados de la puerta de cristal del despacho.",
+  "possible": [],
+  "seenList": [],
+  "loc": "safe-112",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "TechWiser: cajas fuertes",
+    "url": "https://techwiser.com/gta-6-safe-code-locations/"
+   },
+   {
+    "title": "GTA6Help: mapa de cajas",
+    "url": "https://gta6help.com/map/safes/"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/mount-hailes-club/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-112/"
+   }
+  ]
+ },
+ {
+  "id": "payline-loans",
+  "kind": "safe",
+  "what": "Payline Loans 247",
+  "safeWhat": "Payline Loans 247",
+  "value": "1046",
+  "place": "Oficina",
+  "region": "Hamlet",
+  "note": "Se puede robar tras Credit Check.",
+  "whereTheClueIs": "En las tarjetas con números de la sala morada, junto a la oficina: las cifras del código van marcadas.",
+  "possible": [],
+  "seenList": [],
+  "loc": "safe-129",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "OP.GG: códigos",
+    "url": "https://op.gg/gta6/codes"
+   },
+   {
+    "title": "GTA6Help: mapa de cajas",
+    "url": "https://gta6help.com/map/safes/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-129/"
+   }
+  ]
+ },
+ {
+  "id": "royal-bay-marina",
+  "kind": "safe",
+  "what": "Almacén de Royal Bay Marina",
+  "safeWhat": "Almacén de Royal Bay Marina",
+  "value": "0135",
+  "place": "Oficina de arriba",
+  "region": "Watson Bay",
+  "note": null,
+  "whereTheClueIs": "La nota de la oficina dice que son las cuatro últimas cifras del teléfono del cartel.",
+  "possible": [],
+  "seenList": [],
+  "loc": "safe-115",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "OP.GG: códigos",
+    "url": "https://op.gg/gta6/codes"
+   },
+   {
+    "title": "GTA6Help: mapa de cajas",
+    "url": "https://gta6help.com/map/safes/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-115/"
+   }
+  ]
+ },
+ {
+  "id": "storage-unit-southern-ocean-beach",
+  "kind": "safe",
+  "what": "Trastero del sur de Ocean Beach",
+  "safeWhat": "Trastero del sur de Ocean Beach",
+  "value": "02605",
+  "place": "Encima del archivador, en la unidad más al sur",
+  "region": "Ocean Beach, Vice City",
+  "note": null,
+  "whereTheClueIs": "En la caja roja del banco de trabajo. Aparta los palés con la transpaleta para entrar.",
+  "possible": [],
+  "seenList": [],
+  "loc": "safe-109",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "single-source",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-109/"
+   }
+  ]
+ },
+ {
+  "id": "rockridge-5454",
+  "kind": "safe",
+  "what": "Caja de Rockridge, cerca de Parlor Apartments",
+  "safeWhat": "Caja de Rockridge, cerca de Parlor Apartments",
+  "value": "5454",
+  "place": null,
+  "region": "Rockridge, Vice City",
+  "note": null,
+  "whereTheClueIs": null,
+  "possible": [],
+  "seenList": [],
+  "loc": "safe-173",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "single-source",
+  "sources": [
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-173/"
+   },
+   {
+    "title": "GTA6Help: mapa de cajas",
+    "url": "https://gta6help.com/map/safes/"
+   },
+   {
+    "title": "OP.GG: códigos",
+    "url": "https://op.gg/gta6/codes"
+   }
+  ]
+ },
+ {
+  "id": "safe-prearranged-port-gellhorn-robbery",
+  "kind": "safe",
+  "what": "Caja del robo pactado de Port Gellhorn",
+  "safeWhat": "Caja del robo pactado de Port Gellhorn",
+  "value": "6943",
+  "place": "Trastienda",
+  "region": "Port Gellhorn",
+  "note": null,
+  "whereTheClueIs": "Te lo da el cajero cuando lo golpeas, si aceptas su trato.",
+  "possible": [],
+  "seenList": [],
+  "loc": "random-event-846",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "single-source",
+  "sources": [
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/random-event-846/"
+   }
+  ]
+ },
+ {
+  "id": "hamlet-locked-office",
+  "kind": "door",
+  "what": "Oficina cerrada al sur de Hamlet",
+  "safeWhat": "Oficina cerrada al sur de Hamlet",
+  "value": "8651",
+  "place": "Puerta con teclado dentro del edificio",
+  "region": "Hamlet",
+  "note": null,
+  "whereTheClueIs": null,
+  "possible": [],
+  "seenList": [],
+  "loc": "hidden-package-502",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "single-source",
+  "sources": [
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/hidden-package-502/"
+   }
+  ]
+ },
+ {
+  "id": "phone-welcome-to-earth",
+  "kind": "phone",
+  "what": "Teléfono pintado de Welcome to Earth",
+  "safeWhat": "Teléfono de una azotea",
+  "value": "686-555-0170",
+  "place": "Azotea junto a la bahía",
+  "region": "Tequesta, Vice City",
+  "note": null,
+  "whereTheClueIs": "En la pintada de la azotea, junto al círculo de aterrizaje.",
+  "possible": [],
+  "seenList": [],
+  "loc": null,
+  "point": null,
+  "spoilsStory": false,
+  "verification": "single-source",
+  "sources": [
+   {
+    "title": "Cuaderno Mysteries of Leonida (CC BY 4.0)",
+    "url": "https://github.com/BeCyberNL/MysteriesOfLeonida/blob/main/claims/other.md"
+   }
+  ]
+ },
+ {
+  "id": "phone-brians-boat-works",
+  "kind": "phone",
+  "what": "Teléfono de Brian’s Boat Works and Marina",
+  "safeWhat": "Teléfono de Brian’s Boat Works and Marina",
+  "value": "786-555-0109",
+  "place": null,
+  "region": "Key Lento",
+  "note": null,
+  "whereTheClueIs": "En el cartel del negocio de Brian.",
+  "possible": [],
+  "seenList": [],
+  "loc": null,
+  "point": null,
+  "spoilsStory": false,
+  "verification": "single-source",
+  "sources": [
+   {
+    "title": "The Tab: códigos QR y teléfonos",
+    "url": "https://thetab.com/2026/12/10/there-are-some-hidden-secrets-in-the-qr-codes-and-phone-numbers-in-gta-6"
+   }
+  ]
+ },
+ {
+  "id": "south-point",
+  "kind": "door",
+  "what": "Puerta de South Point Airfield",
+  "safeWhat": "Puerta de un laboratorio secreto",
+  "value": null,
+  "place": "Al sur de Hamlet, abajo de las escaleras con luz roja",
+  "region": "Mariana County",
+  "note": "Siempre son las cifras 1, 2, 3 y 4 en otro orden: hay 24 posibles.",
+  "whereTheClueIs": "Cuenta las barras de luz de los cuatro grupos que ves sobre el teclado del sueño, de izquierda a derecha.",
+  "possible": [],
+  "seenList": [
+   "2134",
+   "2341",
+   "2314",
+   "3142",
+   "1324"
+  ],
+  "loc": "easter-egg-019",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA BOOM: cajas, garajes y contraseñas",
+    "url": "https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af"
+   },
+   {
+    "title": "Alcast HQ: códigos",
+    "url": "https://alcasthq.com/gta-6-codes/"
+   },
+   {
+    "title": "Cuaderno Mysteries of Leonida: South Point",
+    "url": "https://github.com/BeCyberNL/MysteriesOfLeonida/blob/main/mysteries/south-point-bunker.md"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/south-point-airfield-bunker/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/easter-egg-019/"
+   }
+  ]
+ },
+ {
+  "id": "tenebrae-lux-phone-number",
+  "kind": "phone",
+  "what": "Teléfono de Tenebrae Lux",
+  "safeWhat": "Teléfono de un videojuego dentro del juego",
+  "value": null,
+  "place": "Dentro del videojuego de la consola JoySystem",
+  "region": null,
+  "note": null,
+  "whereTheClueIs": "Seis anomalías de la sala que se repite dan una cifra cada una; se ordenan por fecha.",
+  "possible": [],
+  "seenList": [],
+  "loc": "easter-egg-185",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "Aftermath: Tenebrae Lux",
+    "url": "https://aftermath.site/tenebrae-lux-gta-vi/"
+   },
+   {
+    "title": "GTA BOOM: cajas, garajes y contraseñas",
+    "url": "https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/easter-egg-185/"
+   }
+  ]
+ },
+ {
+  "id": "fleeca-downtown",
+  "kind": "safe",
+  "what": "Fleeca de Downtown",
+  "safeWhat": "Fleeca de Downtown",
+  "value": null,
+  "place": "Oficina de personal",
+  "region": "Downtown, Vice City",
+  "note": "Uno de estos: 2155, 0541, 8794, 1641 o 3652. Mira la pista o pruébalos: si fallas solo sale «Wrong safe code», y nadie habla de bloqueos.",
+  "whereTheClueIs": "Correo de Gruppe Sechs en el ordenador de seguridad, o el personal.",
+  "possible": [
+   "2155",
+   "0541",
+   "8794",
+   "1641",
+   "3652"
+  ],
+  "seenList": [
+   "2155",
+   "3652"
+  ],
+  "loc": "safe-147",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "FinalBoss: cajas fuertes",
+    "url": "https://finalboss.io/gta-6-safe-codes"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-147/"
+   }
+  ]
+ },
+ {
+  "id": "fleeca-vcia",
+  "kind": "safe",
+  "what": "Fleeca de VCIA",
+  "safeWhat": "Fleeca de VCIA",
+  "value": null,
+  "place": "Oficina, junto a los archivadores",
+  "region": "VCIA, Vice City",
+  "note": "Uno de estos: 2155, 0541, 8794, 1641 o 3652. Mira la pista o pruébalos: si fallas solo sale «Wrong safe code», y nadie habla de bloqueos.",
+  "whereTheClueIs": "Nota amarilla o correo del ordenador de seguridad.",
+  "possible": [
+   "2155",
+   "0541",
+   "8794",
+   "1641",
+   "3652"
+  ],
+  "seenList": [
+   "3652",
+   "0541"
+  ],
+  "loc": "safe-181",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "FinalBoss: cajas fuertes",
+    "url": "https://finalboss.io/gta-6-safe-codes"
+   },
+   {
+    "title": "GTA BOOM: cajas, garajes y contraseñas",
+    "url": "https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-181/"
+   }
+  ]
+ },
+ {
+  "id": "fleeca-peacock-bay",
+  "kind": "safe",
+  "what": "Fleeca de Peacock Bay",
+  "safeWhat": "Fleeca de Peacock Bay",
+  "value": null,
+  "place": "Oficina del centro comercial",
+  "region": "Peacock Bay, Vice City",
+  "note": "Uno de estos: 2155, 0541, 8794, 1641 o 3652. Mira la pista o pruébalos: si fallas solo sale «Wrong safe code», y nadie habla de bloqueos.",
+  "whereTheClueIs": "Ordenador de la oficina, en Bounty Plaza Mall: la fila marcada como válida.",
+  "possible": [
+   "2155",
+   "0541",
+   "8794",
+   "1641",
+   "3652"
+  ],
+  "seenList": [
+   "1641"
+  ],
+  "loc": "safe-150",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "FinalBoss: cajas fuertes",
+    "url": "https://finalboss.io/gta-6-safe-codes"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-150/"
+   }
+  ]
+ },
+ {
+  "id": "fleeca-washington-beach",
+  "kind": "safe",
+  "what": "Fleeca de Washington Beach",
+  "safeWhat": "Fleeca de Washington Beach",
+  "value": null,
+  "place": "Oficina",
+  "region": "Washington Beach, Vice City",
+  "note": "Uno de estos: 2155, 0541, 8794, 1641 o 3652. Mira la pista o pruébalos: si fallas solo sale «Wrong safe code», y nadie habla de bloqueos.",
+  "whereTheClueIs": "El personal, u ordenador de la oficina. Es la primera de Credit Check.",
+  "possible": [
+   "2155",
+   "0541",
+   "8794",
+   "1641",
+   "3652"
+  ],
+  "seenList": [
+   "0541",
+   "2155",
+   "1641",
+   "3652"
+  ],
+  "loc": "safe-160",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "OP.GG: códigos",
+    "url": "https://op.gg/gta6/codes"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/fleeca-credit-check/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-160/"
+   }
+  ]
+ },
+ {
+  "id": "fleeca-thompson",
+  "kind": "safe",
+  "what": "Fleeca de Ocean Beach (Thompson)",
+  "safeWhat": "Fleeca de Ocean Beach (Thompson)",
+  "value": null,
+  "place": "Oficina",
+  "region": "Ocean Beach, Vice City",
+  "note": "Uno de estos: 4519, 9142, 6267, 8140, 2892, 7244, 5228 o 1747. Mira la pista o pruébalos: si fallas solo sale «Wrong safe code», y nadie habla de bloqueos.",
+  "whereTheClueIs": "Correo del personal, o el cajero. Es la tercera de Credit Check.",
+  "possible": [
+   "4519",
+   "9142",
+   "6267",
+   "8140",
+   "2892",
+   "7244",
+   "5228",
+   "1747"
+  ],
+  "seenList": [
+   "5228",
+   "8140",
+   "1747",
+   "2892"
+  ],
+  "loc": "safe-170",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "FinalBoss: cajas fuertes",
+    "url": "https://finalboss.io/gta-6-safe-codes"
+   },
+   {
+    "title": "OP.GG: códigos",
+    "url": "https://op.gg/gta6/codes"
+   },
+   {
+    "title": "The Click: cajas fuertes",
+    "url": "https://www.theclick.gg/gta-6-safe-locations/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-170/"
+   }
+  ]
+ },
+ {
+  "id": "fleeca-key-lento",
+  "kind": "safe",
+  "what": "Fleeca de Key Lento",
+  "safeWhat": "Fleeca de Key Lento",
+  "value": null,
+  "place": "Oficina trasera",
+  "region": "Key Lento",
+  "note": "Uno de estos: 4519, 9142, 6267, 8140, 2892, 7244, 5228 o 1747. Mira la pista o pruébalos: si fallas solo sale «Wrong safe code», y nadie habla de bloqueos.",
+  "whereTheClueIs": "Pantalla «Fleeca Security Management» del ordenador de la oficina.",
+  "possible": [
+   "4519",
+   "9142",
+   "6267",
+   "8140",
+   "2892",
+   "7244",
+   "5228",
+   "1747"
+  ],
+  "seenList": [
+   "4519",
+   "1747"
+  ],
+  "loc": "safe-049",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "single-source",
+  "sources": [
+   {
+    "title": "FinalBoss: cajas fuertes",
+    "url": "https://finalboss.io/gta-6-safe-codes"
+   },
+   {
+    "title": "GTA6Help: mapa de cajas",
+    "url": "https://gta6help.com/map/safes/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-049/"
+   }
+  ]
+ },
+ {
+  "id": "lombank-downtown",
+  "kind": "safe",
+  "what": "Lombank de Downtown",
+  "safeWhat": "Lombank de Downtown",
+  "value": null,
+  "place": "Oficina",
+  "region": "Downtown, Vice City",
+  "note": "Uno de estos: 6749, 8256, 1561, 1264 o 2935. Mira la pista o pruébalos: si fallas solo sale «Wrong safe code», y nadie habla de bloqueos.",
+  "whereTheClueIs": "Hoja «Lombank Task Manager» del ordenador de seguridad.",
+  "possible": [
+   "6749",
+   "8256",
+   "1561",
+   "1264",
+   "2935"
+  ],
+  "seenList": [
+   "2935",
+   "1264",
+   "6749"
+  ],
+  "loc": "safe-146",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "FinalBoss: cajas fuertes",
+    "url": "https://finalboss.io/gta-6-safe-codes"
+   },
+   {
+    "title": "The Click: cajas fuertes",
+    "url": "https://www.theclick.gg/gta-6-safe-locations/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-146/"
+   }
+  ]
+ },
+ {
+  "id": "ocean-beach-lombank-small-one",
+  "kind": "safe",
+  "what": "Lombank de Ocean Beach, la pequeña",
+  "safeWhat": "Lombank de Ocean Beach, la pequeña",
+  "value": null,
+  "place": "Oficina",
+  "region": "Vice Beach, Vice City",
+  "note": "Uno de estos: 6749, 8256, 1561, 1264 o 2935. Mira la pista o pruébalos: si fallas solo sale «Wrong safe code», y nadie habla de bloqueos.",
+  "whereTheClueIs": "Correo «New safe key code» o nota rosa del ordenador de seguridad.",
+  "possible": [
+   "6749",
+   "8256",
+   "1561",
+   "1264",
+   "2935"
+  ],
+  "seenList": [
+   "2935",
+   "6749",
+   "1264"
+  ],
+  "loc": "safe-164",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "FinalBoss: cajas fuertes",
+    "url": "https://finalboss.io/gta-6-safe-codes"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-164/"
+   }
+  ]
+ },
+ {
+  "id": "ocean-beach-lombank-big-one",
+  "kind": "safe",
+  "what": "Lombank de Ocean Beach, la grande del sur",
+  "safeWhat": "Lombank de Ocean Beach, la grande del sur",
+  "value": null,
+  "place": "Oficina, enfrente de la cámara",
+  "region": "Ocean Beach, Vice City",
+  "note": "Uno de estos: 6749, 8256, 1561, 1264 o 2935. Mira la pista o pruébalos: si fallas solo sale «Wrong safe code», y nadie habla de bloqueos.",
+  "whereTheClueIs": "Correo del ordenador de la sala de seguridad, bajo los monitores.",
+  "possible": [
+   "6749",
+   "8256",
+   "1561",
+   "1264",
+   "2935"
+  ],
+  "seenList": [
+   "1561",
+   "1264",
+   "8256"
+  ],
+  "loc": "safe-172",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "GTA BOOM: cajas, garajes y contraseñas",
+    "url": "https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af"
+   },
+   {
+    "title": "FinalBoss: cajas fuertes",
+    "url": "https://finalboss.io/gta-6-safe-codes"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-172/"
+   }
+  ]
+ },
+ {
+  "id": "shorefront-ocean-beach",
+  "kind": "safe",
+  "what": "Shorefront de Ocean Beach, la grande",
+  "safeWhat": "Shorefront de Ocean Beach, la grande",
+  "value": null,
+  "place": "Oficina trasera, junto a los archivadores negros",
+  "region": "Ocean Beach, Vice City",
+  "note": "Uno de estos: 4265, 7148, 4300, 0285 o 9640. Mira la pista o pruébalos: si fallas solo sale «Wrong safe code», y nadie habla de bloqueos.",
+  "whereTheClueIs": "Correo «Shorefront Security Management» del ordenador de seguridad.",
+  "possible": [
+   "4265",
+   "7148",
+   "4300",
+   "0285",
+   "9640"
+  ],
+  "seenList": [
+   "4300",
+   "0285",
+   "0193"
+  ],
+  "loc": "safe-161",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "disputed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "FinalBoss: cajas fuertes",
+    "url": "https://finalboss.io/gta-6-safe-codes"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-161/"
+   }
+  ]
+ },
+ {
+  "id": "gibson-brothers",
+  "kind": "safe",
+  "what": "Gibson Brothers Bank",
+  "safeWhat": "Gibson Brothers Bank",
+  "value": null,
+  "place": "Despacho de la misma planta, junto al escritorio rojo",
+  "region": "Capri",
+  "note": "Uno de estos: 2526, 4654, 7432, 0660 o 5287. Mira la pista o pruébalos: si fallas solo sale «Wrong safe code», y nadie habla de bloqueos.",
+  "whereTheClueIs": "Correo del portátil abierto, en la mesa larga de la planta de arriba.",
+  "possible": [
+   "2526",
+   "4654",
+   "7432",
+   "0660",
+   "5287"
+  ],
+  "seenList": [],
+  "loc": "safe-186",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "single-source",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-186/"
+   },
+   {
+    "title": "GTA6Help: mapa de cajas",
+    "url": "https://gta6help.com/map/safes/"
+   }
+  ]
+ },
+ {
+  "id": "fleeca-tequesta",
+  "kind": "safe",
+  "what": "Fleeca de Tequesta",
+  "safeWhat": "Fleeca de Tequesta",
+  "value": null,
+  "place": "Oficina acristalada del pasillo trasero",
+  "region": "Tequesta, Vice City",
+  "note": "Sin lista conocida: usa el de tu partida. Los números vistos por otros casi nunca sirven.",
+  "whereTheClueIs": "Nota verde del escritorio del director: se lee desde fuera con prismáticos.",
+  "possible": [],
+  "seenList": [
+   "0676",
+   "5641",
+   "3276"
+  ],
+  "loc": "safe-152",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-152/"
+   }
+  ]
+ },
+ {
+  "id": "druthers",
+  "kind": "safe",
+  "what": "Druthers State Bank",
+  "safeWhat": "Druthers State Bank",
+  "value": null,
+  "place": "Oficina trasera, junto a la ventana",
+  "region": "Belville",
+  "note": "Sin lista conocida: usa el de tu partida. Los números vistos por otros casi nunca sirven.",
+  "whereTheClueIs": "Nota verde de la oficina de los dos portátiles, o el personal.",
+  "possible": [],
+  "seenList": [
+   "0310",
+   "3901"
+  ],
+  "loc": "safe-187",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-187/"
+   }
+  ]
+ },
+ {
+  "id": "shorefront-watson-bay",
+  "kind": "safe",
+  "what": "Shorefront de Watson Bay",
+  "safeWhat": "Shorefront de Watson Bay",
+  "value": null,
+  "place": "Oficina del fondo",
+  "region": "Watson Bay",
+  "note": "Sin lista conocida: usa el de tu partida. Los números vistos por otros casi nunca sirven.",
+  "whereTheClueIs": "El director, en el despacho de cristal.",
+  "possible": [],
+  "seenList": [
+   "7690",
+   "6600",
+   "0450"
+  ],
+  "loc": "safe-188",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "FinalBoss: cajas fuertes",
+    "url": "https://finalboss.io/gta-6-safe-codes"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-188/"
+   }
+  ]
+ },
+ {
+  "id": "shorefront-ambrosia",
+  "kind": "safe",
+  "what": "Shorefront de Ambrosia",
+  "safeWhat": "Shorefront de Ambrosia",
+  "value": null,
+  "place": "Cuarto tras la puerta naranja",
+  "region": "Ambrosia",
+  "note": "Sin lista conocida: usa el de tu partida. Los números vistos por otros casi nunca sirven.",
+  "whereTheClueIs": "Nota verde del corcho, detrás del mostrador.",
+  "possible": [],
+  "seenList": [
+   "0758",
+   "4429",
+   "5032"
+  ],
+  "loc": "safe-185",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "FinalBoss: cajas fuertes",
+    "url": "https://finalboss.io/gta-6-safe-codes"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-185/"
+   }
+  ]
+ },
+ {
+  "id": "shorefront-downtown",
+  "kind": "safe",
+  "what": "Shorefront de Downtown",
+  "safeWhat": "Shorefront de Downtown",
+  "value": null,
+  "place": "Despacho tras la puerta naranja, en Shady Grove Mall",
+  "region": "Downtown, Vice City",
+  "note": "Sin lista conocida: usa el de tu partida. Los números vistos por otros casi nunca sirven.",
+  "whereTheClueIs": "El cajero, o la nota verde del corcho.",
+  "possible": [],
+  "seenList": [
+   "4386",
+   "8126"
+  ],
+  "loc": "safe-148",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "FinalBoss: cajas fuertes",
+    "url": "https://finalboss.io/gta-6-safe-codes"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-148/"
+   }
+  ]
+ },
+ {
+  "id": "shorefront-rockridge",
+  "kind": "safe",
+  "what": "Shorefront de Rockridge",
+  "safeWhat": "Shorefront de Rockridge",
+  "value": null,
+  "place": "Oficina abierta al fondo del vestíbulo",
+  "region": "Rockridge, Vice City",
+  "note": "Sin lista conocida: usa el de tu partida. Los números vistos por otros casi nunca sirven.",
+  "whereTheClueIs": "Nota verde en el cajón de la mesa de seguridad.",
+  "possible": [],
+  "seenList": [
+   "2135",
+   "6896"
+  ],
+  "loc": "safe-174",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "FinalBoss: cajas fuertes",
+    "url": "https://finalboss.io/gta-6-safe-codes"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-174/"
+   }
+  ]
+ },
+ {
+  "id": "ocean-beach-lombank-big-one-2",
+  "kind": "safe",
+  "what": "Lombank de Ocean Beach, la grande del norte",
+  "safeWhat": "Lombank de Ocean Beach, la grande del norte",
+  "value": null,
+  "place": "La misma sala de seguridad",
+  "region": "Ocean Beach, Vice City",
+  "note": "Sin lista conocida: usa el de tu partida. Los números vistos por otros casi nunca sirven.",
+  "whereTheClueIs": "Nota verde abajo a la izquierda de la pizarra de la sala de seguridad.",
+  "possible": [],
+  "seenList": [
+   "7564",
+   "7689",
+   "0113"
+  ],
+  "loc": "safe-162",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "FinalBoss: cajas fuertes",
+    "url": "https://finalboss.io/gta-6-safe-codes"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-162/"
+   }
+  ]
+ },
+ {
+  "id": "fleeca-ocean-beach-huevo-clue",
+  "kind": "safe",
+  "what": "Fleeca de Ocean Beach (Huevo)",
+  "safeWhat": "Fleeca de Ocean Beach (Huevo)",
+  "value": null,
+  "place": "Cuarto pequeño, junto al baño",
+  "region": "Ocean Beach, Vice City",
+  "note": "Cambia en cada partida: usa el de la tuya. Con el soplo de Yasmani es otro caso: 9283.",
+  "whereTheClueIs": "El cajero. Es la segunda de Credit Check.",
+  "possible": [],
+  "seenList": [
+   "1257"
+  ],
+  "loc": "safe-190",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "OP.GG: códigos",
+    "url": "https://op.gg/gta6/codes"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/fleeca-credit-check/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-190/"
+   }
+  ]
+ },
+ {
+  "id": "lombank-bayside",
+  "kind": "safe",
+  "what": "Lombank de Bayside",
+  "safeWhat": "Lombank de Bayside",
+  "value": null,
+  "place": "Oficina detrás del mostrador",
+  "region": "Bayside, Vice City",
+  "note": "Sin lista conocida: usa el de tu partida. Los números vistos por otros casi nunca sirven.",
+  "whereTheClueIs": "El personal o la pantalla de la oficina.",
+  "possible": [],
+  "seenList": [],
+  "loc": "safe-155",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/lombank-bayside/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-155/"
+   }
+  ]
+ },
+ {
+  "id": "ocean-beach-shorefront-small-one",
+  "kind": "safe",
+  "what": "Shorefront de Ocean Beach, la pequeña",
+  "safeWhat": "Shorefront de Ocean Beach, la pequeña",
+  "value": null,
+  "place": "Oficina",
+  "region": "Ocean Beach, Vice City",
+  "note": "Sin lista conocida: usa el de tu partida. Los números vistos por otros casi nunca sirven.",
+  "whereTheClueIs": "El personal o la oficina.",
+  "possible": [],
+  "seenList": [],
+  "loc": "safe-171",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "single-source",
+  "sources": [
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-171/"
+   }
+  ]
+ },
+ {
+  "id": "avery-pawn",
+  "kind": "safe",
+  "what": "Avery Pawn",
+  "safeWhat": "Avery Pawn",
+  "value": null,
+  "place": "Oficina, detrás del mostrador",
+  "region": "Port Gellhorn",
+  "note": "Sin lista conocida: usa el de tu partida. Los números vistos por otros casi nunca sirven.",
+  "whereTheClueIs": "Nota verde encima del calendario, o el dependiente.",
+  "possible": [],
+  "seenList": [
+   "5107",
+   "3434",
+   "4768",
+   "9835",
+   "4248",
+   "6499"
+  ],
+  "loc": "safe-108",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA BOOM: cajas, garajes y contraseñas",
+    "url": "https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af"
+   },
+   {
+    "title": "TechWiser: cajas fuertes",
+    "url": "https://techwiser.com/gta-6-safe-code-locations/"
+   },
+   {
+    "title": "FinalBoss: cajas fuertes",
+    "url": "https://finalboss.io/gta-6-safe-codes"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-108/"
+   }
+  ]
+ },
+ {
+  "id": "carter-mining",
+  "kind": "safe",
+  "what": "Carter Mining Boathouse",
+  "safeWhat": "Carter Mining Boathouse",
+  "value": null,
+  "place": "Pasado el tabique de ladrillo, bajo un armazón metálico",
+  "region": "Bonanza, Lummox County",
+  "note": "Sin lista conocida: usa el de tu partida. Los números vistos por otros casi nunca sirven.",
+  "whereTheClueIs": "Nota adhesiva de la mesa de empaquetado, junto a dos cuencos de metal.",
+  "possible": [],
+  "seenList": [
+   "0278",
+   "5594",
+   "9842",
+   "8440",
+   "1686",
+   "0886",
+   "2416"
+  ],
+  "loc": "safe-001",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "GTA BOOM: cajas, garajes y contraseñas",
+    "url": "https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af"
+   },
+   {
+    "title": "The Click: cajas fuertes",
+    "url": "https://www.theclick.gg/gta-6-safe-locations/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-001/"
+   }
+  ]
+ },
+ {
+  "id": "elm-row",
+  "kind": "safe",
+  "what": "Elm Row Treatment Center (Catalan Key)",
+  "safeWhat": "Elm Row Treatment Center (Catalan Key)",
+  "value": null,
+  "place": "Despacho del director, planta alta",
+  "region": "Catalan Key",
+  "note": "Sin lista conocida: usa el de tu partida. Los números vistos por otros casi nunca sirven.",
+  "whereTheClueIs": "Nota verde del mostrador de recepción, bajo el ratón.",
+  "possible": [],
+  "seenList": [
+   "4567",
+   "8596",
+   "4482",
+   "3804"
+  ],
+  "loc": "safe-069",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-069/"
+   }
+  ]
+ },
+ {
+  "id": "keyline",
+  "kind": "safe",
+  "what": "Keyline Painters",
+  "safeWhat": "Keyline Painters",
+  "value": null,
+  "place": "Oficina detrás de la tienda",
+  "region": "Key Lento",
+  "note": "Sin lista conocida: usa el de tu partida. Los números vistos por otros casi nunca sirven.",
+  "whereTheClueIs": "Nota del corcho, al fondo del almacén.",
+  "possible": [],
+  "seenList": [
+   "4881",
+   "9946",
+   "1106"
+  ],
+  "loc": "safe-047",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "TechWiser: cajas fuertes",
+    "url": "https://techwiser.com/gta-6-safe-code-locations/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-047/"
+   }
+  ]
+ },
+ {
+  "id": "prairie-court",
+  "kind": "safe",
+  "what": "Caravana de Prairie Court",
+  "safeWhat": "Caravana de Prairie Court",
+  "value": null,
+  "place": "Armario rojo del fondo",
+  "region": "Port Gellhorn",
+  "note": "Sin lista conocida: usa el de tu partida. Los números vistos por otros casi nunca sirven.",
+  "whereTheClueIs": "Nota verde del banco de trabajo, debajo del portátil.",
+  "possible": [],
+  "seenList": [
+   "5710"
+  ],
+  "loc": "safe-062",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "TechWiser: cajas fuertes",
+    "url": "https://techwiser.com/gta-6-safe-code-locations/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-062/"
+   }
+  ]
+ },
+ {
+  "id": "quick-buck-hamlet",
+  "kind": "safe",
+  "what": "Quick Buck de Hamlet",
+  "safeWhat": "Quick Buck de Hamlet",
+  "value": null,
+  "place": "Oficina trasera, bajo un microondas",
+  "region": "Hamlet",
+  "note": "Sin lista conocida: usa el de tu partida. Los números vistos por otros casi nunca sirven.",
+  "whereTheClueIs": "Nota verde del mostrador, abajo a la derecha de la pantalla.",
+  "possible": [],
+  "seenList": [
+   "2654"
+  ],
+  "loc": "safe-139",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "TechWiser: cajas fuertes",
+    "url": "https://techwiser.com/gta-6-safe-code-locations/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-139/"
+   }
+  ]
+ },
+ {
+  "id": "white-sand-pawn",
+  "kind": "safe",
+  "what": "White Sand Jewelry Pawn",
+  "safeWhat": "White Sand Jewelry Pawn",
+  "value": null,
+  "place": "Trastienda",
+  "region": "Washington Beach, Vice City",
+  "note": "Sin lista conocida: usa el de tu partida. Los números vistos por otros casi nunca sirven.",
+  "whereTheClueIs": "Nota del escritorio de madera de la trastienda.",
+  "possible": [],
+  "seenList": [
+   "5951",
+   "6051"
+  ],
+  "loc": "safe-137",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "TechWiser: cajas fuertes",
+    "url": "https://techwiser.com/gta-6-safe-code-locations/"
+   },
+   {
+    "title": "FinalBoss: cajas fuertes",
+    "url": "https://finalboss.io/gta-6-safe-codes"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-137/"
+   }
+  ]
+ },
+ {
+  "id": "victoria-lee-jeweler",
+  "kind": "safe",
+  "what": "Victoria Lee Jeweler",
+  "safeWhat": "Victoria Lee Jeweler",
+  "value": null,
+  "place": "Taller detrás de la tienda",
+  "region": "Capri",
+  "note": "Sin lista conocida: usa el de tu partida. Los números vistos por otros casi nunca sirven.",
+  "whereTheClueIs": "Nota verde de la mesa redonda de cristal, junto al teléfono.",
+  "possible": [],
+  "seenList": [
+   "0671",
+   "4330",
+   "1237",
+   "6558",
+   "0347"
+  ],
+  "loc": "safe-117",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "TechWiser: cajas fuertes",
+    "url": "https://techwiser.com/gta-6-safe-code-locations/"
+   },
+   {
+    "title": "FinalBoss: cajas fuertes",
+    "url": "https://finalboss.io/gta-6-safe-codes"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-117/"
+   }
+  ]
+ },
+ {
+  "id": "fast-cash",
+  "kind": "safe",
+  "what": "Fast Cash",
+  "safeWhat": "Fast Cash",
+  "value": null,
+  "place": "Trastienda",
+  "region": "Little Cuba, Vice City",
+  "note": "Sin lista conocida: usa el de tu partida. Los números vistos por otros casi nunca sirven.",
+  "whereTheClueIs": "El dependiente, o la oficina.",
+  "possible": [],
+  "seenList": [
+   "3476",
+   "1060"
+  ],
+  "loc": "safe-106",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "TechWiser: cajas fuertes",
+    "url": "https://techwiser.com/gta-6-safe-code-locations/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-106/"
+   }
+  ]
+ },
+ {
+  "id": "pawn-city",
+  "kind": "safe",
+  "what": "Pawn City",
+  "safeWhat": "Pawn City",
+  "value": null,
+  "place": "Trastienda",
+  "region": "Salton, Vice City",
+  "note": "Sin lista conocida: usa el de tu partida. Los números vistos por otros casi nunca sirven.",
+  "whereTheClueIs": "El dependiente, o una nota de la trastienda.",
+  "possible": [],
+  "seenList": [
+   "3562"
+  ],
+  "loc": "safe-120",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "single-source",
+  "sources": [
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-120/"
+   },
+   {
+    "title": "GTA6SafeCode (datos abiertos, CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/pawn-city/"
+   }
+  ]
+ },
+ {
+  "id": "coast-guard-vice",
+  "kind": "safe",
+  "what": "Edificio de la guardia costera de Vice City",
+  "safeWhat": "Edificio de la guardia costera de Vice City",
+  "value": null,
+  "place": "Planta alta",
+  "region": "Vice Beach",
+  "note": "Sin lista conocida: usa el de tu partida. Los números vistos por otros casi nunca sirven.",
+  "whereTheClueIs": "Colgado abajo, donde borras las grabaciones.",
+  "possible": [],
+  "seenList": [],
+  "loc": "safe-100",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "single-source",
+  "sources": [
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-100/"
+   }
+  ]
+ },
+ {
+  "id": "slum-house",
+  "kind": "safe",
+  "what": "Slum House, junto a Going Spare",
+  "safeWhat": "Slum House, junto a Going Spare",
+  "value": null,
+  "place": "Cómoda del dormitorio de atrás, junto a la maleta azul",
+  "region": "Crosstown, Vice City",
+  "note": "Cambia en cada partida: lee la nota. El número de otro jugador casi nunca sirve.",
+  "whereTheClueIs": "Nota verde de la pared de flores, a la izquierda de la puerta, bajo el reloj.",
+  "possible": [],
+  "seenList": [
+   "8893",
+   "9790",
+   "6291",
+   "7448",
+   "4138",
+   "0695"
+  ],
+  "loc": "safe-080",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "TechWiser: cajas fuertes",
+    "url": "https://techwiser.com/gta-6-safe-code-locations/"
+   },
+   {
+    "title": "Alcast HQ: códigos",
+    "url": "https://alcasthq.com/gta-6-codes/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-080/"
+   },
+   {
+    "title": "GTA6Help: mapa de cajas",
+    "url": "https://gta6help.com/map/safes/"
+   }
+  ]
+ },
+ {
+  "id": "dolos-exotic",
+  "kind": "safe",
+  "what": "Dolos Exotic Car Rental",
+  "safeWhat": "Dolos Exotic Car Rental",
+  "value": null,
+  "place": "Esquina de la oficina, con una caja de cartón encima",
+  "region": "Crosstown, Vice City",
+  "note": "Cambia en cada partida: lee la nota. El número de otro jugador casi nunca sirve.",
+  "whereTheClueIs": "Mesa del garaje, junto al cenicero y la lámpara.",
+  "possible": [],
+  "seenList": [
+   "3340",
+   "7004"
+  ],
+  "loc": "safe-068",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "confirmed",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-068/"
+   }
+  ]
+ },
+ {
+  "id": "house-nw-10th",
+  "kind": "safe",
+  "what": "Casa de NW 10th Ave",
+  "safeWhat": "Casa de NW 10th Ave",
+  "value": null,
+  "place": "Mesilla del dormitorio verde",
+  "region": "La Perle, Vice City",
+  "note": "Cambia en cada partida: lee la nota. El número de otro jugador casi nunca sirve.",
+  "whereTheClueIs": "Nota verde de la nevera.",
+  "possible": [],
+  "seenList": [
+   "0128"
+  ],
+  "loc": "safe-060",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "single-source",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-060/"
+   }
+  ]
+ },
+ {
+  "id": "orange-apartment-block-nw-4th",
+  "kind": "safe",
+  "what": "Bloque naranja de NW 4th Ave",
+  "safeWhat": "Bloque naranja de NW 4th Ave",
+  "value": null,
+  "place": "Cómoda del dormitorio, bajo el espejo redondo",
+  "region": "Little Cuba, Vice City",
+  "note": "Cambia en cada partida: lee la nota. El número de otro jugador casi nunca sirve.",
+  "whereTheClueIs": "Nota verde de la nevera.",
+  "possible": [],
+  "seenList": [
+   "3812"
+  ],
+  "loc": "safe-178",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "single-source",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-178/"
+   }
+  ]
+ },
+ {
+  "id": "blue-house-nw-22nd",
+  "kind": "safe",
+  "what": "Casa azul de NW 22nd Pl",
+  "safeWhat": "Casa azul de NW 22nd Pl",
+  "value": null,
+  "place": "En el suelo del cuarto de atrás",
+  "region": "Balsero, Vice City",
+  "note": "Cambia en cada partida: lee la nota. El número de otro jugador casi nunca sirve.",
+  "whereTheClueIs": "Nota verde del banco de trabajo, nada más entrar.",
+  "possible": [],
+  "seenList": [
+   "5240"
+  ],
+  "loc": "safe-110",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "single-source",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-110/"
+   }
+  ]
+ },
+ {
+  "id": "lot6-warehouse",
+  "kind": "safe",
+  "what": "Almacén Lot6",
+  "safeWhat": "Almacén Lot6",
+  "value": null,
+  "place": "Archivador junto a la pared roja",
+  "region": "Stockyard, Vice City",
+  "note": "Cambia en cada partida: lee la nota. El número de otro jugador casi nunca sirve.",
+  "whereTheClueIs": "Nota verde de la mesa blanca.",
+  "possible": [],
+  "seenList": [
+   "1056"
+  ],
+  "loc": "safe-314",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "single-source",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-314/"
+   }
+  ]
+ },
+ {
+  "id": "dth-depot",
+  "kind": "safe",
+  "what": "DTH Depot",
+  "safeWhat": "DTH Depot",
+  "value": null,
+  "place": "Archivador blanco de la oficina",
+  "region": "VCIA, Vice City",
+  "note": "Cambia en cada partida: lee la nota. El número de otro jugador casi nunca sirve.",
+  "whereTheClueIs": "Mesa del cuarto de cámaras, entre la pantalla y el portátil.",
+  "possible": [],
+  "seenList": [
+   "3930"
+  ],
+  "loc": "safe-145",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "single-source",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-145/"
+   }
+  ]
+ },
+ {
+  "id": "august-lamar",
+  "kind": "safe",
+  "what": "August Lamar",
+  "safeWhat": "August Lamar",
+  "value": null,
+  "place": "Fondo del mismo almacén, con un altavoz encima",
+  "region": "Capri",
+  "note": "Cambia en cada partida: lee la nota. El número de otro jugador casi nunca sirve.",
+  "whereTheClueIs": "Encima del amplificador de guitarra de la entrada.",
+  "possible": [],
+  "seenList": [
+   "7634"
+  ],
+  "loc": "safe-135",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "single-source",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-135/"
+   }
+  ]
+ },
+ {
+  "id": "barrage-gun-supply",
+  "kind": "safe",
+  "what": "Barrage Gun Supply",
+  "safeWhat": "Barrage Gun Supply",
+  "value": null,
+  "place": "Detrás del mostrador",
+  "region": "Southwind",
+  "note": "Cambia en cada partida: lee la nota. El número de otro jugador casi nunca sirve.",
+  "whereTheClueIs": "En la pared, detrás de la estantería de los cubos, tras la puerta de personal.",
+  "possible": [],
+  "seenList": [
+   "3016"
+  ],
+  "loc": "ammu-nation-005",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "single-source",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/ammu-nation-005/"
+   }
+  ]
+ },
+ {
+  "id": "coast-guard-gellhorn",
+  "kind": "safe",
+  "what": "Edificio de la guardia costera de Kelly County",
+  "safeWhat": "Edificio de la guardia costera de Kelly County",
+  "value": null,
+  "place": "Oficina de cristal del garaje, junto a la impresora",
+  "region": "Kelly County",
+  "note": "Cambia en cada partida: lee la nota. El número de otro jugador casi nunca sirve.",
+  "whereTheClueIs": "Cuaderno abierto de la mesa de reuniones.",
+  "possible": [],
+  "seenList": [
+   "8040"
+  ],
+  "loc": "safe-153",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "single-source",
+  "sources": [
+   {
+    "title": "GTA Playbook: códigos de cajas fuertes",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   },
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-153/"
+   }
+  ]
+ },
+ {
+  "id": "safe-house-vespucci-island",
+  "kind": "safe",
+  "what": "Caja de una casa de Vespucci Island",
+  "safeWhat": "Caja de una casa de Vespucci Island",
+  "value": null,
+  "place": null,
+  "region": "Vespucci Island, Vice City",
+  "note": "Prueba el número visto; si falla, busca la nota.",
+  "whereTheClueIs": "Junto al reloj de lujo.",
+  "possible": [],
+  "seenList": [
+   "3502"
+  ],
+  "loc": "safe-066",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "single-source",
+  "sources": [
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-066/"
+   }
+  ]
+ },
+ {
+  "id": "safe-first-floor-apartment",
+  "kind": "safe",
+  "what": "Caja de un apartamento de la primera planta",
+  "safeWhat": "Caja de un apartamento de la primera planta",
+  "value": null,
+  "place": null,
+  "region": "Vice Beach",
+  "note": "Prueba el número visto; si falla, busca la nota.",
+  "whereTheClueIs": null,
+  "possible": [],
+  "seenList": [
+   "8880"
+  ],
+  "loc": "safe-067",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "single-source",
+  "sources": [
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-067/"
+   }
+  ]
+ },
+ {
+  "id": "safe-top-floor-office",
+  "kind": "safe",
+  "what": "Caja de una oficina de la última planta",
+  "safeWhat": "Caja de una oficina de la última planta",
+  "value": null,
+  "place": null,
+  "region": "Stockyard, Vice City",
+  "note": "Prueba el número visto; si falla, busca la nota.",
+  "whereTheClueIs": null,
+  "possible": [],
+  "seenList": [
+   "2217"
+  ],
+  "loc": "safe-105",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "single-source",
+  "sources": [
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-105/"
+   }
+  ]
+ },
+ {
+  "id": "port-gellhorn-pawn-gun",
+  "kind": "safe",
+  "what": "Pawn & Gun de Port Gellhorn",
+  "safeWhat": "Pawn & Gun de Port Gellhorn",
+  "value": null,
+  "place": null,
+  "region": "Port Gellhorn",
+  "note": "Prueba el número visto; si falla, busca la nota.",
+  "whereTheClueIs": null,
+  "possible": [],
+  "seenList": [
+   "8668"
+  ],
+  "loc": "safe-123",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "single-source",
+  "sources": [
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-123/"
+   }
+  ]
+ },
+ {
+  "id": "decor-plaza",
+  "kind": "safe",
+  "what": "Decor Plaza",
+  "safeWhat": "Decor Plaza",
+  "value": null,
+  "place": null,
+  "region": "Decor District, Vice City",
+  "note": "Prueba el número visto; si falla, busca la nota.",
+  "whereTheClueIs": "Lo lleva el guardia.",
+  "possible": [],
+  "seenList": [
+   "9010"
+  ],
+  "loc": "safe-140",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "single-source",
+  "sources": [
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-140/"
+   }
+  ]
+ },
+ {
+  "id": "upstairs-office-warehouse-balsero",
+  "kind": "safe",
+  "what": "Oficina de arriba de un almacén de Balsero",
+  "safeWhat": "Oficina de arriba de un almacén de Balsero",
+  "value": null,
+  "place": null,
+  "region": "Balsero, Vice City",
+  "note": "Prueba el número visto; si falla, busca la nota.",
+  "whereTheClueIs": null,
+  "possible": [],
+  "seenList": [
+   "5721"
+  ],
+  "loc": "safe-087",
+  "point": null,
+  "spoilsStory": false,
+  "verification": "single-source",
+  "sources": [
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-087/"
+   },
+   {
+    "title": "GTA6Help: mapa de cajas",
+    "url": "https://gta6help.com/map/safes/"
+   },
+   {
+    "title": "OP.GG: códigos",
+    "url": "https://op.gg/gta6/codes"
+   }
+  ]
+ }
+]

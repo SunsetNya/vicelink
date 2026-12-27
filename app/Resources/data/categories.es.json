@@ -1,0 +1,380 @@
+[
+ {
+  "k": "flamingo",
+  "n": "Flamencos de cocaína",
+  "g": "Collectibles",
+  "color": "#ff6fae",
+  "completion": true
+ },
+ {
+  "k": "card",
+  "n": "Cartas coleccionables",
+  "g": "Collectibles",
+  "color": "#ffd166",
+  "completion": true
+ },
+ {
+  "k": "scoop",
+  "n": "Contenedores de SCOOP",
+  "g": "Collectibles",
+  "color": "#fb8500",
+  "completion": false
+ },
+ {
+  "k": "waink",
+  "n": "Escaneos de WAiNK",
+  "g": "Collectibles",
+  "color": "#7ae582",
+  "completion": true
+ },
+ {
+  "k": "magazine",
+  "n": "Revistas, libros y cómics",
+  "g": "Collectibles",
+  "color": "#c77dff",
+  "completion": true
+ },
+ {
+  "k": "meditation",
+  "n": "Lugares de meditación",
+  "g": "Activities",
+  "color": "#4cc9f0",
+  "completion": true
+ },
+ {
+  "k": "underwater",
+  "n": "Hallazgos submarinos",
+  "g": "Collectibles",
+  "color": "#2a9df4",
+  "completion": true
+ },
+ {
+  "k": "playlist",
+  "n": "Listas de reproducción únicas",
+  "g": "Collectibles",
+  "color": "#e76f51",
+  "completion": true
+ },
+ {
+  "k": "hoop",
+  "n": "Canastas de baloncesto",
+  "g": "Activities",
+  "color": "#fb8500",
+  "completion": true
+ },
+ {
+  "k": "bret",
+  "n": "Mazos objetivo de Bret",
+  "g": "Activities",
+  "color": "#a3b18a",
+  "completion": true
+ },
+ {
+  "k": "stunt",
+  "n": "Acrobacias y saltos acrobáticos",
+  "g": "Activities",
+  "color": "#ef476f",
+  "completion": true
+ },
+ {
+  "k": "race",
+  "n": "Carreras",
+  "g": "Activities",
+  "color": "#06d6a0",
+  "completion": true
+ },
+ {
+  "k": "drone",
+  "n": "Contrarreloj con dron",
+  "g": "Activities",
+  "color": "#90e0ef",
+  "completion": true
+ },
+ {
+  "k": "range",
+  "n": "Galerías de tiro",
+  "g": "Activities",
+  "color": "#adb5bd",
+  "completion": true
+ },
+ {
+  "k": "arcade",
+  "n": "Videojuegos, billar y minigolf",
+  "g": "Activities",
+  "color": "#b8c0ff",
+  "completion": true
+ },
+ {
+  "k": "gang",
+  "n": "Operaciones de bandas",
+  "g": "Crime",
+  "color": "#d62828",
+  "completion": true
+ },
+ {
+  "k": "bank",
+  "n": "Bancos y cámaras acorazadas",
+  "g": "Crime",
+  "color": "#e9c46a",
+  "completion": true
+ },
+ {
+  "k": "smash",
+  "n": "Smash 'n' Grab",
+  "g": "Crime",
+  "color": "#f77f00",
+  "completion": true
+ },
+ {
+  "k": "store",
+  "n": "Tiendas para atracar",
+  "g": "Crime",
+  "color": "#8ecae6",
+  "completion": true
+ },
+ {
+  "k": "fence",
+  "n": "Perista y Pay n Spray",
+  "g": "Crime",
+  "color": "#9a8c98",
+  "completion": true
+ },
+ {
+  "k": "kittylab",
+  "n": "Laboratorios de Kitty Litter",
+  "g": "Crime",
+  "color": "#c86bfa",
+  "completion": false
+ },
+ {
+  "k": "loot",
+  "n": "Cajas de botín amarillas",
+  "g": "Collectibles",
+  "color": "#ffe066",
+  "completion": false
+ },
+ {
+  "k": "doubloon",
+  "n": "Doblones",
+  "g": "Collectibles",
+  "color": "#d4a373",
+  "completion": false
+ },
+ {
+  "k": "watch",
+  "n": "Relojes de lujo",
+  "g": "Collectibles",
+  "color": "#e0e1dd",
+  "completion": false
+ },
+ {
+  "k": "clothing",
+  "n": "Ropa para recoger",
+  "g": "Collectibles",
+  "color": "#f28482",
+  "completion": false
+ },
+ {
+  "k": "easteregg",
+  "n": "Secretos y huevos de Pascua",
+  "g": "Other",
+  "color": "#b5e48c",
+  "completion": false
+ },
+ {
+  "k": "other",
+  "n": "Otros",
+  "g": "Other",
+  "color": "#ffffff",
+  "completion": false
+ },
+ {
+  "k": "package",
+  "n": "Paquetes ocultos",
+  "g": "Collectibles",
+  "color": "#ffb703",
+  "completion": false
+ },
+ {
+  "k": "meteorite",
+  "n": "Meteoritos",
+  "g": "Collectibles",
+  "color": "#b5179e",
+  "completion": false
+ },
+ {
+  "k": "treasure",
+  "n": "Tesoros",
+  "g": "Collectibles",
+  "color": "#e0a100",
+  "completion": true
+ },
+ {
+  "k": "bottle",
+  "n": "Mensajes en botella",
+  "g": "Collectibles",
+  "color": "#48cae4",
+  "completion": false
+ },
+ {
+  "k": "bookswap",
+  "n": "Intercambios de libros",
+  "g": "Collectibles",
+  "color": "#9d4edd",
+  "completion": true
+ },
+ {
+  "k": "mural",
+  "n": "Murales de 1010",
+  "g": "Collectibles",
+  "color": "#ff5d8f",
+  "completion": false
+ },
+ {
+  "k": "streetart",
+  "n": "Arte urbano de Ahol",
+  "g": "Collectibles",
+  "color": "#06d6a0",
+  "completion": false
+ },
+ {
+  "k": "vehicle",
+  "n": "Vehículos destacados",
+  "g": "Collectibles",
+  "color": "#f72585",
+  "completion": true
+ },
+ {
+  "k": "bridge",
+  "n": "Bajo el puente",
+  "g": "Activities",
+  "color": "#4361ee",
+  "completion": true
+ },
+ {
+  "k": "knife",
+  "n": "Vuelos de canto",
+  "g": "Activities",
+  "color": "#4895ef",
+  "completion": true
+ },
+ {
+  "k": "basejump",
+  "n": "Saltos BASE y paracaidismo",
+  "g": "Activities",
+  "color": "#3a86ff",
+  "completion": true
+ },
+ {
+  "k": "fishing",
+  "n": "Zonas de pesca",
+  "g": "Activities",
+  "color": "#00b4d8",
+  "completion": false
+ },
+ {
+  "k": "hunting",
+  "n": "Caza",
+  "g": "Activities",
+  "color": "#6a994e",
+  "completion": false
+ },
+ {
+  "k": "event",
+  "n": "Eventos aleatorios",
+  "g": "Activities",
+  "color": "#ff006e",
+  "completion": false
+ },
+ {
+  "k": "safe",
+  "n": "Cajas fuertes",
+  "g": "Crime",
+  "color": "#c9a227",
+  "completion": false
+ },
+ {
+  "k": "towatm",
+  "n": "Cajeros remolcables",
+  "g": "Crime",
+  "color": "#2ec4b6",
+  "completion": false
+ },
+ {
+  "k": "payday",
+  "n": "Préstamos rápidos",
+  "g": "Crime",
+  "color": "#bc6c25",
+  "completion": true
+ },
+ {
+  "k": "weapon",
+  "n": "Armas para recoger",
+  "g": "Crime",
+  "color": "#8d99ae",
+  "completion": true
+ },
+ {
+  "k": "safehouse",
+  "n": "Refugios",
+  "g": "Places",
+  "color": "#ffd60a",
+  "completion": false
+ },
+ {
+  "k": "shop",
+  "n": "Tiendas y servicios",
+  "g": "Places",
+  "color": "#80ed99",
+  "completion": false
+ },
+ {
+  "k": "food",
+  "n": "Comida, bares y clubes",
+  "g": "Places",
+  "color": "#ff9f1c",
+  "completion": false
+ },
+ {
+  "k": "hotel",
+  "n": "Hoteles",
+  "g": "Places",
+  "color": "#f15bb5",
+  "completion": false
+ },
+ {
+  "k": "transport",
+  "n": "Transporte",
+  "g": "Places",
+  "color": "#00bbf9",
+  "completion": false
+ },
+ {
+  "k": "civic",
+  "n": "Policía, hospitales y administración",
+  "g": "Places",
+  "color": "#577590",
+  "completion": false
+ },
+ {
+  "k": "leisure",
+  "n": "Ocio y deporte",
+  "g": "Places",
+  "color": "#9b5de5",
+  "completion": false
+ },
+ {
+  "k": "nature",
+  "n": "Elementos naturales",
+  "g": "Places",
+  "color": "#52b788",
+  "completion": false
+ },
+ {
+  "k": "building",
+  "n": "Edificios y monumentos",
+  "g": "Places",
+  "color": "#ced4da",
+  "completion": false
+ }
+]

@@ -1,0 +1,751 @@
+[
+ {
+  "id": "guides-ghost-ship-lake-cabin",
+  "date": "2026-12-25",
+  "kind": "guide",
+  "title": "Guías del barco fantasma y de la cabaña del lago",
+  "text": "Las dos, el mismo día. El faro pide ir de noche, de 22:00 a 5:00.",
+  "spoilsStory": false,
+  "related": [
+   "ghost-ship",
+   "four-horsemen"
+  ],
+  "sources": [
+   {
+    "title": "PowerPyx: barco fantasma",
+    "url": "https://www.powerpyx.com/gta-6-ghost-ship-easter-egg-walkthrough/"
+   },
+   {
+    "title": "PowerPyx: cabaña del lago",
+    "url": "https://www.powerpyx.com/gta-6-lake-tallaloko-locked-cabin-easter-egg-walkthrough/"
+   }
+  ]
+ },
+ {
+  "id": "what-nobody-has-solved-yet",
+  "date": "2026-12-25",
+  "kind": "notice",
+  "title": "Lo que nadie ha resuelto todavía",
+  "text": "Siguen abiertos: el hombre que planea, la puerta de bronce de Dalton Island, Hollow Earth, la isla del SOS, Kingfishers Stilt House y el pueblo de la canción.",
+  "spoilsStory": false,
+  "related": [
+   "ley-lines",
+   "sera",
+   "hollow-earth",
+   "sos-island",
+   "radio-song"
+  ],
+  "sources": [
+   {
+    "title": "GTA Playbook: misterios abiertos",
+    "url": "https://gtaplaybook.com/gta6/answers/unsolved-mysteries/"
+   },
+   {
+    "title": "Cuaderno Mysteries of Leonida: novedades (CC BY 4.0)",
+    "url": "https://github.com/BeCyberNL/MysteriesOfLeonida/blob/main/DISPATCHES.md"
+   }
+  ]
+ },
+ {
+  "id": "codes-several-banks-come-from",
+  "date": "2026-12-25",
+  "kind": "discovery",
+  "title": "Los códigos de varios bancos salen de una lista corta",
+  "text": "En once sucursales de Fleeca, Lombank, Shorefront y Gibson Brothers el código es uno de entre cinco y ocho. De 27 códigos que han enseñado los jugadores allí, 26 están en la lista. Se puede ir probando.",
+  "spoilsStory": false,
+  "related": [
+   "maximum-withdrawal"
+  ],
+  "sources": [
+   {
+    "title": "Open GTA 6 Map (CC BY 4.0)",
+    "url": "https://gta6.fbritoferreira.com/l/safe-147/"
+   },
+   {
+    "title": "FinalBoss: códigos vistos en bancos",
+    "url": "https://finalboss.io/gta-6-safe-codes"
+   },
+   {
+    "title": "GTA Playbook: códigos vistos en bancos",
+    "url": "https://gtaplaybook.com/gta6/answers/safe-codes/"
+   }
+  ]
+ },
+ {
+  "id": "guide-pelican-valley-station",
+  "date": "2026-12-24",
+  "kind": "guide",
+  "title": "Guía del puesto de Pelican Valley",
+  "text": "Tres cerraduras seguidas en un puesto abandonado del pantano.",
+  "spoilsStory": false,
+  "related": [
+   "giant-crab-laboratory"
+  ],
+  "sources": [
+   {
+    "title": "PowerPyx: Pelican Valley Outpost",
+    "url": "https://www.powerpyx.com/gta-6-pelican-valley-outpost-walkthrough/"
+   }
+  ]
+ },
+ {
+  "id": "guide-circles-hell",
+  "date": "2026-12-24",
+  "kind": "guide",
+  "title": "Guía de Circles of Hell",
+  "text": "Un garaje de Port Gellhorn que solo abre de noche, de 20:00 a 5:00, y yendo sin compañía.",
+  "spoilsStory": false,
+  "related": [
+   "port-gellhorn-hell"
+  ],
+  "sources": [
+   {
+    "title": "PowerPyx: Circles of Hell",
+    "url": "https://www.powerpyx.com/gta-6-circles-of-hell-easter-egg-walkthrough/"
+   }
+  ]
+ },
+ {
+  "id": "forest-phones-have-hidden-dwelling",
+  "date": "2026-12-24",
+  "kind": "discovery",
+  "title": "Los teléfonos del bosque tienen una vivienda oculta",
+  "text": "Está bajo una casa del árbol, en Mount Kalaga. Aún no se sabe para qué sirve.",
+  "spoilsStory": false,
+  "related": [
+   "three-phones-forest"
+  ],
+  "sources": [
+   {
+    "title": "Cuaderno Mysteries of Leonida: novedades (CC BY 4.0)",
+    "url": "https://github.com/BeCyberNL/MysteriesOfLeonida/blob/main/DISPATCHES.md"
+   }
+  ]
+ },
+ {
+  "id": "seven-letters-night",
+  "date": "2026-12-24",
+  "kind": "discovery",
+  "title": "Siete letras de noche",
+  "text": "Unas esculturas del centro parpadean por turnos y forman una palabra. Hay que ir de noche.",
+  "spoilsStory": false,
+  "related": [
+   "consume"
+  ],
+  "sources": [
+   {
+    "title": "Cuaderno Mysteries of Leonida: novedades (CC BY 4.0)",
+    "url": "https://github.com/BeCyberNL/MysteriesOfLeonida/blob/main/DISPATCHES.md"
+   }
+  ]
+ },
+ {
+  "id": "floating-van-solved",
+  "date": "2026-12-22",
+  "kind": "solved",
+  "title": "La furgoneta que flota, resuelta",
+  "text": "El cuaderno la publicó en vídeo el día 21 y Gfinity explicó la escena al día siguiente. Está en un campamento de Mount Kalaga, de noche.",
+  "spoilsStory": false,
+  "related": [
+   "floating-van"
+  ],
+  "sources": [
+   {
+    "title": "Gfinity: la furgoneta que flota",
+    "url": "https://www.gfinityesports.com/article/gta-6-how-to-find-the-floating-van-ufo-mystery"
+   },
+   {
+    "title": "Cuaderno Mysteries of Leonida: novedades (CC BY 4.0)",
+    "url": "https://github.com/BeCyberNL/MysteriesOfLeonida/blob/main/DISPATCHES.md"
+   }
+  ]
+ },
+ {
+  "id": "there-no-christmas-event-gta",
+  "date": "2026-12-21",
+  "kind": "notice",
+  "title": "No hay evento de Navidad en GTA VI",
+  "text": "La nieve y los regalos son de GTA Online. En Leonida solo está la casa decorada de Key Lento, que ya venía de serie. Los vídeos con nieve son de versiones modificadas.",
+  "spoilsStory": false,
+  "related": [],
+  "sources": [
+   {
+    "title": "GTA BOOM: ¿habrá parche de Navidad?",
+    "url": "https://www.gtaboom.com/will-gta-6-get-a-christmas-update-heres-whats-in-leonida-right-now-9b5b"
+   },
+   {
+    "title": "The Click: Navidad en GTA VI",
+    "url": "https://www.theclick.gg/gta-6-christmas-update/"
+   }
+  ]
+ },
+ {
+  "id": "five-closed-cases",
+  "date": "2026-12-21",
+  "kind": "solved",
+  "title": "Cinco casos cerrados",
+  "text": "Se resuelven el acertijo de las vallas, el excursionista, la caja misteriosa, el nido del mástil y los pasos de la máquina recreativa.",
+  "spoilsStory": false,
+  "related": [
+   "mr-enigmas-chicken-challenge",
+   "cornered-hiker",
+   "floating-box-paper-mill",
+   "literal-easter-egg",
+   "tattoo-parlor-arcade-machine"
+  ],
+  "sources": [
+   {
+    "title": "Cuaderno Mysteries of Leonida: novedades (CC BY 4.0)",
+    "url": "https://github.com/BeCyberNL/MysteriesOfLeonida/blob/main/DISPATCHES.md"
+   }
+  ]
+ },
+ {
+  "id": "complete-guide-bunkers",
+  "date": "2026-12-21",
+  "kind": "guide",
+  "title": "Guía completa de los búnkeres",
+  "text": "PowerPyx publica todos los pasos, con el programa final.",
+  "spoilsStory": false,
+  "related": [
+   "project-rumba"
+  ],
+  "sources": [
+   {
+    "title": "PowerPyx: presidente Russo",
+    "url": "https://www.powerpyx.com/gta-6-president-russo-brainwashing-easter-egg-walkthrough/"
+   }
+  ]
+ },
+ {
+  "id": "giant-ruins-leonida-bay",
+  "date": "2026-12-18",
+  "kind": "discovery",
+  "title": "Ruinas gigantes en Leonida Bay",
+  "text": "Hay restos de algo enorme en el fondo de la bahía. Las escaleras acaban en escombros: nadie ha pasado de ahí.",
+  "spoilsStory": false,
+  "related": [
+   "atlantis-leonida-bay"
+  ],
+  "sources": [
+   {
+    "title": "Cuaderno Mysteries of Leonida: novedades (CC BY 4.0)",
+    "url": "https://github.com/BeCyberNL/MysteriesOfLeonida/blob/main/DISPATCHES.md"
+   }
+  ]
+ },
+ {
+  "id": "guide-no-paws-clause",
+  "date": "2026-12-17",
+  "kind": "guide",
+  "title": "Guía de No Paws Clause",
+  "text": "Misión secreta que empieza con un encuentro nocturno en Vice City. Se puede perder si te quedas mirando.",
+  "spoilsStory": false,
+  "related": [
+   "no-paws-clause-crosstown-fox",
+   "no-paws-clause"
+  ],
+  "sources": [
+   {
+    "title": "PowerPyx: No Paws Clause",
+    "url": "https://www.powerpyx.com/gta-6-no-paws-clause-walkthrough-furry-easter-egg-mission/"
+   }
+  ]
+ },
+ {
+  "id": "money-tricks-what-works-today",
+  "date": "2026-12-17",
+  "kind": "notice",
+  "title": "Trucos de dinero: qué funciona hoy",
+  "text": "Con 1.003.001 siguen dos para multiplicar la bolsa del botín: subir una escalera nada más recogerla y pasársela a la pareja. Son fallos y Rockstar los va cerrando. Guarda antes.",
+  "spoilsStory": false,
+  "related": [],
+  "sources": [
+   {
+    "title": "GTA Playbook: trucos de dinero que siguen y que no",
+    "url": "https://gtaplaybook.com/gta6/answers/money-glitch/"
+   },
+   {
+    "title": "tbreak: actualizaciones de GTA 6",
+    "url": "https://tbreak.com/gta-6-update/"
+   }
+  ]
+ },
+ {
+  "id": "six-finds-from-files",
+  "date": "2026-12-12",
+  "kind": "discovery",
+  "title": "Seis hallazgos de los archivos",
+  "text": "Un túnel de fuga, una emisora oculta en una tienda de tatuajes, una caja misteriosa, un acertijo de vallas, un excursionista acorralado y una convención.",
+  "spoilsStory": false,
+  "related": [
+   "leonida-state-prison-escape-tunnel",
+   "tattoo-parlor-arcade-machine",
+   "floating-box-paper-mill",
+   "mr-enigmas-chicken-challenge",
+   "cornered-hiker",
+   "hollow-earth"
+  ],
+  "sources": [
+   {
+    "title": "Cuaderno Mysteries of Leonida: novedades (CC BY 4.0)",
+    "url": "https://github.com/BeCyberNL/MysteriesOfLeonida/blob/main/DISPATCHES.md"
+   }
+  ]
+ },
+ {
+  "id": "be-careful-drone-trick",
+  "date": "2026-12-09",
+  "kind": "notice",
+  "title": "Cuidado con el truco del dron",
+  "text": "Deja al personaje a medias en una carrera Top Fun: no recibe daño, pero no puedes guardar, ni hacer misiones, ni cambiar de personaje. Si algo queda bloqueado, hay que cargar partida.",
+  "spoilsStory": false,
+  "related": [
+   "top-fun"
+  ],
+  "sources": [
+   {
+    "title": "GTA Playbook: trucos de dinero que siguen y que no",
+    "url": "https://gtaplaybook.com/gta6/answers/money-glitch/"
+   }
+  ]
+ },
+ {
+  "id": "bugs-still-present-after-latest",
+  "date": "2026-12-09",
+  "kind": "notice",
+  "title": "Fallos que siguen tras el último parche",
+  "text": "Lo más serio: un vehículo registrado puede volver sin sus mejoras, a veces al pedirlo por Scooter Bros; guarda antes de gastar. También siguen el clima siempre soleado, los trajes de la edición Ultimate, el armario del capítulo 5, el chaleco en «Owned», Boobie Time, Caught Slipping, el furgón de That's Where the Money Is y la llamada de Raul.",
+  "spoilsStory": false,
+  "related": [
+   "boobie-time",
+   "caught-slipping"
+  ],
+  "sources": [
+   {
+    "title": "GTA Playbook: fallos conocidos",
+    "url": "https://gtaplaybook.com/gta6/answers/known-bugs/"
+   },
+   {
+    "title": "GTA Playbook: fallo del clima",
+    "url": "https://gtaplaybook.com/gta6/answers/weather/"
+   }
+  ]
+ },
+ {
+  "id": "qr-codes-lead-real-websites",
+  "date": "2026-12-09",
+  "kind": "discovery",
+  "title": "Los códigos QR llevan a webs de verdad",
+  "text": "Un enlace corto de Rockstar abre al azar una de nueve páginas «incautadas». Se prueban con tu iPhone.",
+  "spoilsStory": false,
+  "related": [
+   "websites-seized-by-fib"
+  ],
+  "sources": [
+   {
+    "title": "Cuaderno Mysteries of Leonida: novedades (CC BY 4.0)",
+    "url": "https://github.com/BeCyberNL/MysteriesOfLeonida/blob/main/DISPATCHES.md"
+   },
+   {
+    "title": "The Tab: códigos QR y teléfonos",
+    "url": "https://thetab.com/2026/12/10/there-are-some-hidden-secrets-in-the-qr-codes-and-phone-numbers-in-gta-6"
+   }
+  ]
+ },
+ {
+  "id": "latest-patch-three-missions-autosave",
+  "date": "2026-12-08",
+  "kind": "patch",
+  "title": "Último parche: tres misiones y autoguardado",
+  "text": "Es la versión actual. Arregla Fully Catered, Power Play y The Cartel Heist. A 25 de diciembre no hay fecha para el siguiente.",
+  "spoilsStory": false,
+  "related": [
+   "fully-catered",
+   "power-play",
+   "the-cartel-heist"
+  ],
+  "sources": [
+   {
+    "title": "RockstarINTEL: notas del 8-dic",
+    "url": "https://rockstarintel.com/new-gta-vi-update-released-full-1-0-3-1-patch-notes-revealed/"
+   },
+   {
+    "title": "GTA Playbook: notas de todos los parches",
+    "url": "https://gtaplaybook.com/gta6/answers/patch-notes/"
+   },
+   {
+    "title": "GTA Boss: notas de los parches",
+    "url": "https://www.gtaboss.gg/gta-6/patch-notes"
+   },
+   {
+    "title": "Space4Games: historial de versiones y prueba propia",
+    "url": "https://space4games.com/en/games-en/gta-6-patch-notes-updates/"
+   }
+  ]
+ },
+ {
+  "id": "song-message",
+  "date": "2026-12-08",
+  "kind": "discovery",
+  "title": "Una canción con un mensaje",
+  "text": "«Rhythm of the Night», en CircoLoco Records, esconde una voz que describe un camino y un pueblo. Sin resolver.",
+  "spoilsStory": false,
+  "related": [
+   "radio-song"
+  ],
+  "sources": [
+   {
+    "title": "Notebookcheck: el mensaje de la radio",
+    "url": "https://www.notebookcheck.net/GTA-6-Mysterious-radio-message-sparks-search-for-hidden-city.1471621.0.html"
+   },
+   {
+    "title": "GTA Playbook: misterios abiertos",
+    "url": "https://gtaplaybook.com/gta6/answers/unsolved-mysteries/"
+   },
+   {
+    "title": "Cuaderno Mysteries of Leonida: novedades (CC BY 4.0)",
+    "url": "https://github.com/BeCyberNL/MysteriesOfLeonida/blob/main/DISPATCHES.md"
+   }
+  ]
+ },
+ {
+  "id": "you-dont-have-wait-monument",
+  "date": "2026-12-08",
+  "kind": "discovery",
+  "title": "La tormenta del monumento no necesita esperar",
+  "text": "Según los archivos del juego basta con ir de noche, de 20:00 a 4:59: si no hay tormenta, el monumento trae la suya.",
+  "spoilsStory": false,
+  "related": [
+   "four-horsemen"
+  ],
+  "sources": [
+   {
+    "title": "Cuaderno Mysteries of Leonida: novedades (CC BY 4.0)",
+    "url": "https://github.com/BeCyberNL/MysteriesOfLeonida/blob/main/DISPATCHES.md"
+   }
+  ]
+ },
+ {
+  "id": "gliding-man-no-ending",
+  "date": "2026-12-08",
+  "kind": "discovery",
+  "title": "El hombre que planea, sin final",
+  "text": "El rastro de las torres de vigilancia se puede seguir entero, pero nadie ha encontrado un desenlace.",
+  "spoilsStory": false,
+  "related": [
+   "ley-lines"
+  ],
+  "sources": [
+   {
+    "title": "Game Rant: el misterio de las torres",
+    "url": "https://gamerant.com/gta-6-gliding-man-mystery/"
+   },
+   {
+    "title": "GTA Playbook: misterios abiertos",
+    "url": "https://gtaplaybook.com/gta6/answers/unsolved-mysteries/"
+   }
+  ]
+ },
+ {
+  "id": "you-can-empty-lake",
+  "date": "2026-12-06",
+  "kind": "discovery",
+  "title": "Se puede vaciar un lago",
+  "text": "El embalse de Kalaga tiene una sala de control que funciona. Al bajar el agua aparece algo en el fondo.",
+  "spoilsStory": false,
+  "related": [
+   "lake-that-drains"
+  ],
+  "sources": [
+   {
+    "title": "Cuaderno Mysteries of Leonida: novedades (CC BY 4.0)",
+    "url": "https://github.com/BeCyberNL/MysteriesOfLeonida/blob/main/DISPATCHES.md"
+   }
+  ]
+ },
+ {
+  "id": "symbols-letters",
+  "date": "2026-12-02",
+  "kind": "discovery",
+  "title": "Los símbolos son letras",
+  "text": "El círculo de la cabaña del lago se lee: son cuatro nombres. Con eso ya se conocen seis letras más del alfabeto.",
+  "spoilsStory": false,
+  "related": [
+   "four-horsemen"
+  ],
+  "sources": [
+   {
+    "title": "Cuaderno Mysteries of Leonida: novedades (CC BY 4.0)",
+    "url": "https://github.com/BeCyberNL/MysteriesOfLeonida/blob/main/DISPATCHES.md"
+   }
+  ]
+ },
+ {
+  "id": "robberies-threaten-no-longer-makes",
+  "date": "2026-11-30",
+  "kind": "notice",
+  "title": "Robos: Threaten ya no hace esperar",
+  "text": "Desde este parche se puede amenazar al personal varias veces seguidas, sin pausa. No está en las notas: lo enseñó un jugador.",
+  "spoilsStory": false,
+  "related": [],
+  "sources": [
+   {
+    "title": "tbreak: historial de parches",
+    "url": "https://tbreak.com/gta-6-update/"
+   },
+   {
+    "title": "GTA6SafeCode (CC BY 4.0)",
+    "url": "https://gta6safecode.com/safe/akoya-jewelers/"
+   }
+  ]
+ },
+ {
+  "id": "big-patch-more-than-hundred",
+  "date": "2026-11-30",
+  "kind": "patch",
+  "title": "Parche grande: más de cien arreglos",
+  "text": "Desbloquea misiones en todos los capítulos y corrige contadores. Rockstar lo llama Title Update 930.087.001. Reinicia el juego una vez después de instalarlo.",
+  "spoilsStory": false,
+  "related": [
+   "fully-catered",
+   "gellhorns-missing-tourists",
+   "its-a-date"
+  ],
+  "sources": [
+   {
+    "title": "Shacknews: notas del 30-nov",
+    "url": "https://www.shacknews.com/article/151506/gta-6-title-update-patch-notes-11-30-26"
+   },
+   {
+    "title": "GTA Playbook: notas de todos los parches",
+    "url": "https://gtaplaybook.com/gta6/answers/patch-notes/"
+   },
+   {
+    "title": "GTA Boss: notas de los parches",
+    "url": "https://www.gtaboss.gg/gta-6/patch-notes"
+   },
+   {
+    "title": "Space4Games: historial de versiones y prueba propia",
+    "url": "https://space4games.com/en/games-en/gta-6-patch-notes-updates/"
+   }
+  ]
+ },
+ {
+  "id": "locked-room-lake-tallaloko",
+  "date": "2026-11-26",
+  "kind": "solved",
+  "title": "La sala cerrada del lago Tallaloko",
+  "text": "La comunidad descifró los símbolos de los monumentos y abrió la habitación. El misterio mayor, el de los cuatro jinetes, sigue a medias.",
+  "spoilsStory": false,
+  "related": [
+   "four-horsemen"
+  ],
+  "sources": [
+   {
+    "title": "Game Rant: la puerta del lago",
+    "url": "https://gamerant.com/gta-6-four-horsemen-ritual-room-code-location/"
+   },
+   {
+    "title": "RockstarINTEL: el misterio de los caballos",
+    "url": "https://rockstarintel.com/gta-vi-players-discover-a-hidden-mystery-across-leonida-how-to-access-hidden-locations/"
+   },
+   {
+    "title": "PowerPyx: cabaña del lago",
+    "url": "https://www.powerpyx.com/gta-6-lake-tallaloko-locked-cabin-easter-egg-walkthrough/"
+   }
+  ]
+ },
+ {
+  "id": "path-another-vice-city",
+  "date": "2026-11-23",
+  "kind": "solved",
+  "title": "Un camino a otra Vice City",
+  "text": "El youtuber Memeio publicó la solución tras tres días siguiendo cables eléctricos. Pide 12 paradas en orden y una visita nocturna.",
+  "spoilsStory": false,
+  "related": [
+   "vice-city-portal"
+  ],
+  "sources": [
+   {
+    "title": "Make Tech Easier: el portal",
+    "url": "https://www.maketecheasier.com/gta-6-vice-city-portal-easter-egg/"
+   },
+   {
+    "title": "GGRecon: el portal",
+    "url": "https://www.ggrecon.com/articles/gta-6-vice-city-portal-easter-egg/"
+   },
+   {
+    "title": "GTA Intel: el portal",
+    "url": "https://gtaintel.com/news/gta-6-vice-city-malibu-club-portal"
+   }
+  ]
+ },
+ {
+  "id": "bunker-northern-island-opens",
+  "date": "2026-11-23",
+  "kind": "solved",
+  "title": "Se abre el búnker de la isla del norte",
+  "text": "Los jugadores dieron con el código y con la habitación donde está escrito. Lo que significa sigue en discusión.",
+  "spoilsStory": false,
+  "related": [
+   "frampton-bunker"
+  ],
+  "sources": [
+   {
+    "title": "Game Rant: búnker de Frampton",
+    "url": "https://gamerant.com/gta-6-frampton-island-bunker-code/"
+   },
+   {
+    "title": "GTA BOOM: el búnker, probado",
+    "url": "https://www.gtaboom.com/gta-6-no-flushers-sewerage-bunker-d809"
+   },
+   {
+    "title": "Cuaderno Mysteries of Leonida: novedades (CC BY 4.0)",
+    "url": "https://github.com/BeCyberNL/MysteriesOfLeonida/blob/main/DISPATCHES.md"
+   }
+  ]
+ },
+ {
+  "id": "first-patch-calls-saving-weather",
+  "date": "2026-11-23",
+  "kind": "patch",
+  "title": "Primer parche: llamadas, guardado y clima",
+  "text": "Siete arreglos. El importante: llegan las llamadas que abren misiones. Si una partida ya estaba atascada, Rockstar no aclara si se arregla sola.",
+  "spoilsStory": false,
+  "related": [],
+  "sources": [
+   {
+    "title": "GTA Playbook: notas de todos los parches",
+    "url": "https://gtaplaybook.com/gta6/answers/patch-notes/"
+   },
+   {
+    "title": "GTA Boss: notas de los parches",
+    "url": "https://www.gtaboss.gg/gta-6/patch-notes"
+   },
+   {
+    "title": "Space4Games: historial de versiones y prueba propia",
+    "url": "https://space4games.com/en/games-en/gta-6-patch-notes-updates/"
+   }
+  ]
+ },
+ {
+  "id": "presidents-bunkers",
+  "date": "2026-11-22",
+  "kind": "solved",
+  "title": "Los búnkeres del presidente",
+  "text": "Una cadena de pistas que empieza con un viejo en el centro de Vice City y acaba con un vehículo que no se vende en ningún sitio.",
+  "spoilsStory": false,
+  "related": [
+   "project-rumba"
+  ],
+  "sources": [
+   {
+    "title": "Beebom: el búnker secreto",
+    "url": "https://beebom.com/gta-6-free-tank-secret-bunker-location/"
+   },
+   {
+    "title": "Cuaderno: Project Rumba",
+    "url": "https://github.com/BeCyberNL/MysteriesOfLeonida/blob/main/mysteries/project-rumba.md"
+   }
+  ]
+ },
+ {
+  "id": "ufo-airfield-door",
+  "date": "2026-11-21",
+  "kind": "solved",
+  "title": "El OVNI y la puerta del aeródromo",
+  "text": "La cadena completa ya se conoce, del encuentro nocturno al laboratorio. El código es propio de cada partida.",
+  "spoilsStory": false,
+  "related": [
+   "south-point-bunker",
+   "the-truth-is-out-there"
+  ],
+  "sources": [
+   {
+    "title": "HoldToReset: abducción, sueño y rescate",
+    "url": "https://holdtoreset.com/gta-6-alien-abduction-dream-and-alien-rescue-guide/"
+   },
+   {
+    "title": "PowerPyx: OVNI",
+    "url": "https://www.powerpyx.com/gta-6-ufo-aliens-easter-egg-location/"
+   }
+  ]
+ },
+ {
+  "id": "five-1010-murals-lead-garage",
+  "date": "2026-11-21",
+  "kind": "solved",
+  "title": "Los cinco murales 1010 llevan a un garaje",
+  "text": "Fotografiarlos todos abre un premio con ruedas. Es perdible: la publicación que lo empieza sale en el capítulo 3 y desaparece a mitad. Léela en cuanto aparezca.",
+  "spoilsStory": false,
+  "related": [
+   "five-1010-murals-hidden-cheetah"
+  ],
+  "sources": [
+   {
+    "title": "Output Lag: murales 1010",
+    "url": "https://outputlag.com/guides/gta-6-1010-murals-locations/"
+   },
+   {
+    "title": "Alcast HQ: códigos",
+    "url": "https://alcasthq.com/gta-6-codes/"
+   }
+  ]
+ },
+ {
+  "id": "game-inside-game-tenebrae-lux",
+  "date": "2026-11-20",
+  "kind": "discovery",
+  "title": "Un juego dentro del juego: Tenebrae Lux",
+  "text": "La consola de casa de Jason esconde un juego entero con acertijos propios. Parte de su solución cambia en cada partida.",
+  "spoilsStory": false,
+  "related": [
+   "tenebrae-lux"
+  ],
+  "sources": [
+   {
+    "title": "Aftermath: Tenebrae Lux",
+    "url": "https://aftermath.site/tenebrae-lux-gta-vi/"
+   },
+   {
+    "title": "Cuaderno Mysteries of Leonida: novedades (CC BY 4.0)",
+    "url": "https://github.com/BeCyberNL/MysteriesOfLeonida/blob/main/DISPATCHES.md"
+   }
+  ]
+ },
+ {
+  "id": "people-still-talk-about-mount",
+  "date": "2026-11-20",
+  "kind": "discovery",
+  "title": "Aún se habla de Mount Chiliad",
+  "text": "En una misión temprana, dos clientes de un bar comentan el gran misterio de GTA V. Es un guiño, no una pista nueva.",
+  "spoilsStory": false,
+  "related": [],
+  "sources": [
+   {
+    "title": "GAMINGbible: guiño a Mount Chiliad",
+    "url": "https://www.gamingbible.com/news/gta-6-gta-5-mount-chiliad-mystery-easter-egg-802897-20261120"
+   }
+  ]
+ },
+ {
+  "id": "release-version-1-002-001",
+  "date": "2026-11-19",
+  "kind": "patch",
+  "title": "Versión de salida: 1.002.001",
+  "text": "La versión con la que salió el juego el 19. Estaba lista desde el 16; la anterior, 1.002.000, es del 13. Ninguna de las dos trajo notas.",
+  "spoilsStory": false,
+  "related": [],
+  "sources": [
+   {
+    "title": "Space4Games: historial de versiones y prueba propia",
+    "url": "https://space4games.com/en/games-en/gta-6-patch-notes-updates/"
+   },
+   {
+    "title": "GTA Wiki: actualizaciones",
+    "url": "https://gta.wiki/w/Grand_Theft_Auto_VI/Title_Updates"
+   }
+  ]
+ }
+]

@@ -1,0 +1,6319 @@
+[
+ {
+  "id": "prologue",
+  "name": "Prologue",
+  "safeName": "Prologue",
+  "chapter": 1,
+  "order": 1,
+  "kind": "main",
+  "chain": null,
+  "character": "lucia",
+  "safeSummary": "Introducción jugable: te enseña a moverte, disparar y huir.",
+  "unlockedAfter": null,
+  "unlocks": [],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Prisión de Hamlet",
+   "loc": "landmark-006",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "gone-fishing",
+  "name": "Gone Fishing",
+  "safeName": "Gone Fishing",
+  "chapter": 1,
+  "order": 2,
+  "kind": "main",
+  "chain": null,
+  "character": "jason",
+  "safeSummary": "Una salida en barca por los pantanos que se complica. Primer tiroteo y primera huida larga.",
+  "unlockedAfter": "Prologue",
+  "unlocks": [
+   "Casa de Jason en Key Lento",
+   "Modo libre en Key Lento"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "just-like-paradise"
+  ],
+  "location": null,
+  "nameSpoils": false
+ },
+ {
+  "id": "gear-up",
+  "name": "Gear Up",
+  "safeName": "Gear Up",
+  "chapter": 1,
+  "order": 3,
+  "kind": "main",
+  "chain": null,
+  "character": "jason",
+  "safeSummary": "Vas a la armería a por un arma larga.",
+  "unlockedAfter": "Gone Fishing",
+  "unlocks": [
+   "Arma larga a elegir"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Chuck's Tackle & Shot",
+   "loc": "ammu-nation-006",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "just-a-scratch",
+  "name": "Just a Scratch",
+  "safeName": "Just a Scratch",
+  "chapter": 1,
+  "order": 4,
+  "kind": "main",
+  "chain": null,
+  "character": "jason",
+  "safeSummary": "Llevas tu vehículo al taller: arreglo y pintura gratis.",
+  "unlockedAfter": "Gone Fishing",
+  "unlocks": [
+   "Taller de Coastal Auto Care"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Coastal Auto Care",
+   "loc": "vehicle-mod-shop-006",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "lab-fees",
+  "name": "Lab Fees",
+  "safeName": "Lab Fees",
+  "chapter": 1,
+  "order": 5,
+  "kind": "main",
+  "chain": null,
+  "character": "jason",
+  "safeSummary": "Cobras un alquiler en una tienda de recuerdos.",
+  "unlockedAfter": "Gone Fishing",
+  "unlocks": [
+   "Perista de Brian"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "The Moonstone Boutique, Key Lento",
+   "loc": null,
+   "point": {
+    "x": 420.03,
+    "y": 711.58
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "unwanted-attention",
+  "name": "Unwanted Attention",
+  "safeName": "Unwanted Attention",
+  "chapter": 1,
+  "order": 6,
+  "kind": "main",
+  "chain": null,
+  "character": "jason",
+  "safeSummary": "Un encargo con Cal que acaba sacando un vehículo de un depósito policial.",
+  "unlockedAfter": "Gone Fishing",
+  "unlocks": [
+   "Escáner de radio de la policía"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Zona de pesca de Cal, junto al puente",
+   "loc": null,
+   "point": {
+    "x": 465.84,
+    "y": 660.89
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "pipework",
+  "name": "Pipework",
+  "safeName": "Pipework",
+  "chapter": 1,
+  "order": 7,
+  "kind": "main",
+  "chain": null,
+  "character": "jason",
+  "safeSummary": "Otro alquiler por cobrar y una chapuza doméstica.",
+  "unlockedAfter": "Gear Up, Lab Fees, Just a Scratch y Unwanted Attention",
+  "unlocks": [
+   "Encargos de Shirley"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Mandy's House",
+   "loc": "landmark-068",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "get-shirleys-rum",
+  "name": "Get Shirley's Rum",
+  "safeName": "Get Shirley's Rum",
+  "chapter": 1,
+  "order": 8,
+  "kind": "optional",
+  "chain": "Shirley",
+  "character": "jason",
+  "safeSummary": "Tu vecina quiere ron de Three Sheets Liquor.",
+  "unlockedAfter": "Pipework disponible",
+  "unlocks": [
+   "Focus máximo +3 %",
+   "Steal the Scooter"
+  ],
+  "missable": {
+   "status": "yes",
+   "detail": "Desaparece al empezar Tourist Trap."
+  },
+  "trophies": [],
+  "location": {
+   "name": "Casa de Shirley, vecina de Jason",
+   "loc": "random-event-075",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "steal-the-scooter",
+  "name": "Steal the Scooter",
+  "safeName": "Steal the Scooter",
+  "chapter": 1,
+  "order": 9,
+  "kind": "optional",
+  "chain": "Shirley",
+  "character": "jason",
+  "safeSummary": "Otro favor, bastante absurdo, para la misma vecina.",
+  "unlockedAfter": "Get Shirley's Rum y un día de espera",
+  "unlocks": [
+   "Penumbra de Shirley"
+  ],
+  "missable": {
+   "status": "yes",
+   "detail": "Desaparece al empezar Tourist Trap."
+  },
+  "trophies": [],
+  "location": {
+   "name": "Casa de Shirley, vecina de Jason",
+   "loc": "random-event-075",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "hey-arnold",
+  "name": "Hey Arnold!",
+  "safeName": "Hey Arnold!",
+  "chapter": 1,
+  "order": 10,
+  "kind": "main",
+  "chain": null,
+  "character": "jason",
+  "safeSummary": "Localizas a alguien que no contesta. Persecución y una decisión con consecuencias.",
+  "unlockedAfter": "Pipework y unos minutos de espera",
+  "unlocks": [],
+  "missable": {
+   "status": "partial",
+   "detail": "La misión no se pierde. Lo que elijas al final decide si te llega dinero en el capítulo 4."
+  },
+  "trophies": [],
+  "location": {
+   "name": "Bar de la piscina del Crastenburg Hotel",
+   "loc": "bar-016",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "island-dreams",
+  "name": "Island Dreams",
+  "safeName": "Island Dreams",
+  "chapter": 1,
+  "order": 11,
+  "kind": "main",
+  "chain": null,
+  "character": "jason",
+  "safeSummary": "Guías a unos turistas en una inmersión.",
+  "unlockedAfter": "Hey Arnold!",
+  "unlocks": [
+   "Búsqueda de tesoros de Kenton"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "this-was-no-boat-accident"
+  ],
+  "location": {
+   "name": "Tienda de Kenton, Island Dreams",
+   "loc": "fence-014",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "feng-shui",
+  "name": "Feng Shui",
+  "safeName": "Feng Shui",
+  "chapter": 1,
+  "order": 12,
+  "kind": "main",
+  "chain": null,
+  "character": "jason",
+  "safeSummary": "Una noche tranquila en casa con Cal, moviendo muebles.",
+  "unlockedAfter": "Island Dreams",
+  "unlocks": [
+   "Cinco recados opcionales",
+   "Reto de pesca de Cal"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Casa de Jason",
+   "loc": "safehouse-001",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "pick-up-groceries",
+  "name": "Pick Up Groceries",
+  "safeName": "Pick Up Groceries",
+  "chapter": 1,
+  "order": 13,
+  "kind": "optional",
+  "chain": null,
+  "character": "jason",
+  "safeSummary": "Compras comida y la dejas en casa.",
+  "unlockedAfter": "Feng Shui",
+  "unlocks": [
+   "Relación con Lucia"
+  ],
+  "missable": {
+   "status": "yes",
+   "detail": "Solo antes de Coming Home."
+  },
+  "trophies": [],
+  "location": null,
+  "nameSpoils": false
+ },
+ {
+  "id": "buy-flowers",
+  "name": "Buy Flowers",
+  "safeName": "Buy Flowers",
+  "chapter": 1,
+  "order": 14,
+  "kind": "optional",
+  "chain": null,
+  "character": "jason",
+  "safeSummary": "Encargas flores para casa.",
+  "unlockedAfter": "Feng Shui",
+  "unlocks": [
+   "Relación con Lucia"
+  ],
+  "missable": {
+   "status": "yes",
+   "detail": "Solo antes de Coming Home."
+  },
+  "trophies": [],
+  "location": null,
+  "nameSpoils": false
+ },
+ {
+  "id": "buy-lucia-a-necklace",
+  "name": "Buy Lucia a Necklace",
+  "safeName": "Buy Lucia a Necklace",
+  "chapter": 1,
+  "order": 15,
+  "kind": "optional",
+  "chain": null,
+  "character": "jason",
+  "safeSummary": "Un regalo de 475 $. Vuelve a servir en el capítulo 2.",
+  "unlockedAfter": "Feng Shui",
+  "unlocks": [
+   "Relación con Lucia",
+   "Collar que usas en el capítulo 2"
+  ],
+  "missable": {
+   "status": "yes",
+   "detail": "Solo antes de Coming Home."
+  },
+  "trophies": [],
+  "location": {
+   "name": "The Siren's Chest",
+   "loc": "smash-n-grab-001",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "get-the-chop",
+  "name": "Get The Chop",
+  "safeName": "Get The Chop",
+  "chapter": 1,
+  "order": 16,
+  "kind": "optional",
+  "chain": null,
+  "character": "jason",
+  "safeSummary": "Te cortas el pelo o te arreglas la barba.",
+  "unlockedAfter": "Feng Shui",
+  "unlocks": [
+   "Relación con Lucia"
+  ],
+  "missable": {
+   "status": "yes",
+   "detail": "Solo antes de Coming Home."
+  },
+  "trophies": [],
+  "location": {
+   "name": "Barnacle Beauties",
+   "loc": "haircut-004",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "get-lucias-clothes",
+  "name": "Get Lucia's Clothes",
+  "safeName": "Get Lucia's Clothes",
+  "chapter": 1,
+  "order": 17,
+  "kind": "optional",
+  "chain": null,
+  "character": "jason",
+  "safeSummary": "Recoges una bolsa de ropa y la guardas en tu maletero.",
+  "unlockedAfter": "Feng Shui y una llamada desconocida",
+  "unlocks": [
+   "Relación con Lucia"
+  ],
+  "missable": {
+   "status": "yes",
+   "detail": "Solo antes de Coming Home."
+  },
+  "trophies": [],
+  "location": {
+   "name": "Manatee's Rest",
+   "loc": "bar-013",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "catch-a-bigger-fish",
+  "name": "Catch a Bigger Fish",
+  "safeName": "Catch a Bigger Fish",
+  "chapter": 1,
+  "order": 18,
+  "kind": "strangers",
+  "chain": "Cal",
+  "character": "jason",
+  "safeSummary": "Reto de pesca de Cal: un pez loro de más de 2 libras.",
+  "unlockedAfter": "Feng Shui",
+  "unlocks": [
+   "Focus máximo",
+   "Más retos de pesca de Cal"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": "Se bloquea al empezar el capítulo 2 y vuelve más adelante."
+  },
+  "trophies": [
+   "baited-my-tackle"
+  ],
+  "location": null,
+  "nameSpoils": false
+ },
+ {
+  "id": "coming-home",
+  "name": "Coming Home",
+  "safeName": "Coming Home",
+  "chapter": 1,
+  "order": 19,
+  "kind": "main",
+  "chain": null,
+  "character": "jason",
+  "safeSummary": "Una recogida en vehículo y una noche de fiesta con amigos.",
+  "unlockedAfter": "Feng Shui y dormir hasta la llamada",
+  "unlocks": [
+   "Menú de relación Jason y Lucia"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Puerta principal de la prisión de Hamlet",
+   "loc": "L1129",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "clean-up-after-donnie",
+  "name": "Clean Up After Donnie",
+  "safeName": "Clean Up After Donnie",
+  "chapter": 1,
+  "order": 20,
+  "kind": "main",
+  "chain": null,
+  "character": "jason",
+  "safeSummary": "Buscas un paquete perdido siguiendo su señal.",
+  "unlockedAfter": "Coming Home, a la mañana siguiente",
+  "unlocks": [],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Embarcadero de pesca al oeste de Hamlet",
+   "loc": null,
+   "point": {
+    "x": 409.36,
+    "y": 625.19
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "buck-me",
+  "name": "Buck Me",
+  "safeName": "Buck Me",
+  "chapter": 1,
+  "order": 21,
+  "kind": "main",
+  "chain": null,
+  "character": "jason",
+  "safeSummary": "Papeleo en el banco. Desde aquí tienes cuenta y ahorros.",
+  "unlockedAfter": "Coming Home y medio día",
+  "unlocks": [
+   "App BuckMe",
+   "Family Savings"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Fleeca de Key Lento",
+   "loc": "bank-006",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "deposit-cash-into-buckme",
+  "name": "Deposit Cash Into BuckMe",
+  "safeName": "Deposit Cash Into BuckMe",
+  "chapter": 1,
+  "order": 22,
+  "kind": "main",
+  "chain": null,
+  "character": "jason",
+  "safeSummary": "Ingresas efectivo en cualquier cajero.",
+  "unlockedAfter": "Buck Me",
+  "unlocks": [],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": null,
+  "nameSpoils": false
+ },
+ {
+  "id": "save-for-the-future",
+  "name": "Save for the Future",
+  "safeName": "Save for the Future",
+  "chapter": 1,
+  "order": 23,
+  "kind": "main",
+  "chain": null,
+  "character": "either",
+  "safeSummary": "Meta de ahorro que dura toda la historia. Cada tramo da ventajas. Lo ingresado no se puede sacar.",
+  "unlockedAfter": "Buck Me",
+  "unlocks": [
+   "Ventajas de BuckMe por tramos"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": null,
+  "nameSpoils": false
+ },
+ {
+  "id": "down-to-earth",
+  "name": "Down to Earth",
+  "safeName": "Down to Earth",
+  "chapter": 1,
+  "order": 24,
+  "kind": "main",
+  "chain": null,
+  "character": "jason",
+  "safeSummary": "Un trabajo para Brian por aire y por agua.",
+  "unlockedAfter": "Clean Up After Donnie y Buck Me",
+  "unlocks": [
+   "Find the Lost Drugs",
+   "Meditar con Lucia"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Brian's Boat Works & Marina",
+   "loc": "marina-004",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "meditate-with-lucia",
+  "name": "Meditate with Lucia",
+  "safeName": "Meditate with Lucia",
+  "chapter": 1,
+  "order": 25,
+  "kind": "optional",
+  "chain": null,
+  "character": "jason",
+  "safeSummary": "Una pausa en casa que enseña a meditar.",
+  "unlockedAfter": "Down to Earth, por la mañana, hablando con Lucia en la cocina",
+  "unlocks": [
+   "Lugares de meditación"
+  ],
+  "missable": {
+   "status": "partial",
+   "detail": "Solo existe en el capítulo 1. Si te la saltas, en el capítulo 2 sale «Learn to Meditate Together». No cuenta para el trofeo."
+  },
+  "trophies": [],
+  "location": {
+   "name": "Balcón de la casa de Jason",
+   "loc": "meditation-002",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "find-the-lost-drugs",
+  "name": "Find the Lost Drugs",
+  "safeName": "Find the Lost Drugs",
+  "chapter": 1,
+  "order": 26,
+  "kind": "optional",
+  "chain": null,
+  "character": "jason",
+  "safeSummary": "Buscas paquetes que pitan en cuatro zonas del pantano.",
+  "unlockedAfter": "Down to Earth",
+  "unlocks": [],
+  "missable": {
+   "status": "partial",
+   "detail": "Véndelo todo antes de Swamped: su comprador deja de estar."
+  },
+  "trophies": [],
+  "location": null,
+  "nameSpoils": false
+ },
+ {
+  "id": "day-release",
+  "name": "Day Release",
+  "safeName": "Day Release",
+  "chapter": 1,
+  "order": 27,
+  "kind": "main",
+  "chain": null,
+  "character": "jason",
+  "safeSummary": "Un día entero de fiesta con amigos nuevos. Pasas a llevar a Lucia un rato.",
+  "unlockedAfter": "Down to Earth",
+  "unlocks": [
+   "Clock Out",
+   "Ring the Bell!"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "The Rusty Anchor",
+   "loc": "food-and-drink-002",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "clock-out",
+  "name": "Clock Out",
+  "safeName": "Clock Out",
+  "chapter": 1,
+  "order": 28,
+  "kind": "optional",
+  "chain": null,
+  "character": "jason",
+  "safeSummary": "Vas a buscar a Lucia al trabajo antes de las 16:00.",
+  "unlockedAfter": "Day Release, al día siguiente, si aceptas la llamada",
+  "unlocks": [
+   "Relación con Lucia"
+  ],
+  "missable": {
+   "status": "yes",
+   "detail": "Caduca a las 16:00 del día de la llamada y, como tarde, en Swamped."
+  },
+  "trophies": [],
+  "location": {
+   "name": "Key Lento Community Center",
+   "loc": null,
+   "point": {
+    "x": 426.19,
+    "y": 704.75
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "clear-skies",
+  "name": "Clear Skies",
+  "safeName": "Clear Skies",
+  "chapter": 1,
+  "order": 29,
+  "kind": "main",
+  "chain": null,
+  "character": "jason",
+  "safeSummary": "Un trabajo con Donnie que se desvía del plan.",
+  "unlockedAfter": "Down to Earth",
+  "unlocks": [
+   "Building a Life"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Sherwin Boatworks, Southwind",
+   "loc": null,
+   "point": {
+    "x": 313.58,
+    "y": 720.9
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "building-a-life",
+  "name": "Building a Life",
+  "safeName": "Building a Life",
+  "chapter": 1,
+  "order": 30,
+  "kind": "main",
+  "chain": null,
+  "character": "jason",
+  "safeSummary": "Escena corta en casa. Empieza sola.",
+  "unlockedAfter": "Clear Skies",
+  "unlocks": [],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Casa de Jason",
+   "loc": "safehouse-001",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "clock-in",
+  "name": "Clock In",
+  "safeName": "Clock In",
+  "chapter": 1,
+  "order": 31,
+  "kind": "optional",
+  "chain": null,
+  "character": "jason",
+  "safeSummary": "Llevas a Lucia al trabajo.",
+  "unlockedAfter": "Building a Life, si te ofreces a llevarla",
+  "unlocks": [
+   "Relación con Lucia"
+  ],
+  "missable": {
+   "status": "yes",
+   "detail": "Solo sale si aceptas llevarla al acabar Building a Life."
+  },
+  "trophies": [],
+  "location": {
+   "name": "Casa de Jason",
+   "loc": "safehouse-001",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "ring-the-bell",
+  "name": "Ring the Bell!",
+  "safeName": "Ring the Bell!",
+  "chapter": 1,
+  "order": 32,
+  "kind": "optional",
+  "chain": null,
+  "character": "jason",
+  "safeSummary": "Copas con Cal y viaje de vuelta a su casa.",
+  "unlockedAfter": "Day Release, cuando Cal escriba",
+  "unlocks": [
+   "Camiseta blanca gratis al día siguiente",
+   "Ropa del Rusty Anchor"
+  ],
+  "missable": {
+   "status": "yes",
+   "detail": "Ve antes de reunirte con Brian en Swamped."
+  },
+  "trophies": [],
+  "location": {
+   "name": "The Rusty Anchor",
+   "loc": "food-and-drink-002",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "swamped",
+  "name": "Swamped",
+  "safeName": "Swamped",
+  "chapter": 1,
+  "order": 33,
+  "kind": "main",
+  "chain": null,
+  "character": "jason",
+  "safeSummary": "Una reunión tensa en los pantanos. Hay tiroteo.",
+  "unlockedAfter": "Day Release, Clear Skies y Building a Life",
+  "unlocks": [
+   "Donnie's Lost Drugs"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Brian's Boat Works & Marina",
+   "loc": "marina-004",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "don-gone",
+  "name": "Don Gone",
+  "safeName": "Limpieza para Brian",
+  "chapter": 1,
+  "order": 34,
+  "kind": "main",
+  "chain": null,
+  "character": "jason",
+  "safeSummary": "Un encargo de limpieza para Brian. Mira bien antes de destruir nada.",
+  "unlockedAfter": "Swamped, justo después",
+  "unlocks": [],
+  "missable": {
+   "status": "partial",
+   "detail": "Dentro hay un arma y unas gafas que solo se cogen aquí."
+  },
+  "trophies": [],
+  "location": {
+   "name": "Caravana de Donnie",
+   "loc": "fence-006",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": true
+ },
+ {
+  "id": "donnies-lost-drugs",
+  "name": "Donnie's Lost Drugs",
+  "safeName": "Barco hundido en Corsair Key",
+  "chapter": 1,
+  "order": 35,
+  "kind": "optional",
+  "chain": null,
+  "character": "jason",
+  "safeSummary": "Buceas hasta un barco hundido y vendes lo que hay.",
+  "unlockedAfter": "Swamped",
+  "unlocks": [],
+  "missable": {
+   "status": "yes",
+   "detail": "Disponible hasta Tourist Trap."
+  },
+  "trophies": [],
+  "location": {
+   "name": "Pecio al este de Corsair Key",
+   "loc": null,
+   "point": {
+    "x": 508.07,
+    "y": 621.11
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": true
+ },
+ {
+  "id": "recalibration",
+  "name": "Recalibration",
+  "safeName": "Recalibration",
+  "chapter": 1,
+  "order": 36,
+  "kind": "main",
+  "chain": null,
+  "character": "jason",
+  "safeSummary": "Acompañas a un amigo en un día de pesca.",
+  "unlockedAfter": "Don Gone y una llamada de Lucia",
+  "unlocks": [],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Casa de Jason",
+   "loc": "safehouse-001",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "tourist-trap",
+  "name": "Tourist Trap",
+  "safeName": "Tourist Trap",
+  "chapter": 1,
+  "order": 37,
+  "kind": "main",
+  "chain": null,
+  "character": "jason",
+  "safeSummary": "Un trabajo que parece fácil. Cierra el capítulo 1: guarda antes.",
+  "unlockedAfter": "Recalibration",
+  "unlocks": [
+   "Home Sweet Home"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Playa al sur de Key Lento",
+   "loc": null,
+   "point": {
+    "x": 405.7,
+    "y": 725.98
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "home-sweet-home",
+  "name": "Home Sweet Home",
+  "safeName": "Home Sweet Home",
+  "chapter": 1,
+  "order": 38,
+  "kind": "main",
+  "chain": null,
+  "character": "lucia",
+  "safeSummary": "Recoges unas cosas a contrarreloj y sales sin que te vean.",
+  "unlockedAfter": "Tourist Trap, justo después",
+  "unlocks": [],
+  "missable": {
+   "status": "partial",
+   "detail": "Dentro hay una chaqueta y una foto que solo se consiguen aquí."
+  },
+  "trophies": [],
+  "location": {
+   "name": "Casa de Jason",
+   "loc": "safehouse-001",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "discharge-time",
+  "name": "Discharge Time",
+  "safeName": "Final del capítulo 1",
+  "chapter": 1,
+  "order": 39,
+  "kind": "main",
+  "chain": null,
+  "character": "lucia",
+  "safeSummary": "Último tiroteo y huida del capítulo 1.",
+  "unlockedAfter": "Home Sweet Home, justo después",
+  "unlocks": [
+   "Capítulo 2"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": null,
+  "nameSpoils": true
+ },
+ {
+  "id": "kenton-search-the-dive-sites",
+  "name": "Search the Dive Sites",
+  "safeName": "Search the Dive Sites",
+  "chapter": 1,
+  "order": 40,
+  "kind": "strangers",
+  "chain": "Kenton",
+  "character": "jason",
+  "safeSummary": "Buscas tesoros en siete pecios con el detector de metales.",
+  "unlockedAfter": "Island Dreams y una llamada de Kenton",
+  "unlocks": [
+   "Check in with Kenton"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": "Kenton no está durante el capítulo 2. Vuelve en el 3."
+  },
+  "trophies": [
+   "this-was-no-boat-accident"
+  ],
+  "location": {
+   "name": "Tienda de Kenton, Island Dreams",
+   "loc": "fence-014",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "check-in-with-kenton",
+  "name": "Check in with Kenton",
+  "safeName": "Check in with Kenton",
+  "chapter": 1,
+  "order": 41,
+  "kind": "strangers",
+  "chain": "Kenton",
+  "character": "jason",
+  "safeSummary": "Vuelves a la tienda y te marca más pecios.",
+  "unlockedAfter": "Completar los tres primeros pecios",
+  "unlocks": [
+   "Más pecios marcados"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "this-was-no-boat-accident"
+  ],
+  "location": {
+   "name": "Tienda de Kenton, Island Dreams",
+   "loc": "fence-014",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "maritime-dispute",
+  "name": "Maritime Dispute",
+  "safeName": "Maritime Dispute",
+  "chapter": 1,
+  "order": 42,
+  "kind": "strangers",
+  "chain": "Kenton",
+  "character": "jason",
+  "safeSummary": "Cierre de los encargos de Kenton.",
+  "unlockedAfter": "Check in with Kenton; Kenton llama en el capítulo 3",
+  "unlocks": [],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "this-was-no-boat-accident"
+  ],
+  "location": {
+   "name": "Tienda de Kenton, Island Dreams",
+   "loc": "fence-014",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "search-for-the-skunk-ape",
+  "name": "Search for the Skunk Ape",
+  "safeName": "Search for the Skunk Ape",
+  "chapter": 1,
+  "order": 43,
+  "kind": "strangers",
+  "chain": "Kirk",
+  "character": "either",
+  "safeSummary": "Un cazador de criaturas pide ayuda en un cartel. Solo de noche.",
+  "unlockedAfter": "Leer un cartel de Kirk y llamarlo",
+  "unlocks": [
+   "Search for Tree Effigies"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "strangers-freaks"
+  ],
+  "location": {
+   "name": "Cartel de Kirk en Skeeter's, Hamlet",
+   "loc": "side-mission-040",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "search-for-tree-effigies",
+  "name": "Search for Tree Effigies",
+  "safeName": "Search for Tree Effigies",
+  "chapter": 1,
+  "order": 44,
+  "kind": "strangers",
+  "chain": "Kirk",
+  "character": "either",
+  "safeSummary": "Buscas tres figuras talladas en árboles del pantano y mandas la foto.",
+  "unlockedAfter": "Search for the Skunk Ape y un mensaje de Kirk",
+  "unlocks": [
+   "Help Kirk Find Mr. Mangrove"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "strangers-freaks"
+  ],
+  "location": null,
+  "nameSpoils": false
+ },
+ {
+  "id": "help-kirk-find-mr-mangrove",
+  "name": "Help Kirk Find Mr. Mangrove",
+  "safeName": "Help Kirk Find Mr. Mangrove",
+  "chapter": 1,
+  "order": 45,
+  "kind": "strangers",
+  "chain": "Kirk",
+  "character": "either",
+  "safeSummary": "Última batida nocturna con Kirk. Una decisión al final.",
+  "unlockedAfter": "Search for Tree Effigies, unos días y estar en el capítulo 2",
+  "unlocks": [
+   "Mister Mangrove Laird 350"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "strangers-freaks"
+  ],
+  "location": {
+   "name": "Cottonmouth Lake",
+   "loc": "L3748",
+   "point": null,
+   "precision": "area",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "the-final-flush",
+  "name": "The Final Flush",
+  "safeName": "The Final Flush",
+  "chapter": 1,
+  "order": 46,
+  "kind": "strangers",
+  "chain": "Dr. Merle",
+  "character": "either",
+  "safeSummary": "Un movimiento contra las cisternas te cita. Ve sin tu pareja.",
+  "unlockedAfter": "Escanear un cartel No Flushers con WAiNK y responder TRUTH",
+  "unlocks": [
+   "Resistencia máxima"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "strangers-freaks"
+  ],
+  "location": {
+   "name": "Frank's Waffles, Tequesta",
+   "loc": null,
+   "point": {
+    "x": 474.25,
+    "y": 550.37
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "retest-freddies-defenses",
+  "name": "Retest Freddie's Defenses",
+  "safeName": "Retest Freddie's Defenses",
+  "chapter": 1,
+  "order": 47,
+  "kind": "strangers",
+  "chain": "Freddie",
+  "character": "either",
+  "safeSummary": "Un preparacionista te reta a colarte en su recinto por segunda vez.",
+  "unlockedAfter": "Entrar una vez en su recinto y esperar su mensaje",
+  "unlocks": [
+   "Huracanes en el clima",
+   "Freddie's Dubsta"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "strangers-freaks"
+  ],
+  "location": {
+   "name": "Búnker de Freddie, al norte de Lake Leonida",
+   "loc": "random-event-110",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "by-invitation-only",
+  "name": "By Invitation Only",
+  "safeName": "By Invitation Only",
+  "chapter": 1,
+  "order": 48,
+  "kind": "strangers",
+  "chain": "Policía de Capri",
+  "character": "either",
+  "safeSummary": "La policía de Capri tiene su propia manera de detenerte. Ve sin tu pareja.",
+  "unlockedAfter": "Entregarte a la policía de Capri con 1 o 2 estrellas",
+  "unlocks": [
+   "CPD Moreland 850"
+  ],
+  "missable": {
+   "status": "partial",
+   "detail": "La misión no caduca. La escopeta del maletero, sí."
+  },
+  "trophies": [],
+  "location": {
+   "name": "Beacon Circle, centro de Capri",
+   "loc": null,
+   "point": {
+    "x": 296.09,
+    "y": 504.93
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "scarlet-sun",
+  "name": "Scarlet Sun",
+  "safeName": "Scarlet Sun",
+  "chapter": 1,
+  "order": 49,
+  "kind": "strangers",
+  "chain": "Scarlet",
+  "character": "either",
+  "safeSummary": "Una vidente te pide que vuelvas para otra lectura. Ve sin tu pareja.",
+  "unlockedAfter": "Primera lectura (10 $) y esperar su mensaje",
+  "unlocks": [],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Puesto de auras de Grayson",
+   "loc": null,
+   "point": {
+    "x": 334.57,
+    "y": 299.11
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "manhunt-hyde-island",
+  "name": "Manhunt",
+  "safeName": "Una isla con dueño",
+  "chapter": 1,
+  "order": 50,
+  "kind": "strangers",
+  "chain": null,
+  "character": "either",
+  "safeSummary": "Una isla del norte con dueño. Ve sin tu pareja.",
+  "unlockedAfter": "Pasear por Hyde Island en solitario",
+  "unlocks": [
+   "Island Poacher FF-50"
+  ],
+  "missable": {
+   "status": "partial",
+   "detail": "Coge el arma antes de irte: no vuelve."
+  },
+  "trophies": [],
+  "location": {
+   "name": "Hyde Island",
+   "loc": "easter-egg-043",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": "Sin marca en el mapa del juego"
+  },
+  "nameSpoils": true
+ },
+ {
+  "id": "whats-in-the-bag",
+  "name": "What's in the Bag?",
+  "safeName": "What's in the Bag?",
+  "chapter": 2,
+  "order": 1,
+  "kind": "main",
+  "chain": null,
+  "character": "lucia",
+  "safeSummary": "Primera escena del capítulo 2. Desde aquí llevas a Lucia en modo libre.",
+  "unlockedAfter": "Discharge Time",
+  "unlocks": [
+   "Lucia en modo libre",
+   "Starlet Motel como refugio"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "paradise-lost"
+  ],
+  "location": {
+   "name": "Starlet Motel",
+   "loc": "safehouse-003",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "take-care-of-jason",
+  "name": "Take Care of Jason",
+  "safeName": "Volver al motel cada día",
+  "chapter": 2,
+  "order": 2,
+  "kind": "main",
+  "chain": null,
+  "character": "lucia",
+  "safeSummary": "Vuelve a la habitación al final de cada día. Se completa sola.",
+  "unlockedAfter": "What's in the Bag?",
+  "unlocks": [
+   "Relación con Jason"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": "No se puede perder: termina sola tras Breakfast Run."
+  },
+  "trophies": [],
+  "location": {
+   "name": "Starlet Motel",
+   "loc": "safehouse-003",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": true
+ },
+ {
+  "id": "overnight-charges",
+  "name": "Overnight Charges",
+  "safeName": "Overnight Charges",
+  "chapter": 2,
+  "order": 3,
+  "kind": "main",
+  "chain": null,
+  "character": "lucia",
+  "safeSummary": "Preguntas en recepción cuánto debes.",
+  "unlockedAfter": "What's in the Bag?",
+  "unlocks": [
+   "Behind on Payments"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Recepción del Starlet Motel",
+   "loc": "safehouse-003",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "just-moved-in",
+  "name": "Just Moved In",
+  "safeName": "Just Moved In",
+  "chapter": 2,
+  "order": 4,
+  "kind": "main",
+  "chain": null,
+  "character": "lucia",
+  "safeSummary": "Compras provisiones en la tienda de al lado.",
+  "unlockedAfter": "What's in the Bag?",
+  "unlocks": [
+   "Relación con Jason"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Alpha, junto al motel",
+   "loc": "convenience-store-064",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "ambulance-chaser",
+  "name": "Ambulance Chaser",
+  "safeName": "Deshacerse de un vehículo",
+  "chapter": 2,
+  "order": 5,
+  "kind": "main",
+  "chain": null,
+  "character": "lucia",
+  "safeSummary": "Te deshaces de un vehículo comprometedor.",
+  "unlockedAfter": "What's in the Bag?",
+  "unlocks": [],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Junto al Starlet Motel",
+   "loc": null,
+   "point": {
+    "x": 353.81,
+    "y": 397.82
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": true
+ },
+ {
+  "id": "girls-trip",
+  "name": "Girls' Trip",
+  "safeName": "Girls' Trip",
+  "chapter": 2,
+  "order": 6,
+  "kind": "main",
+  "chain": null,
+  "character": "lucia",
+  "safeSummary": "Pides ayuda a una vecina del motel. Noche rara asegurada.",
+  "unlockedAfter": "Overnight Charges y Just Moved In",
+  "unlocks": [
+   "Moses",
+   "Recados de Lucia en Port Gellhorn"
+  ],
+  "missable": {
+   "status": "partial",
+   "detail": "Justo después hay una escena única en Delights."
+  },
+  "trophies": [],
+  "location": {
+   "name": "Starlet Motel",
+   "loc": "safehouse-003",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "pick-up-a-gun",
+  "name": "Pick Up a Gun",
+  "safeName": "Pick Up a Gun",
+  "chapter": 2,
+  "order": 7,
+  "kind": "optional",
+  "chain": null,
+  "character": "lucia",
+  "safeSummary": "Compras un arma o recuperas las tuyas gratis en la taquilla.",
+  "unlockedAfter": "Girls' Trip",
+  "unlocks": [
+   "Tus armas del capítulo 1"
+  ],
+  "missable": {
+   "status": "yes",
+   "detail": "Disponible hasta Checking Out."
+  },
+  "trophies": [],
+  "location": {
+   "name": "Gellhorn Outfitters",
+   "loc": "ammu-nation-023",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "new-look",
+  "name": "New Look",
+  "safeName": "New Look",
+  "chapter": 2,
+  "order": 8,
+  "kind": "main",
+  "chain": null,
+  "character": "lucia",
+  "safeSummary": "Cambias de peinado.",
+  "unlockedAfter": "Girls' Trip",
+  "unlocks": [],
+  "missable": {
+   "status": "partial",
+   "detail": "GTA Wiki y GTA Playbook la dan como opcional hasta Checking Out. PowerPyx y GTABase, como principal."
+  },
+  "trophies": [],
+  "location": {
+   "name": "Pearl House Hair Salon",
+   "loc": "haircut-017",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "how-do-i-look",
+  "name": "How Do I Look?",
+  "safeName": "How Do I Look?",
+  "chapter": 2,
+  "order": 9,
+  "kind": "main",
+  "chain": null,
+  "character": "lucia",
+  "safeSummary": "Compras ropa. Con dos prendas baratas vale.",
+  "unlockedAfter": "Girls' Trip",
+  "unlocks": [],
+  "missable": {
+   "status": "partial",
+   "detail": "GTA Wiki y GTA Playbook la dan como opcional hasta Checking Out. PowerPyx y GTABase, como principal."
+  },
+  "trophies": [],
+  "location": {
+   "name": "Bargain World",
+   "loc": "clothing-070",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "painkiller-supplier",
+  "name": "Painkiller Supplier",
+  "safeName": "Esperar una llamada",
+  "chapter": 2,
+  "order": 10,
+  "kind": "main",
+  "chain": null,
+  "character": "lucia",
+  "safeSummary": "Tarea de espera: haz otras misiones hasta que te llamen.",
+  "unlockedAfter": "Girls' Trip",
+  "unlocks": [
+   "Slam Dunk"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": "Termina sola."
+  },
+  "trophies": [],
+  "location": null,
+  "nameSpoils": true
+ },
+ {
+  "id": "moses",
+  "name": "Moses",
+  "safeName": "Moses",
+  "chapter": 2,
+  "order": 11,
+  "kind": "main",
+  "chain": null,
+  "character": "lucia",
+  "safeSummary": "Llevas un vehículo sin localizador a un mecánico. El primer registro es gratis.",
+  "unlockedAfter": "Girls' Trip",
+  "unlocks": [
+   "Slim Jim",
+   "Scooter Bros",
+   "Vender y registrar vehículos sin localizador"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Taller de Moses",
+   "loc": "fence-007",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "daily-driver",
+  "name": "Daily Driver",
+  "safeName": "Daily Driver",
+  "chapter": 2,
+  "order": 12,
+  "kind": "main",
+  "chain": null,
+  "character": "lucia",
+  "safeSummary": "Robas un todoterreno por encargo.",
+  "unlockedAfter": "Moses",
+  "unlocks": [
+   "Garaje de Port Gellhorn",
+   "Comprar garajes con la app",
+   "Encargos de Moses"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Patio de la torre de agua, Port Gellhorn",
+   "loc": null,
+   "point": {
+    "x": 313.91,
+    "y": 371.27
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "behind-on-payments",
+  "name": "Behind on Payments",
+  "safeName": "Behind on Payments",
+  "chapter": 2,
+  "order": 13,
+  "kind": "main",
+  "chain": null,
+  "character": "lucia",
+  "safeSummary": "Pagas la habitación. La cuenta sube si esperas.",
+  "unlockedAfter": "Overnight Charges",
+  "unlocks": [
+   "Recuperas el collar, si lo dejaste"
+  ],
+  "missable": {
+   "status": "partial",
+   "detail": "El collar se pierde si no pagas antes de Checking Out."
+  },
+  "trophies": [],
+  "location": {
+   "name": "Recepción del Starlet Motel",
+   "loc": "safehouse-003",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "slam-dunk",
+  "name": "Slam Dunk",
+  "safeName": "Slam Dunk",
+  "chapter": 2,
+  "order": 14,
+  "kind": "main",
+  "chain": null,
+  "character": "lucia",
+  "safeSummary": "Un trapicheo con Dunk que sube de tono.",
+  "unlockedAfter": "Resto de misiones de Lucia y la llamada de Dunk",
+  "unlocks": [
+   "Perista de Dunk",
+   "Soplos de Dunk"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Dunk's Trailer",
+   "loc": "fence-008",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "breakfast-run",
+  "name": "Breakfast Run",
+  "safeName": "Breakfast Run",
+  "chapter": 2,
+  "order": 15,
+  "kind": "main",
+  "chain": null,
+  "character": "lucia",
+  "safeSummary": "Una salida a desayunar que no va como esperabas.",
+  "unlockedAfter": "Slam Dunk y una llamada",
+  "unlocks": [],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "trust"
+  ],
+  "location": {
+   "name": "Starlet Motel",
+   "loc": "safehouse-003",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "coffee-break",
+  "name": "Coffee Break",
+  "safeName": "Coffee Break",
+  "chapter": 2,
+  "order": 16,
+  "kind": "main",
+  "chain": null,
+  "character": "together",
+  "safeSummary": "Los dos hacen planes con un café.",
+  "unlockedAfter": "Breakfast Run",
+  "unlocks": [
+   "Cambiar entre Jason y Lucia",
+   "Actividades en pareja",
+   "Caza con Bret"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Cafetería del Starlet Motel",
+   "loc": "safehouse-003",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "thrillbillies",
+  "name": "Thrillbillies",
+  "safeName": "Thrillbillies",
+  "chapter": 2,
+  "order": 17,
+  "kind": "strangers",
+  "chain": "Billy",
+  "character": "either",
+  "safeSummary": "Una carrera en el barro con premio.",
+  "unlockedAfter": "Coffee Break",
+  "unlocks": [
+   "Twist Wrist, Smash, Grab"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "the-lone-rider"
+  ],
+  "location": {
+   "name": "Thrillbilly Mud Club",
+   "loc": null,
+   "point": {
+    "x": 361.47,
+    "y": 376.09
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "twist-wrist-smash-grab",
+  "name": "Twist Wrist, Smash, Grab",
+  "safeName": "Twist Wrist, Smash, Grab",
+  "chapter": 2,
+  "order": 18,
+  "kind": "strangers",
+  "chain": "Billy",
+  "character": "either",
+  "safeSummary": "Un golpe en moto con el grupo de Billy.",
+  "unlockedAfter": "Thrillbillies y un mensaje de Billy",
+  "unlocks": [
+   "Mall Rats",
+   "EJ's K17 en Manifest Canyon"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "the-lone-rider"
+  ],
+  "location": {
+   "name": "Banco de Port Gellhorn",
+   "loc": null,
+   "point": {
+    "x": 311.83,
+    "y": 389.24
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "hit-avery-pawn",
+  "name": "Hit Avery Pawn",
+  "safeName": "Hit Avery Pawn",
+  "chapter": 2,
+  "order": 19,
+  "kind": "optional",
+  "chain": null,
+  "character": "either",
+  "safeSummary": "Primer atraco a una casa de empeños.",
+  "unlockedAfter": "Coffee Break",
+  "unlocks": [],
+  "missable": {
+   "status": "partial",
+   "detail": "El encargo dura hasta Checking Out. El local sigue ahí para atracarlo."
+  },
+  "trophies": [],
+  "location": {
+   "name": "Avery Pawn",
+   "loc": "smash-n-grab-034",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "hit-kingpin-bowling",
+  "name": "Hit Kingpin Bowling",
+  "safeName": "Hit Kingpin Bowling",
+  "chapter": 2,
+  "order": 20,
+  "kind": "optional",
+  "chain": null,
+  "character": "either",
+  "safeSummary": "Asaltas una bolera tomada por una banda.",
+  "unlockedAfter": "Coffee Break",
+  "unlocks": [
+   "Gutterball Moreland 850"
+  ],
+  "missable": {
+   "status": "partial",
+   "detail": "El encargo dura hasta Checking Out. La bolera reaparece y el trofeo no se pierde."
+  },
+  "trophies": [
+   "lets-go-bowling"
+  ],
+  "location": {
+   "name": "Kingpin Bowling",
+   "loc": "gang-operation-004",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "impounded-vehicle",
+  "name": "Impounded Vehicle",
+  "safeName": "Impounded Vehicle",
+  "chapter": 2,
+  "order": 21,
+  "kind": "optional",
+  "chain": null,
+  "character": "either",
+  "safeSummary": "Sacas tu vehículo del depósito de la policía.",
+  "unlockedAfter": "Coffee Break",
+  "unlocks": [],
+  "missable": {
+   "status": "yes",
+   "detail": "Disponible hasta Checking Out."
+  },
+  "trophies": [],
+  "location": {
+   "name": "Depósito policial de Port Gellhorn",
+   "loc": null,
+   "point": {
+    "x": 316.33,
+    "y": 415.29
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "prepare-for-vice-city",
+  "name": "Prepare for Vice City",
+  "safeName": "Prepare for Vice City",
+  "chapter": 2,
+  "order": 22,
+  "kind": "main",
+  "chain": null,
+  "character": "together",
+  "safeSummary": "Reúnes 15 000 $ en BuckMe para poder avanzar.",
+  "unlockedAfter": "Coffee Break",
+  "unlocks": [
+   "Checking Out"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": null,
+  "nameSpoils": false
+ },
+ {
+  "id": "veteran-hunted",
+  "name": "Veteran Hunted",
+  "safeName": "Veteran Hunted",
+  "chapter": 2,
+  "order": 23,
+  "kind": "strangers",
+  "chain": "Bret",
+  "character": "jason",
+  "safeSummary": "Un amigo de Jason te enseña a cazar.",
+  "unlockedAfter": "Coffee Break, jugando con Jason hasta que escriba Bret",
+  "unlocks": [
+   "Bret's Target Decks",
+   "Killtelligence SM-69"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "fair-game"
+  ],
+  "location": {
+   "name": "Killtelligence Provisions",
+   "loc": "fence-010",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "brets-target-decks",
+  "name": "Bret's Target Decks",
+  "safeName": "Bret's Target Decks",
+  "chapter": 2,
+  "order": 24,
+  "kind": "strangers",
+  "chain": "Bret",
+  "character": "jason",
+  "safeSummary": "Quince encargos de caza con piezas concretas.",
+  "unlockedAfter": "Veteran Hunted",
+  "unlocks": [
+   "Animales únicos de Snapmatic"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "fair-game"
+  ],
+  "location": {
+   "name": "Killtelligence Provisions",
+   "loc": "fence-010",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "afternoon-delight",
+  "name": "Afternoon Delight",
+  "safeName": "Afternoon Delight",
+  "chapter": 2,
+  "order": 25,
+  "kind": "main",
+  "chain": null,
+  "character": "together",
+  "safeSummary": "Un robo en un club, con dos maneras de hacerlo.",
+  "unlockedAfter": "Coffee Break y la llamada de Vicki",
+  "unlocks": [],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Delights",
+   "loc": "nightclub-002",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "checking-out",
+  "name": "Checking Out",
+  "safeName": "Checking Out",
+  "chapter": 2,
+  "order": 26,
+  "kind": "main",
+  "chain": null,
+  "character": "together",
+  "safeSummary": "Dejas el motel. Cierra el capítulo 2: guarda antes de tocar la puerta del baño.",
+  "unlockedAfter": "Misiones del capítulo 2 y 15 000 $",
+  "unlocks": [
+   "Capítulo 3"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Baño de la habitación, Starlet Motel",
+   "loc": "safehouse-003",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "check-out-mckittrick-farm",
+  "name": "Check Out McKittrick Farm",
+  "safeName": "Check Out McKittrick Farm",
+  "chapter": 2,
+  "order": 27,
+  "kind": "strangers",
+  "chain": "Kyle",
+  "character": "either",
+  "safeSummary": "Un anuncio busca piloto para fumigar campos.",
+  "unlockedAfter": "Leer un cartel de Kyle",
+  "unlocks": [
+   "Collect Chemicals for Kyle"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "strangers-freaks"
+  ],
+  "location": {
+   "name": "Cartel de Kyle, Starlet Motel",
+   "loc": "side-mission-041",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "collect-chemicals-for-kyle",
+  "name": "Collect Chemicals for Kyle",
+  "safeName": "Collect Chemicals for Kyle",
+  "chapter": 2,
+  "order": 28,
+  "kind": "strangers",
+  "chain": "Kyle",
+  "character": "either",
+  "safeSummary": "Recoges un cargamento para la granja. Se puede negociar.",
+  "unlockedAfter": "Check Out McKittrick Farm y un mensaje",
+  "unlocks": [
+   "Buddy?",
+   "Resistencia máxima"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "strangers-freaks"
+  ],
+  "location": {
+   "name": "Junto a Farm Fix, al norte de Belville",
+   "loc": null,
+   "point": {
+    "x": 472.08,
+    "y": 396.32
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "gellhorns-missing-tourists",
+  "name": "Gellhorn's Missing Tourists",
+  "safeName": "Gellhorn's Missing Tourists",
+  "chapter": 2,
+  "order": 29,
+  "kind": "strangers",
+  "chain": "Alvan",
+  "character": "either",
+  "safeSummary": "Investigas a unos turistas desaparecidos.",
+  "unlockedAfter": "Mirar un cartel de desaparecidos",
+  "unlocks": [
+   "Missing Person"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": "Si cierran el motel, quedan carteles en el 24/7 de Port Gellhorn."
+  },
+  "trophies": [
+   "strangers-freaks"
+  ],
+  "location": {
+   "name": "Carteles de desaparecidos, Starlet Motel",
+   "loc": "side-mission-042",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "missing-person",
+  "name": "Missing Person",
+  "safeName": "Missing Person",
+  "chapter": 2,
+  "order": 30,
+  "kind": "strangers",
+  "chain": "Alvan",
+  "character": "either",
+  "safeSummary": "Quien atiende la línea de pistas quiere verte en persona.",
+  "unlockedAfter": "Gellhorn's Missing Tourists",
+  "unlocks": [],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "strangers-freaks"
+  ],
+  "location": null,
+  "nameSpoils": false
+ },
+ {
+  "id": "steal-vehicles-for-moses",
+  "name": "Steal Vehicles for Moses",
+  "safeName": "Steal Vehicles for Moses",
+  "chapter": 2,
+  "order": 31,
+  "kind": "strangers",
+  "chain": "Moses",
+  "character": "either",
+  "safeSummary": "Seis robos por encargo, uno detrás de otro.",
+  "unlockedAfter": "Daily Driver",
+  "unlocks": [
+   "Collect Moses' Gift"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Taller de Moses",
+   "loc": "fence-007",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "collect-moses-gift",
+  "name": "Collect Moses' Gift",
+  "safeName": "Collect Moses' Gift",
+  "chapter": 2,
+  "order": 32,
+  "kind": "strangers",
+  "chain": "Moses",
+  "character": "either",
+  "safeSummary": "Moses te da las gracias con un vehículo único.",
+  "unlockedAfter": "Entregar los seis vehículos",
+  "unlocks": [
+   "Moses' Sultan"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Taller de Moses",
+   "loc": "fence-007",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "dunks-robbery-tips",
+  "name": "Dunk's Robbery Tips",
+  "safeName": "Dunk's Robbery Tips",
+  "chapter": 2,
+  "order": 33,
+  "kind": "strangers",
+  "chain": "Dunk",
+  "character": "either",
+  "safeSummary": "Dunk señala alijos escondidos por Kelly County.",
+  "unlockedAfter": "Slam Dunk y un día",
+  "unlocks": [],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Dunk's Trailer",
+   "loc": "fence-008",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "collect-the-dominator-buggy",
+  "name": "Collect the Dominator Buggy",
+  "safeName": "Collect the Dominator Buggy",
+  "chapter": 2,
+  "order": 34,
+  "kind": "strangers",
+  "chain": "Wyman",
+  "character": "either",
+  "safeSummary": "Recoges un vehículo de regalo que trae Wyman.",
+  "unlockedAfter": "Empezar el capítulo 2 y esperar un día",
+  "unlocks": [
+   "Find Cars for Wyman"
+  ],
+  "missable": {
+   "status": "partial",
+   "detail": "Vandal avisa de que a muchos les desaparece el icono si salen del capítulo 2 sin recogerlo."
+  },
+  "trophies": [],
+  "location": {
+   "name": "Paradise Garage, Watson Bay",
+   "loc": null,
+   "point": {
+    "x": 387.37,
+    "y": 604.72
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "find-cars-for-wyman",
+  "name": "Find Cars for Wyman",
+  "safeName": "Find Cars for Wyman",
+  "chapter": 2,
+  "order": 35,
+  "kind": "strangers",
+  "chain": "Wyman",
+  "character": "either",
+  "safeSummary": "Escaneas piezas de clásicos abandonados y Wyman los reconstruye.",
+  "unlockedAfter": "Collect the Dominator Buggy",
+  "unlocks": [],
+  "missable": {
+   "status": "partial",
+   "detail": "Empieza en el capítulo 2 o 3. En el 4 puede fallar el pago del primero."
+  },
+  "trophies": [],
+  "location": {
+   "name": "Wyman's World Auto Salvage",
+   "loc": null,
+   "point": {
+    "x": 325.07,
+    "y": 517.5
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "ufo-abduction",
+  "name": "UFO Abduction",
+  "safeName": "Un vehículo abandonado de noche",
+  "chapter": 2,
+  "order": 36,
+  "kind": "strangers",
+  "chain": null,
+  "character": "either",
+  "safeSummary": "Algo raro en una carretera de noche. Ve sin tu pareja.",
+  "unlockedAfter": "Capítulo 2, de noche y en solitario",
+  "unlocks": [
+   "Salud, resistencia y Focus máximos"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "the-truth-is-out-there"
+  ],
+  "location": {
+   "name": "Carretera de Kelly County",
+   "loc": "side-mission-043",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": "Sin marca en el mapa del juego"
+  },
+  "nameSpoils": true
+ },
+ {
+  "id": "defeat-satan",
+  "name": "Defeat Satan",
+  "safeName": "Fiesta en un garaje",
+  "chapter": 2,
+  "order": 37,
+  "kind": "strangers",
+  "chain": null,
+  "character": "either",
+  "safeSummary": "Dos metaleros te invitan a una fiesta en su garaje.",
+  "unlockedAfter": "Capítulo 2, de noche y en solitario",
+  "unlocks": [
+   "Salud máxima",
+   "Hellspawn Comshot 12"
+  ],
+  "missable": {
+   "status": "partial",
+   "detail": "Coge la escopeta junto al trono antes de irte."
+  },
+  "trophies": [],
+  "location": {
+   "name": "Casa Circles of Hell, norte de Port Gellhorn",
+   "loc": "side-mission-039",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": "Sin marca en el mapa del juego"
+  },
+  "nameSpoils": true
+ },
+ {
+  "id": "mushroom-trip",
+  "name": "Mushroom Trip",
+  "safeName": "Un contenedor abierto",
+  "chapter": 2,
+  "order": 38,
+  "kind": "strangers",
+  "chain": null,
+  "character": "either",
+  "safeSummary": "Algo sin etiqueta que no deberías comer.",
+  "unlockedAfter": "Encontrar el contenedor",
+  "unlocks": [
+   "Resistencia máxima"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Contenedor naranja, Millport",
+   "loc": "easter-egg-098",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": "Sin marca en el mapa del juego"
+  },
+  "nameSpoils": true
+ },
+ {
+  "id": "welcome-to-vice-city",
+  "name": "Welcome to Vice City",
+  "safeName": "Welcome to Vice City",
+  "chapter": 3,
+  "order": 1,
+  "kind": "main",
+  "chain": null,
+  "character": "together",
+  "safeSummary": "Llegada a la ciudad. Empieza sola al acabar el capítulo 2.",
+  "unlockedAfter": "Checking Out",
+  "unlocks": [
+   "Bayside Apartments",
+   "Registrar vehículos con localizador estándar en Pay 'n' Spray"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "t-s-ass-drug-money"
+  ],
+  "location": null,
+  "nameSpoils": false
+ },
+ {
+  "id": "dealers-choice",
+  "name": "Dealer's Choice",
+  "safeName": "Dealer's Choice",
+  "chapter": 3,
+  "order": 2,
+  "kind": "main",
+  "chain": null,
+  "character": "jason",
+  "safeSummary": "Un recado de reparto por el barrio, con una elección al recoger la mercancía.",
+  "unlockedAfter": "Welcome to Vice City",
+  "unlocks": [
+   "Publicación de 1010 en Snapmatic",
+   "Carreras de Yago"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Jack of Hearts",
+   "loc": "nightclub-003",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "dubious-provenance",
+  "name": "Dubious Provenance",
+  "safeName": "Dubious Provenance",
+  "chapter": 3,
+  "order": 3,
+  "kind": "main",
+  "chain": null,
+  "character": "together",
+  "safeSummary": "Buscas a un experto que valore un objeto raro. Tiene tres partes.",
+  "unlockedAfter": "Dealer's Choice",
+  "unlocks": [
+   "Misiones de Tyrone y de Boobie"
+  ],
+  "missable": {
+   "status": "partial",
+   "detail": "Solo la parte 1 es obligatoria. Las partes 2 y 3 desaparecen con The Cartel Heist."
+  },
+  "trophies": [],
+  "location": {
+   "name": "Armario del apartamento de Bayside",
+   "loc": "safehouse-002",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "mami-knows-best",
+  "name": "Mami Knows Best",
+  "safeName": "Mami Knows Best",
+  "chapter": 3,
+  "order": 4,
+  "kind": "main",
+  "chain": null,
+  "character": "lucia",
+  "safeSummary": "Lucia queda con alguien de su familia y acaba limpiando una casa.",
+  "unlockedAfter": "Dealer's Choice",
+  "unlocks": [
+   "Send Money to Lorena"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Los Bollos, Peacock Bay",
+   "loc": "cafe-takeout-002",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "get-your-wheels",
+  "name": "Get Your Wheels",
+  "safeName": "Get Your Wheels",
+  "chapter": 3,
+  "order": 5,
+  "kind": "optional",
+  "chain": null,
+  "character": "either",
+  "safeSummary": "Recuperas tu vehículo o registras uno nuevo. Se hace en cualquier sitio.",
+  "unlockedAfter": "Dealer's Choice",
+  "unlocks": [],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": null,
+  "nameSpoils": false
+ },
+ {
+  "id": "join-a-street-race",
+  "name": "Join a Street Race",
+  "safeName": "Join a Street Race",
+  "chapter": 3,
+  "order": 6,
+  "kind": "strangers",
+  "chain": "Yago",
+  "character": "jason",
+  "safeSummary": "Tu primera carrera ilegal. Alquilas vehículo y corres.",
+  "unlockedAfter": "Dealer's Choice y un mensaje",
+  "unlocks": [
+   "Bumper to Bumper"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "strangers-freaks"
+  ],
+  "location": {
+   "name": "Hit 'n' Run VC, Salton",
+   "loc": null,
+   "point": {
+    "x": 470.75,
+    "y": 525.24
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "tyrone",
+  "name": "Tyrone",
+  "safeName": "Tyrone",
+  "chapter": 3,
+  "order": 7,
+  "kind": "main",
+  "chain": null,
+  "character": "jason",
+  "safeSummary": "Visita corta a un traficante que busca información.",
+  "unlockedAfter": "Dubious Provenance, parte 1",
+  "unlocks": [
+   "Here, Kitty Kitty"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Apartamento de Tyrone, La Perle",
+   "loc": "fence-012",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "here-kitty-kitty",
+  "name": "Here, Kitty Kitty",
+  "safeName": "Here, Kitty Kitty",
+  "chapter": 3,
+  "order": 8,
+  "kind": "main",
+  "chain": null,
+  "character": "jason",
+  "safeSummary": "Buscas a un deudor por el barrio.",
+  "unlockedAfter": "Tyrone",
+  "unlocks": [
+   "Perista de Tyrone",
+   "Take Out Kitty Litter"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "spin-on-this"
+  ],
+  "location": {
+   "name": "Apartamento de Tyrone, La Perle",
+   "loc": "fence-012",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "send-money-to-lorena",
+  "name": "Send Money to Lorena",
+  "safeName": "Send Money to Lorena",
+  "chapter": 3,
+  "order": 9,
+  "kind": "main",
+  "chain": null,
+  "character": "lucia",
+  "safeSummary": "Mandas 5000 $ por BuckMe.",
+  "unlockedAfter": "Mami Knows Best, con Lucia",
+  "unlocks": [],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": null,
+  "nameSpoils": false
+ },
+ {
+  "id": "encrypted-hard-drive",
+  "name": "Encrypted Hard Drive",
+  "safeName": "Esperar un contacto",
+  "chapter": 3,
+  "order": 10,
+  "kind": "main",
+  "chain": null,
+  "character": "jason",
+  "safeSummary": "Tarea de espera: alguien se pondrá en contacto.",
+  "unlockedAfter": "Dealer's Choice o Dubious Provenance, al volver a casa",
+  "unlocks": [
+   "Meet the Heders"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": null,
+  "nameSpoils": true
+ },
+ {
+  "id": "boobie-time",
+  "name": "Boobie Time",
+  "safeName": "Boobie Time",
+  "chapter": 3,
+  "order": 11,
+  "kind": "main",
+  "chain": null,
+  "character": "jason",
+  "safeSummary": "Haces de chófer para el jefe del club.",
+  "unlockedAfter": "Dubious Provenance, parte 1",
+  "unlocks": [
+   "Perista de Yasmani"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Jack of Hearts",
+   "loc": "nightclub-003",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "meet-the-heders",
+  "name": "Meet the Heders",
+  "safeName": "Meet the Heders",
+  "chapter": 3,
+  "order": 12,
+  "kind": "main",
+  "chain": null,
+  "character": "together",
+  "safeSummary": "Cena de parejas en una azotea. Luego toca un robo de prueba en el puerto.",
+  "unlockedAfter": "Dealer's Choice y la invitación de Brian",
+  "unlocks": [
+   "Cut-off Tool para contenedores SCOOP"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Dormitorio del apartamento de Bayside",
+   "loc": "safehouse-002",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "yasmanis-jewelry-jobs",
+  "name": "Yasmani's Jewelry Jobs",
+  "safeName": "Yasmani's Jewelry Jobs",
+  "chapter": 3,
+  "order": 13,
+  "kind": "main",
+  "chain": "Yasmani",
+  "character": "either",
+  "safeSummary": "Tres joyerías, tres cajas fuertes, un solo comprador.",
+  "unlockedAfter": "Boobie Time",
+  "unlocks": [
+   "Snap Gun",
+   "Atracos a joyerías",
+   "Soplos de Yasmani"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Tropik Haze, tienda de Yasmani",
+   "loc": "fence-013",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "bumper-to-bumper",
+  "name": "Bumper to Bumper",
+  "safeName": "Bumper to Bumper",
+  "chapter": 3,
+  "order": 14,
+  "kind": "strangers",
+  "chain": "Yago",
+  "character": "jason",
+  "safeSummary": "Enseñas a un corredor novato. Incluye modificar un vehículo y una carrera.",
+  "unlockedAfter": "Join a Street Race y unos días",
+  "unlocks": [
+   "Race Against Yago",
+   "Brother to Brother"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "strangers-freaks"
+  ],
+  "location": {
+   "name": "El Rincón Notorio",
+   "loc": "bar-026",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "car-service",
+  "name": "Car Service",
+  "safeName": "Car Service",
+  "chapter": 3,
+  "order": 15,
+  "kind": "main",
+  "chain": null,
+  "character": "lucia",
+  "safeSummary": "Robas un vehículo de un taller de una banda.",
+  "unlockedAfter": "Meet the Heders",
+  "unlocks": [
+   "Randy como comprador"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": null,
+  "nameSpoils": false
+ },
+ {
+  "id": "send-more-money-to-lorena",
+  "name": "Send More Money to Lorena",
+  "safeName": "Send More Money to Lorena",
+  "chapter": 3,
+  "order": 16,
+  "kind": "main",
+  "chain": null,
+  "character": "either",
+  "safeSummary": "Otros 5000 $ por BuckMe.",
+  "unlockedAfter": "Send Money to Lorena y una foto por mensaje",
+  "unlocks": [],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": null,
+  "nameSpoils": false
+ },
+ {
+  "id": "top-billing",
+  "name": "Top Billing",
+  "safeName": "Top Billing",
+  "chapter": 3,
+  "order": 17,
+  "kind": "main",
+  "chain": null,
+  "character": "together",
+  "safeSummary": "Concierto que se tuerce y noche de fiesta en una casa.",
+  "unlockedAfter": "Car Service",
+  "unlocks": [],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Jack of Hearts",
+   "loc": "nightclub-003",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "first-impressions",
+  "name": "First Impressions",
+  "safeName": "First Impressions",
+  "chapter": 3,
+  "order": 18,
+  "kind": "main",
+  "chain": null,
+  "character": "together",
+  "safeSummary": "Primer encargo serio en la ciudad: conducción y huida.",
+  "unlockedAfter": "Car Service",
+  "unlocks": [],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Waxman Island",
+   "loc": null,
+   "point": {
+    "x": 525.81,
+    "y": 505.68
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "crosstown-traffic",
+  "name": "Crosstown Traffic",
+  "safeName": "Crosstown Traffic",
+  "chapter": 3,
+  "order": 19,
+  "kind": "main",
+  "chain": null,
+  "character": "either",
+  "safeSummary": "Seguimiento en tierra y persecución en lancha. Cada uno empieza en un sitio.",
+  "unlockedAfter": "Car Service",
+  "unlocks": [
+   "Credit Check"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Courtyard Bar (Lucia)",
+   "loc": "bar-040",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "credit-check",
+  "name": "Credit Check",
+  "safeName": "Credit Check",
+  "chapter": 3,
+  "order": 20,
+  "kind": "main",
+  "chain": null,
+  "character": "together",
+  "safeSummary": "Conoces a un equipo y haces unos atracos de práctica.",
+  "unlockedAfter": "Crosstown Traffic",
+  "unlocks": [
+   "Dye Pack Jammer",
+   "Bancos pequeños",
+   "Payday Loans"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Base de Raul, Stockyard",
+   "loc": null,
+   "point": {
+    "x": 501.15,
+    "y": 459.57
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "clonin-keys-makin-gs",
+  "name": "Clonin' Keys, Makin' Gs",
+  "safeName": "Clonin' Keys, Makin' Gs",
+  "chapter": 3,
+  "order": 21,
+  "kind": "main",
+  "chain": null,
+  "character": "either",
+  "safeSummary": "Robas un deportivo y aprendes a clonar llaves.",
+  "unlockedAfter": "Crosstown Traffic y Credit Check",
+  "unlocks": [
+   "Key Cloner",
+   "Randy's Wish List"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "supply-demand"
+  ],
+  "location": null,
+  "nameSpoils": false
+ },
+ {
+  "id": "ride-or-die",
+  "name": "Ride or Die",
+  "safeName": "Ride or Die",
+  "chapter": 3,
+  "order": 22,
+  "kind": "main",
+  "chain": null,
+  "character": "jason",
+  "safeSummary": "Dre'Quan quiere una revancha. Persecución en vehículo.",
+  "unlockedAfter": "Credit Check",
+  "unlocks": [
+   "Cooties"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Junto al Jack of Hearts, Crosstown",
+   "loc": null,
+   "point": {
+    "x": 486.58,
+    "y": 470.64
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "rauls-next-job",
+  "name": "Raul's Next Job",
+  "safeName": "Raul's Next Job",
+  "chapter": 3,
+  "order": 23,
+  "kind": "main",
+  "chain": null,
+  "character": "either",
+  "safeSummary": "Tarea de espera: Raul necesita tiempo. Haz otras cosas.",
+  "unlockedAfter": "Credit Check",
+  "unlocks": [
+   "Preparativos del gran golpe"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": null,
+  "nameSpoils": false
+ },
+ {
+  "id": "race-against-yago",
+  "name": "Race Against Yago",
+  "safeName": "Race Against Yago",
+  "chapter": 3,
+  "order": 24,
+  "kind": "strangers",
+  "chain": "Yago",
+  "character": "either",
+  "safeSummary": "Carrera por invitación con reloj de arena. Elige Freeway Run.",
+  "unlockedAfter": "Bumper to Bumper y unos días",
+  "unlocks": [],
+  "missable": {
+   "status": "yes",
+   "detail": "Desaparece si tardas y, como tarde, con The Cartel Heist."
+  },
+  "trophies": [
+   "strangers-freaks"
+  ],
+  "location": {
+   "name": "Hit 'n' Run VC, Salton",
+   "loc": null,
+   "point": {
+    "x": 470.75,
+    "y": 525.24
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "caught-slipping",
+  "name": "Caught Slipping",
+  "safeName": "Caught Slipping",
+  "chapter": 3,
+  "order": 25,
+  "kind": "main",
+  "chain": null,
+  "character": "together",
+  "safeSummary": "Sorpresa al volver a casa y carrera por el barrio.",
+  "unlockedAfter": "Boobie Time y First Impressions",
+  "unlocks": [],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Apartamento de Bayside",
+   "loc": "safehouse-002",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "sinfrontera-national-bank",
+  "name": "Sinfrontera National Bank",
+  "safeName": "Reconocer un lugar",
+  "chapter": 3,
+  "order": 26,
+  "kind": "main",
+  "chain": null,
+  "character": "together",
+  "safeSummary": "Echas un vistazo a un sitio antes de un trabajo grande.",
+  "unlockedAfter": "Credit Check y el mensaje de Raul",
+  "unlocks": [
+   "Security Expert"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Sinfrontera National Bank, Tequesta",
+   "loc": null,
+   "point": {
+    "x": 481.83,
+    "y": 550.79
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": true
+ },
+ {
+  "id": "security-expert",
+  "name": "Security Expert",
+  "safeName": "Security Expert",
+  "chapter": 3,
+  "order": 27,
+  "kind": "main",
+  "chain": null,
+  "character": "together",
+  "safeSummary": "Sacas a alguien de una casa vigilada. Empieza sola.",
+  "unlockedAfter": "Sinfrontera National Bank",
+  "unlocks": [
+   "Heist Planning"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Estates at Lake Bonner, Waning Sands",
+   "loc": null,
+   "point": {
+    "x": 511.98,
+    "y": 402.56
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "heist-planning",
+  "name": "Heist Planning",
+  "safeName": "Lista de preparativos",
+  "chapter": 3,
+  "order": 28,
+  "kind": "main",
+  "chain": null,
+  "character": "either",
+  "safeSummary": "Lista de preparativos. Se completa al terminar todos.",
+  "unlockedAfter": "Security Expert",
+  "unlocks": [
+   "Preparativos: Company Property, Safe Word, The Missing Link y Hidden Charges"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Base de Raul, Stockyard",
+   "loc": null,
+   "point": {
+    "x": 501.4,
+    "y": 459.24
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": true
+ },
+ {
+  "id": "company-property",
+  "name": "Company Property",
+  "safeName": "Company Property",
+  "chapter": 3,
+  "order": 29,
+  "kind": "main",
+  "chain": null,
+  "character": "together",
+  "safeSummary": "Descargas un envío y lo llevas en un camión. Cuantas más cajas salves, mejor.",
+  "unlockedAfter": "Security Expert",
+  "unlocks": [
+   "Explosivos para Hidden Charges"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Skeeter's, Hamlet",
+   "loc": "bar-012",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "safe-word",
+  "name": "Safe Word",
+  "safeName": "Safe Word",
+  "chapter": 3,
+  "order": 30,
+  "kind": "main",
+  "chain": null,
+  "character": "together",
+  "safeSummary": "Te cuelas en una mansión y sales arrastrando algo pesado.",
+  "unlockedAfter": "Company Property",
+  "unlocks": [
+   "Abrir cajas fuertes con taladro"
+  ],
+  "missable": {
+   "status": "partial",
+   "detail": "La práctica del final es opcional: hazla antes de The Cartel Heist."
+  },
+  "trophies": [],
+  "location": {
+   "name": "Base de Raul, Stockyard",
+   "loc": null,
+   "point": {
+    "x": 500.82,
+    "y": 459.4
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "the-missing-link",
+  "name": "The Missing Link",
+  "safeName": "The Missing Link",
+  "chapter": 3,
+  "order": 31,
+  "kind": "main",
+  "chain": null,
+  "character": "lucia",
+  "safeSummary": "Lucia va de infiltrada a una pelea de gallos.",
+  "unlockedAfter": "Company Property",
+  "unlocks": [
+   "Monty's 1922"
+  ],
+  "missable": {
+   "status": "partial",
+   "detail": "Hay una pistola única en la sala de fotos."
+  },
+  "trophies": [],
+  "location": {
+   "name": "Sloppy Molly's, Watson Bay",
+   "loc": null,
+   "point": {
+    "x": 346.98,
+    "y": 604.13
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "cooties",
+  "name": "Cooties",
+  "safeName": "Cooties",
+  "chapter": 3,
+  "order": 32,
+  "kind": "main",
+  "chain": null,
+  "character": "together",
+  "safeSummary": "Rodaje de un videoclip con destrozos.",
+  "unlockedAfter": "Ride or Die y un par de días",
+  "unlocks": [
+   "Bae-Luxe's Bat"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Solar de Crosstown",
+   "loc": null,
+   "point": {
+    "x": 492.66,
+    "y": 482.21
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "hidden-charges",
+  "name": "Hidden Charges",
+  "safeName": "Hidden Charges",
+  "chapter": 3,
+  "order": 33,
+  "kind": "main",
+  "chain": null,
+  "character": "together",
+  "safeSummary": "Tres torres, tres cargas y una salida en paracaídas.",
+  "unlockedAfter": "Company Property y Cooties",
+  "unlocks": [
+   "Más tiempo en The Cartel Heist"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Base de Raul, Stockyard",
+   "loc": null,
+   "point": {
+    "x": 501.4,
+    "y": 459.24
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "bricked-up",
+  "name": "Bricked Up",
+  "safeName": "Bricked Up",
+  "chapter": 3,
+  "order": 34,
+  "kind": "main",
+  "chain": null,
+  "character": "together",
+  "safeSummary": "Un recado para Boobie en un bloque de pisos. Acaba mal.",
+  "unlockedAfter": "Hidden Charges",
+  "unlocks": [],
+  "missable": {
+   "status": "partial",
+   "detail": "En la primera sala hay una bolsa roja que vale 3500 $."
+  },
+  "trophies": [],
+  "location": {
+   "name": "Apartamento de Bayside",
+   "loc": "safehouse-002",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "south-leonida-real-estate",
+  "name": "South Leonida Real Estate",
+  "safeName": "South Leonida Real Estate",
+  "chapter": 3,
+  "order": 35,
+  "kind": "main",
+  "chain": null,
+  "character": "lucia",
+  "safeSummary": "Un problema familiar que se resuelve enseñando casas.",
+  "unlockedAfter": "Mami Knows Best",
+  "unlocks": [
+   "This Is a Free Call From…"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Oficina de Caminos Associates, Hamlet",
+   "loc": null,
+   "point": {
+    "x": 431.1,
+    "y": 611.46
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "the-cartel-heist",
+  "name": "The Cartel Heist",
+  "safeName": "Final del capítulo 3",
+  "chapter": 3,
+  "order": 36,
+  "kind": "main",
+  "chain": null,
+  "character": "together",
+  "safeSummary": "El gran golpe del capítulo. Cierra el capítulo 3: guarda antes.",
+  "unlockedAfter": "Hidden Charges y el resto del capítulo 3",
+  "unlocks": [
+   "Capítulo 4"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "break-the-bank"
+  ],
+  "location": {
+   "name": "Base de Raul, Stockyard",
+   "loc": null,
+   "point": {
+    "x": 501.24,
+    "y": 459.57
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": true
+ },
+ {
+  "id": "this-is-a-free-call-from",
+  "name": "This Is a Free Call From…",
+  "safeName": "This Is a Free Call From…",
+  "chapter": 3,
+  "order": 37,
+  "kind": "optional",
+  "chain": null,
+  "character": "lucia",
+  "safeSummary": "Una llamada desconocida pide que la lleves a casa.",
+  "unlockedAfter": "Conducir con Lucia desde mitad del capítulo 3",
+  "unlocks": [],
+  "missable": {
+   "status": "yes",
+   "detail": "Tiempo limitado desde que aparece."
+  },
+  "trophies": [],
+  "location": {
+   "name": "Prisión de Hamlet",
+   "loc": "landmark-006",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "buddy",
+  "name": "Buddy?",
+  "safeName": "Buddy?",
+  "chapter": 3,
+  "order": 38,
+  "kind": "strangers",
+  "chain": "Kyle",
+  "character": "either",
+  "safeSummary": "Vuelves a la granja por un mensaje extraño.",
+  "unlockedAfter": "Collect Chemicals for Kyle y un mensaje",
+  "unlocks": [],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "strangers-freaks"
+  ],
+  "location": {
+   "name": "McKittrick Farm",
+   "loc": null,
+   "point": {
+    "x": 387.46,
+    "y": 385.75
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "mall-rats",
+  "name": "Mall Rats",
+  "safeName": "Mall Rats",
+  "chapter": 3,
+  "order": 39,
+  "kind": "strangers",
+  "chain": "Billy",
+  "character": "either",
+  "safeSummary": "Golpe en una joyería de centro comercial. Ve sin tu pareja.",
+  "unlockedAfter": "Twist Wrist, Smash, Grab y Credit Check",
+  "unlocks": [
+   "The Impaler"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "the-lone-rider"
+  ],
+  "location": {
+   "name": "Detrás del Malibu, Ocean Beach",
+   "loc": null,
+   "point": {
+    "x": 569.62,
+    "y": 515.0
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "the-impaler",
+  "name": "The Impaler",
+  "safeName": "The Impaler",
+  "chapter": 3,
+  "order": 40,
+  "kind": "strangers",
+  "chain": "Billy",
+  "character": "either",
+  "safeSummary": "Sacas un vehículo concreto de un depósito de la policía.",
+  "unlockedAfter": "Mall Rats y responder a Wyman",
+  "unlocks": [
+   "Hometown Heroes"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "the-lone-rider"
+  ],
+  "location": {
+   "name": "Depósito policial de Ambrosia",
+   "loc": null,
+   "point": {
+    "x": 421.94,
+    "y": 378.92
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "hometown-heroes",
+  "name": "Hometown Heroes",
+  "safeName": "Hometown Heroes",
+  "chapter": 3,
+  "order": 41,
+  "kind": "strangers",
+  "chain": "Billy",
+  "character": "either",
+  "safeSummary": "El último gran golpe del grupo de Billy.",
+  "unlockedAfter": "The Impaler y unos días",
+  "unlocks": [],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "the-lone-rider"
+  ],
+  "location": {
+   "name": "Thrillbilly Mud Club",
+   "loc": null,
+   "point": {
+    "x": 393.87,
+    "y": 358.28
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "brother-to-brother",
+  "name": "Brother to Brother",
+  "safeName": "Brother to Brother",
+  "chapter": 3,
+  "order": 42,
+  "kind": "strangers",
+  "chain": "Yago",
+  "character": "jason",
+  "safeSummary": "Acompañas a Yago a una reunión delicada.",
+  "unlockedAfter": "Bumper to Bumper y otro mensaje",
+  "unlocks": [
+   "Yago's Elegy"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "strangers-freaks"
+  ],
+  "location": {
+   "name": "El Rincón Notorio, puerta trasera",
+   "loc": "bar-026",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "climbing-the-cellerichain",
+  "name": "Climbing the Cellerichain",
+  "safeName": "Climbing the Cellerichain",
+  "chapter": 3,
+  "order": 43,
+  "kind": "strangers",
+  "chain": "Andy",
+  "character": "lucia",
+  "safeSummary": "Tres repartos para una empresa de bienestar muy insistente.",
+  "unlockedAfter": "Mami Knows Best y Car Service, jugando con Lucia",
+  "unlocks": [
+   "Pay the Cellerica Fee"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "road-to-rehabilitation"
+  ],
+  "location": {
+   "name": "Casa de Andy, Belville",
+   "loc": null,
+   "point": {
+    "x": 467.17,
+    "y": 418.62
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "pay-the-cellerica-fee",
+  "name": "Pay the Cellerica Fee",
+  "safeName": "Pay the Cellerica Fee",
+  "chapter": 3,
+  "order": 44,
+  "kind": "strangers",
+  "chain": "Andy",
+  "character": "lucia",
+  "safeSummary": "Pagas 5000 $ por BuckMe. Los recuperas al final.",
+  "unlockedAfter": "Climbing the Cellerichain, partes 1 a 3",
+  "unlocks": [
+   "Peach!"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "road-to-rehabilitation"
+  ],
+  "location": null,
+  "nameSpoils": false
+ },
+ {
+  "id": "peach",
+  "name": "Peach!",
+  "safeName": "Peach!",
+  "chapter": 3,
+  "order": 45,
+  "kind": "strangers",
+  "chain": "Andy",
+  "character": "lucia",
+  "safeSummary": "Ceremonia de bienvenida. Rara.",
+  "unlockedAfter": "Pay the Cellerica Fee y un mensaje",
+  "unlocks": [
+   "Read the Label"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "road-to-rehabilitation"
+  ],
+  "location": {
+   "name": "Campus de Cellerica, Belville",
+   "loc": null,
+   "point": {
+    "x": 475.08,
+    "y": 427.36
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "read-the-label",
+  "name": "Read the Label",
+  "safeName": "Read the Label",
+  "chapter": 3,
+  "order": 46,
+  "kind": "strangers",
+  "chain": "Andy",
+  "character": "lucia",
+  "safeSummary": "Recuperas una furgoneta robada.",
+  "unlockedAfter": "Peach! y una llamada",
+  "unlocks": [
+   "Puff Puff Pass"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "road-to-rehabilitation"
+  ],
+  "location": {
+   "name": "Norte de Vice City",
+   "loc": null,
+   "point": {
+    "x": 496.9,
+    "y": 440.26
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "puff-puff-pass",
+  "name": "Puff Puff Pass",
+  "safeName": "Puff Puff Pass",
+  "chapter": 3,
+  "order": 47,
+  "kind": "strangers",
+  "chain": "Andy",
+  "character": "lucia",
+  "safeSummary": "Cierre de los encargos de Cellerica.",
+  "unlockedAfter": "Read the Label y un mensaje",
+  "unlocks": [],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "road-to-rehabilitation"
+  ],
+  "location": {
+   "name": "Mansión de Cecilia, Belville",
+   "loc": null,
+   "point": {
+    "x": 480.75,
+    "y": 420.7
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "yasmanis-atm-jobs",
+  "name": "Yasmani's ATM Jobs",
+  "safeName": "Yasmani's ATM Jobs",
+  "chapter": 3,
+  "order": 48,
+  "kind": "strangers",
+  "chain": "Yasmani",
+  "character": "either",
+  "safeSummary": "Arrancas tres cajeros con un cabrestante.",
+  "unlockedAfter": "Yasmani's Jewelry Jobs y Credit Check",
+  "unlocks": [],
+  "missable": {
+   "status": "yes",
+   "detail": "Los tres cajeros solo están llenos un día de juego."
+  },
+  "trophies": [],
+  "location": {
+   "name": "Tropik Haze, tienda de Yasmani",
+   "loc": "fence-013",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "yasmanis-payday-loan-jobs",
+  "name": "Yasmani's Payday Loan Jobs",
+  "safeName": "Yasmani's Payday Loan Jobs",
+  "chapter": 3,
+  "order": 49,
+  "kind": "strangers",
+  "chain": "Yasmani",
+  "character": "either",
+  "safeSummary": "Soplos sobre locales de préstamos con la caja llena. Cuestan 1000 $.",
+  "unlockedAfter": "Yasmani's Jewelry Jobs y Credit Check",
+  "unlocks": [
+   "Steal the Gold Blammer"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Tropik Haze, tienda de Yasmani",
+   "loc": "fence-013",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "steal-the-gold-blammer",
+  "name": "Steal the Gold Blammer",
+  "safeName": "Steal the Gold Blammer",
+  "chapter": 3,
+  "order": 50,
+  "kind": "strangers",
+  "chain": "Yasmani",
+  "character": "either",
+  "safeSummary": "Un collar en una de las tiendas de Rockridge. Paga 15 000 $.",
+  "unlockedAfter": "Al menos un Payday Loan de Yasmani",
+  "unlocks": [],
+  "missable": {
+   "status": "partial",
+   "detail": "Si antes haces That's Where the Money Is…, puede no salir nunca."
+  },
+  "trophies": [],
+  "location": {
+   "name": "Tropik Haze, tienda de Yasmani",
+   "loc": "fence-013",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "randys-wish-list",
+  "name": "Randy's Wish List",
+  "safeName": "Randy's Wish List",
+  "chapter": 3,
+  "order": 51,
+  "kind": "strangers",
+  "chain": "Randy",
+  "character": "either",
+  "safeSummary": "Dieciséis vehículos de lujo por encargo.",
+  "unlockedAfter": "Clonin' Keys, Makin' Gs",
+  "unlocks": [
+   "Steal the Coquette D10",
+   "¡Dale Mamba!"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "supply-demand"
+  ],
+  "location": {
+   "name": "Leonida Auto World",
+   "loc": "fence-009",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "steal-the-coquette-d10",
+  "name": "Steal the Coquette D10",
+  "safeName": "Steal the Coquette D10",
+  "chapter": 3,
+  "order": 52,
+  "kind": "strangers",
+  "chain": "Randy",
+  "character": "either",
+  "safeSummary": "Robas un deportivo de un almacén con guardias.",
+  "unlockedAfter": "Entregar vehículos a Randy",
+  "unlocks": [],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "supply-demand"
+  ],
+  "location": {
+   "name": "Chatfield Storage & Logistics, Waxman Island",
+   "loc": "vehicle-request-012",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "take-out-kitty-litter",
+  "name": "Take Out Kitty Litter",
+  "safeName": "Take Out Kitty Litter",
+  "chapter": 3,
+  "order": 53,
+  "kind": "strangers",
+  "chain": "Tyrone",
+  "character": "either",
+  "safeSummary": "Veinte laboratorios que destruir por toda la ciudad.",
+  "unlockedAfter": "Here, Kitty Kitty",
+  "unlocks": [
+   "Spin On This"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "spin-on-this"
+  ],
+  "location": {
+   "name": "Apartamento de Tyrone, La Perle",
+   "loc": "fence-012",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "spin-on-this",
+  "name": "Spin On This",
+  "safeName": "Spin On This",
+  "chapter": 3,
+  "order": 54,
+  "kind": "strangers",
+  "chain": "Tyrone",
+  "character": "jason",
+  "safeSummary": "Asalto al laboratorio principal.",
+  "unlockedAfter": "Destruir los laboratorios",
+  "unlocks": [
+   "Collect Tyrone's Gift"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "spin-on-this"
+  ],
+  "location": {
+   "name": "Cafetería de Grayson",
+   "loc": null,
+   "point": {
+    "x": 350.81,
+    "y": 294.53
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "collect-tyrones-gift",
+  "name": "Collect Tyrone's Gift",
+  "safeName": "Collect Tyrone's Gift",
+  "chapter": 3,
+  "order": 55,
+  "kind": "strangers",
+  "chain": "Tyrone",
+  "character": "jason",
+  "safeSummary": "Recoges un regalo de agradecimiento.",
+  "unlockedAfter": "Spin On This",
+  "unlocks": [
+   "Tyrone's W-10",
+   "Mejor precio por narcóticos"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Apartamento de Tyrone, La Perle",
+   "loc": "fence-012",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "tyrones-robbery-tips",
+  "name": "Tyrone's Robbery Tips",
+  "safeName": "Tyrone's Robbery Tips",
+  "chapter": 3,
+  "order": 56,
+  "kind": "strangers",
+  "chain": "Tyrone",
+  "character": "either",
+  "safeSummary": "Tyrone señala dos alijos de Vice City.",
+  "unlockedAfter": "Here, Kitty Kitty",
+  "unlocks": [],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Apartamento de Tyrone, La Perle",
+   "loc": "fence-012",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "the-unknown-stuntman",
+  "name": "The Unknown Stuntman",
+  "safeName": "The Unknown Stuntman",
+  "chapter": 3,
+  "order": 57,
+  "kind": "strangers",
+  "chain": "Papa Audacity",
+  "character": "either",
+  "safeSummary": "Ayudas a un especialista con su espectáculo.",
+  "unlockedAfter": "Llegar al capítulo 3 (hay un cartel en el portal de Bayside)",
+  "unlocks": [
+   "Trial by Tire"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "strangers-freaks"
+  ],
+  "location": {
+   "name": "Parque al sur de Ocean Beach",
+   "loc": "random-event-091",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "trial-by-tire",
+  "name": "Trial by Tire",
+  "safeName": "Trial by Tire",
+  "chapter": 3,
+  "order": 58,
+  "kind": "strangers",
+  "chain": "Papa Audacity",
+  "character": "either",
+  "safeSummary": "Prueba de habilidad en moto.",
+  "unlockedAfter": "The Unknown Stuntman",
+  "unlocks": [
+   "Quit Your Job, Sell Your House"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "strangers-freaks"
+  ],
+  "location": {
+   "name": "Aparcamiento de La Perle",
+   "loc": null,
+   "point": {
+    "x": 478.66,
+    "y": 465.31
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "quit-your-job-sell-your-house",
+  "name": "Quit Your Job, Sell Your House",
+  "safeName": "Quit Your Job, Sell Your House",
+  "chapter": 3,
+  "order": 59,
+  "kind": "strangers",
+  "chain": "Papa Audacity",
+  "character": "together",
+  "safeSummary": "Salto en paracaídas para un vídeo.",
+  "unlockedAfter": "Trial by Tire",
+  "unlocks": [
+   "AudaCity Sandking"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "strangers-freaks"
+  ],
+  "location": {
+   "name": "Azotea de Peacock Bay Condominiums",
+   "loc": "helipad-059",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "audacity-stunts",
+  "name": "AudaCity Stunts",
+  "safeName": "AudaCity Stunts",
+  "chapter": 3,
+  "order": 60,
+  "kind": "strangers",
+  "chain": "Papa Audacity",
+  "character": "either",
+  "safeSummary": "Siete acrobacias para la marca: cinco saltos en moto y luego dos más largas.",
+  "unlockedAfter": "Quit Your Job, Sell Your House",
+  "unlocks": [
+   "Catching a Whale"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "strangers-freaks"
+  ],
+  "location": null,
+  "nameSpoils": false
+ },
+ {
+  "id": "catching-a-whale",
+  "name": "Catching a Whale",
+  "safeName": "Catching a Whale",
+  "chapter": 3,
+  "order": 61,
+  "kind": "strangers",
+  "chain": "Papa Audacity",
+  "character": "either",
+  "safeSummary": "Pilotas para el número más loco hasta ahora.",
+  "unlockedAfter": "AudaCity Stunts",
+  "unlocks": [
+   "The Audacity"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "strangers-freaks"
+  ],
+  "location": {
+   "name": "Sundown Airfield, Waning Sands",
+   "loc": null,
+   "point": {
+    "x": 484.74,
+    "y": 372.1
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "the-audacity",
+  "name": "The Audacity",
+  "safeName": "The Audacity",
+  "chapter": 3,
+  "order": 62,
+  "kind": "strangers",
+  "chain": "Papa Audacity",
+  "character": "either",
+  "safeSummary": "Fiesta de lanzamiento en una azotea.",
+  "unlockedAfter": "Catching a Whale",
+  "unlocks": [],
+  "missable": {
+   "status": "partial",
+   "detail": "Tus DacityCoin solo valen dinero durante la fiesta."
+  },
+  "trophies": [
+   "strangers-freaks"
+  ],
+  "location": {
+   "name": "Neo Paloma Apartments, Tequesta",
+   "loc": null,
+   "point": {
+    "x": 485.41,
+    "y": 537.05
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "sisters-of-the-sea",
+  "name": "Sisters of the Sea",
+  "safeName": "Sisters of the Sea",
+  "chapter": 3,
+  "order": 63,
+  "kind": "strangers",
+  "chain": "Dodos Rising",
+  "character": "either",
+  "safeSummary": "Rescate nocturno en un parque acuático.",
+  "unlockedAfter": "Dar tus datos en la protesta del Oceanarium",
+  "unlocks": [
+   "Twin Flames"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Aparcamiento del Oceanarium",
+   "loc": null,
+   "point": {
+    "x": 512.65,
+    "y": 568.6
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "bring-out-the-chimp",
+  "name": "Bring Out the Chimp",
+  "safeName": "Bring Out the Chimp",
+  "chapter": 3,
+  "order": 64,
+  "kind": "strangers",
+  "chain": "Dodos Rising",
+  "character": "either",
+  "safeSummary": "Te cuelas en un santuario de animales a por pruebas.",
+  "unlockedAfter": "Dar tus datos en la protesta de Bluegrass",
+  "unlocks": [
+   "Twin Flames"
+  ],
+  "missable": {
+   "status": "partial",
+   "detail": "Al final hay un sombrero único en el suelo."
+  },
+  "trophies": [],
+  "location": {
+   "name": "Barca amarilla bajo el puente, Southside",
+   "loc": null,
+   "point": {
+    "x": 444.35,
+    "y": 572.67
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "twin-flames",
+  "name": "Twin Flames",
+  "safeName": "Twin Flames",
+  "chapter": 3,
+  "order": 65,
+  "kind": "strangers",
+  "chain": "Dodos Rising",
+  "character": "either",
+  "safeSummary": "Sabotaje en una explotación de gas.",
+  "unlockedAfter": "Sisters of the Sea y Bring Out the Chimp",
+  "unlocks": [
+   "Dodo, Rise!"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Globe Oil, Watson Bay",
+   "loc": null,
+   "point": {
+    "x": 360.72,
+    "y": 618.37
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "dodo-rise",
+  "name": "Dodo, Rise!",
+  "safeName": "Dodo, Rise!",
+  "chapter": 3,
+  "order": 66,
+  "kind": "strangers",
+  "chain": "Dodos Rising",
+  "character": "either",
+  "safeSummary": "Robo de algo muy delicado y viaje con sorpresa.",
+  "unlockedAfter": "Twin Flames",
+  "unlocks": [],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Entrada de Emerald Springs",
+   "loc": null,
+   "point": {
+    "x": 384.38,
+    "y": 432.02
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "no-paws-clause",
+  "name": "No Paws Clause",
+  "safeName": "No Paws Clause",
+  "chapter": 3,
+  "order": 67,
+  "kind": "strangers",
+  "chain": "Chase",
+  "character": "either",
+  "safeSummary": "Encuentro nocturno al azar: alguien disfrazado necesita que lo lleves.",
+  "unlockedAfter": "Conducir de noche por Vice City desde el capítulo 3",
+  "unlocks": [
+   "Furry DW-9 o dinero"
+  ],
+  "missable": {
+   "status": "yes",
+   "detail": "Si te paras y no le ofreces subir, se pierde para siempre."
+  },
+  "trophies": [],
+  "location": null,
+  "nameSpoils": false
+ },
+ {
+  "id": "president-russos-bunkers",
+  "name": "President Russo's Bunkers",
+  "safeName": "Un anciano junto a un monumento",
+  "chapter": 3,
+  "order": 68,
+  "kind": "strangers",
+  "chain": "José Bermúdez",
+  "character": "either",
+  "safeSummary": "Un anciano cree que la historia oficial miente.",
+  "unlockedAfter": "Hablar con José junto al monumento",
+  "unlocks": [
+   "Project Rumba",
+   "Cold War 556"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Monumento a Russo, Downtown",
+   "loc": "strangers-012",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": "Sin marca en el mapa del juego"
+  },
+  "nameSpoils": true
+ },
+ {
+  "id": "project-rumba",
+  "name": "Project Rumba",
+  "safeName": "Project Rumba",
+  "chapter": 3,
+  "order": 69,
+  "kind": "strangers",
+  "chain": "José Bermúdez",
+  "character": "either",
+  "safeSummary": "Segunda parte de la investigación de José.",
+  "unlockedAfter": "President Russo's Bunkers",
+  "unlocks": [
+   "Focus máximo"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": null,
+  "nameSpoils": false
+ },
+ {
+  "id": "vanessas-belongings",
+  "name": "Vanessa's belongings",
+  "safeName": "Vanessa's belongings",
+  "chapter": 3,
+  "order": 70,
+  "kind": "strangers",
+  "chain": null,
+  "character": "either",
+  "safeSummary": "Un portátil olvidado en casa guarda más de lo que parece.",
+  "unlockedAfter": "Vivir en el apartamento de Bayside",
+  "unlocks": [
+   "Vanessa's Growler",
+   "Garaje de Del Rio Boulevard"
+  ],
+  "missable": {
+   "status": "yes",
+   "detail": "El portátil deja de estar al empezar el capítulo 4."
+  },
+  "trophies": [],
+  "location": {
+   "name": "Del Rio Boulevard Garage",
+   "loc": "garage-016",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": "Sin marca en el mapa del juego"
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "ocean-beach",
+  "name": "Ocean Beach",
+  "safeName": "Ocean Beach",
+  "chapter": 4,
+  "order": 1,
+  "kind": "main",
+  "chain": null,
+  "character": "together",
+  "safeSummary": "Mudanza. Empieza el capítulo 4.",
+  "unlockedAfter": "The Cartel Heist y volver al apartamento",
+  "unlocks": [
+   "Y Hotel, suite 701"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Apartamento de Bayside",
+   "loc": "safehouse-002",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "another-life",
+  "name": "Another Life",
+  "safeName": "Another Life",
+  "chapter": 4,
+  "order": 2,
+  "kind": "main",
+  "chain": null,
+  "character": "lucia",
+  "safeSummary": "Capítulo del pasado de Lucia.",
+  "unlockedAfter": "Ocean Beach",
+  "unlocks": [
+   "BuckMe Black"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "vice-city-baby"
+  ],
+  "location": {
+   "name": "Y Hotel, suite 701",
+   "loc": "safehouse-005",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "pool-day",
+  "name": "Pool Day",
+  "safeName": "Pool Day",
+  "chapter": 4,
+  "order": 3,
+  "kind": "optional",
+  "chain": null,
+  "character": "together",
+  "safeSummary": "Un rato en la piscina del hotel.",
+  "unlockedAfter": "Another Life, justo después",
+  "unlocks": [
+   "Attend Eddie Acosta's Party"
+  ],
+  "missable": {
+   "status": "yes",
+   "detail": "Desaparece si sales de la suite y haces otra misión."
+  },
+  "trophies": [],
+  "location": {
+   "name": "Balcón de la suite 701",
+   "loc": "safehouse-005",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "company-cars",
+  "name": "Company Cars",
+  "safeName": "Company Cars",
+  "chapter": 4,
+  "order": 4,
+  "kind": "main",
+  "chain": null,
+  "character": "together",
+  "safeSummary": "Eliges un vehículo de lujo para cada uno.",
+  "unlockedAfter": "Another Life",
+  "unlocks": [
+   "Dos vehículos de lujo",
+   "Garaje de Thompson Court"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Recepción del Y Hotel",
+   "loc": "safehouse-004",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "lawyer-up",
+  "name": "Lawyer Up",
+  "safeName": "Lawyer Up",
+  "chapter": 4,
+  "order": 5,
+  "kind": "main",
+  "chain": null,
+  "character": "together",
+  "safeSummary": "Reunión en un despacho.",
+  "unlockedAfter": "Another Life",
+  "unlocks": [
+   "Heavy Lifting",
+   "Party Hard"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Lucretia Law Group, Downtown",
+   "loc": null,
+   "point": {
+    "x": 495.07,
+    "y": 506.09
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "heavy-lifting",
+  "name": "Heavy Lifting",
+  "safeName": "Heavy Lifting",
+  "chapter": 4,
+  "order": 6,
+  "kind": "main",
+  "chain": null,
+  "character": "together",
+  "safeSummary": "Vigilas un gimnasio y sigues a unos tipos muy grandes.",
+  "unlockedAfter": "Lawyer Up",
+  "unlocks": [
+   "It's a Date!",
+   "Making Gainz"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Crosstown",
+   "loc": null,
+   "point": {
+    "x": 492.99,
+    "y": 488.95
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "its-a-date",
+  "name": "It's a Date!",
+  "safeName": "It's a Date!",
+  "chapter": 4,
+  "order": 7,
+  "kind": "optional",
+  "chain": null,
+  "character": "together",
+  "safeSummary": "Una copa juntos y a la calle.",
+  "unlockedAfter": "Heavy Lifting",
+  "unlocks": [
+   "Relación"
+  ],
+  "missable": {
+   "status": "partial",
+   "detail": "Se va al hacer Making Gainz y vuelve al final del capítulo."
+  },
+  "trophies": [],
+  "location": {
+   "name": "Courtyard Bar, Stockyard",
+   "loc": "bar-040",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "party-hard",
+  "name": "Party Hard",
+  "safeName": "Party Hard",
+  "chapter": 4,
+  "order": 8,
+  "kind": "main",
+  "chain": null,
+  "character": "together",
+  "safeSummary": "Trabajáis de escoltas en una fiesta.",
+  "unlockedAfter": "Lawyer Up",
+  "unlocks": [
+   "Bad Driver!",
+   "Photo/Shoot"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": null,
+  "nameSpoils": false
+ },
+ {
+  "id": "pay-abes-fee-1",
+  "name": "Pay Abe's Fee",
+  "safeName": "Pay Abe's Fee",
+  "chapter": 4,
+  "order": 9,
+  "kind": "main",
+  "chain": null,
+  "character": "either",
+  "safeSummary": "Pagas 75 000 $ por BuckMe. Se puede hacer por partes.",
+  "unlockedAfter": "Party Hard",
+  "unlocks": [],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": null,
+  "nameSpoils": false
+ },
+ {
+  "id": "photo-shoot",
+  "name": "Photo/Shoot",
+  "safeName": "Photo/Shoot",
+  "chapter": 4,
+  "order": 10,
+  "kind": "main",
+  "chain": null,
+  "character": "together",
+  "safeSummary": "Sesión de fotos en una azotea y rescate improvisado.",
+  "unlockedAfter": "Party Hard",
+  "unlocks": [
+   "Roxy's W-10",
+   "Bae-Luxe's W-10",
+   "Dre'Quan's Gift"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "The Borough Condominiums, Tequesta",
+   "loc": null,
+   "point": {
+    "x": 485.83,
+    "y": 559.94
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "bad-driver",
+  "name": "Bad Driver!",
+  "safeName": "Bad Driver!",
+  "chapter": 4,
+  "order": 11,
+  "kind": "optional",
+  "chain": null,
+  "character": "either",
+  "safeSummary": "Buscas a alguien que te debe una explicación.",
+  "unlockedAfter": "Party Hard, solo si faltó el conductor en The Cartel Heist",
+  "unlocks": [
+   "20 000 $ o Felipe's '80 Impaler"
+  ],
+  "missable": {
+   "status": "yes",
+   "detail": "Desaparece al empezar Power Play."
+  },
+  "trophies": [],
+  "location": {
+   "name": "Jacob's Tavern, Millport",
+   "loc": "bar-004",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "attend-eddie-acostas-party",
+  "name": "Attend Eddie Acosta's Party",
+  "safeName": "Attend Eddie Acosta's Party",
+  "chapter": 4,
+  "order": 12,
+  "kind": "strangers",
+  "chain": "Eddie Acosta",
+  "character": "either",
+  "safeSummary": "Fiesta en una azotea. Ve sin tu pareja y no pagues.",
+  "unlockedAfter": "Pool Day y unos días",
+  "unlocks": [],
+  "missable": {
+   "status": "partial",
+   "detail": "Solo sale si hiciste Pool Day."
+  },
+  "trophies": [],
+  "location": null,
+  "nameSpoils": false
+ },
+ {
+  "id": "drequans-gift",
+  "name": "Dre'Quan's Gift",
+  "safeName": "Dre'Quan's Gift",
+  "chapter": 4,
+  "order": 13,
+  "kind": "optional",
+  "chain": null,
+  "character": "either",
+  "safeSummary": "Recoges un regalo con ruedas.",
+  "unlockedAfter": "Photo/Shoot y unos días",
+  "unlocks": [
+   "KD's SFB 1000"
+  ],
+  "missable": {
+   "status": "partial",
+   "detail": "La moto se puede perder si no la registras."
+  },
+  "trophies": [],
+  "location": {
+   "name": "Callejón tras el Pay 'n' Spray de La Perle",
+   "loc": "standout-vehicle-323",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "making-gainz",
+  "name": "Making Gainz",
+  "safeName": "Making Gainz",
+  "chapter": 4,
+  "order": 14,
+  "kind": "main",
+  "chain": null,
+  "character": "lucia",
+  "safeSummary": "Semanas de gimnasio con nuevas amistades.",
+  "unlockedAfter": "Heavy Lifting",
+  "unlocks": [
+   "Blood Sweat and Gear",
+   "Too Much Baggage",
+   "Watch It"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Base de Raul, Stockyard",
+   "loc": null,
+   "point": {
+    "x": 501.32,
+    "y": 459.65
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "blood-sweat-and-gear",
+  "name": "Blood Sweat and Gear",
+  "safeName": "Blood Sweat and Gear",
+  "chapter": 4,
+  "order": 15,
+  "kind": "main",
+  "chain": null,
+  "character": "lucia",
+  "safeSummary": "Más entrenamiento, ahora en la zona privada.",
+  "unlockedAfter": "Making Gainz",
+  "unlocks": [
+   "Amateur Hour"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Ajax Gym",
+   "loc": "gym-001",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "too-much-baggage",
+  "name": "Too Much Baggage",
+  "safeName": "Too Much Baggage",
+  "chapter": 4,
+  "order": 16,
+  "kind": "main",
+  "chain": null,
+  "character": "jason",
+  "safeSummary": "Jason hace de mozo de equipajes.",
+  "unlockedAfter": "Making Gainz",
+  "unlocks": [
+   "Dirty Work"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Entrada norte de personal, VCIA",
+   "loc": null,
+   "point": {
+    "x": 452.68,
+    "y": 529.4
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "watch-it",
+  "name": "Watch It",
+  "safeName": "Watch It",
+  "chapter": 4,
+  "order": 17,
+  "kind": "main",
+  "chain": null,
+  "character": "jason",
+  "safeSummary": "De compras y a conocer al dueño de un club.",
+  "unlockedAfter": "Making Gainz",
+  "unlocks": [
+   "Fresh Evidence"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Washington Beach",
+   "loc": null,
+   "point": {
+    "x": 560.29,
+    "y": 446.67
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "amateur-hour",
+  "name": "Amateur Hour",
+  "safeName": "Amateur Hour",
+  "chapter": 4,
+  "order": 18,
+  "kind": "main",
+  "chain": null,
+  "character": "lucia",
+  "safeSummary": "Lucia ayuda a cobrar una deuda.",
+  "unlockedAfter": "Blood Sweat and Gear",
+  "unlocks": [
+   "Call Nate"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Ajax Gym",
+   "loc": "gym-001",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "call-nate",
+  "name": "Call Nate",
+  "safeName": "Call Nate",
+  "chapter": 4,
+  "order": 19,
+  "kind": "main",
+  "chain": null,
+  "character": "lucia",
+  "safeSummary": "Una llamada de teléfono.",
+  "unlockedAfter": "Amateur Hour",
+  "unlocks": [
+   "Cash Injections"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": null,
+  "nameSpoils": false
+ },
+ {
+  "id": "cash-injections",
+  "name": "Cash Injections",
+  "safeName": "Cash Injections",
+  "chapter": 4,
+  "order": 20,
+  "kind": "main",
+  "chain": null,
+  "character": "lucia",
+  "safeSummary": "Un negocio turbio en la playa.",
+  "unlockedAfter": "Call Nate",
+  "unlocks": [
+   "Dirty Work"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Muscle Sands, Ocean Beach",
+   "loc": "L1015",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "dirty-work",
+  "name": "Dirty Work",
+  "safeName": "Dirty Work",
+  "chapter": 4,
+  "order": 21,
+  "kind": "main",
+  "chain": null,
+  "character": "together",
+  "safeSummary": "Una trampa con cámara de fotos.",
+  "unlockedAfter": "Too Much Baggage y Cash Injections",
+  "unlocks": [
+   "Power Play"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Base de Raul, Stockyard",
+   "loc": null,
+   "point": {
+    "x": 501.15,
+    "y": 458.9
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "nate-will-be-in-touch",
+  "name": "Nate Will Be in Touch",
+  "safeName": "Nate Will Be in Touch",
+  "chapter": 4,
+  "order": 22,
+  "kind": "main",
+  "chain": null,
+  "character": "lucia",
+  "safeSummary": "Tarea de espera.",
+  "unlockedAfter": "Dirty Work",
+  "unlocks": [
+   "Power Play"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": null,
+  "nameSpoils": false
+ },
+ {
+  "id": "adventures-in-babysitting",
+  "name": "Adventures in Babysitting",
+  "safeName": "Adventures in Babysitting",
+  "chapter": 4,
+  "order": 23,
+  "kind": "main",
+  "chain": null,
+  "character": "jason",
+  "safeSummary": "Jason hace de escolta en una discoteca.",
+  "unlockedAfter": "Making Gainz",
+  "unlocks": [
+   "Fresh Evidence"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": null,
+  "nameSpoils": false
+ },
+ {
+  "id": "rafas-kidnapping",
+  "name": "Rafa's Kidnapping",
+  "safeName": "Esperar una llamada",
+  "chapter": 4,
+  "order": 24,
+  "kind": "main",
+  "chain": null,
+  "character": "either",
+  "safeSummary": "Tarea de espera: te llamarán con el siguiente paso.",
+  "unlockedAfter": "Adventures in Babysitting",
+  "unlocks": [
+   "Child's Play"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": null,
+  "nameSpoils": true
+ },
+ {
+  "id": "fresh-evidence",
+  "name": "Fresh Evidence",
+  "safeName": "Fresh Evidence",
+  "chapter": 4,
+  "order": 25,
+  "kind": "main",
+  "chain": null,
+  "character": "jason",
+  "safeSummary": "Te cuelas en una mansión a por unas pruebas.",
+  "unlockedAfter": "Watch It y Adventures in Babysitting",
+  "unlocks": [
+   "Child's Play"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Jack of Hearts",
+   "loc": "nightclub-003",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "childs-play",
+  "name": "Child's Play",
+  "safeName": "Asalto en un recinto industrial",
+  "chapter": 4,
+  "order": 26,
+  "kind": "main",
+  "chain": null,
+  "character": "together",
+  "safeSummary": "Asalto a un recinto industrial.",
+  "unlockedAfter": "Fresh Evidence",
+  "unlocks": [
+   "Power Play"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "family-matters"
+  ],
+  "location": {
+   "name": "Megamundo, Downtown",
+   "loc": "landmark-012",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": true
+ },
+ {
+  "id": "power-play",
+  "name": "Power Play",
+  "safeName": "Power Play",
+  "chapter": 4,
+  "order": 27,
+  "kind": "main",
+  "chain": null,
+  "character": "together",
+  "safeSummary": "Lucia trabaja con un equipo mientras Jason fisgonea.",
+  "unlockedAfter": "Child's Play y Dirty Work",
+  "unlocks": [
+   "Los cuatro preparativos finales"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Vice-Dale Water Dept., Salton",
+   "loc": null,
+   "point": {
+    "x": 472.83,
+    "y": 524.9
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "close-surveillance",
+  "name": "Close Surveillance",
+  "safeName": "Close Surveillance",
+  "chapter": 4,
+  "order": 28,
+  "kind": "main",
+  "chain": null,
+  "character": "jason",
+  "safeSummary": "Vigilancia con dron.",
+  "unlockedAfter": "Power Play",
+  "unlocks": [],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Azotea del aparcamiento, Ocean Beach",
+   "loc": null,
+   "point": {
+    "x": 569.37,
+    "y": 487.45
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "delivery-method",
+  "name": "Delivery Method",
+  "safeName": "Delivery Method",
+  "chapter": 4,
+  "order": 29,
+  "kind": "main",
+  "chain": null,
+  "character": "jason",
+  "safeSummary": "Infiltración en unas oficinas.",
+  "unlockedAfter": "Power Play",
+  "unlocks": [],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Base de Raul, Stockyard",
+   "loc": null,
+   "point": {
+    "x": 501.15,
+    "y": 459.74
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "team-building",
+  "name": "Team Building",
+  "safeName": "Team Building",
+  "chapter": 4,
+  "order": 30,
+  "kind": "main",
+  "chain": null,
+  "character": "lucia",
+  "safeSummary": "Noche de peleas clandestinas.",
+  "unlockedAfter": "Power Play",
+  "unlocks": [],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Ajax Gym",
+   "loc": "gym-001",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "fully-catered",
+  "name": "Fully Catered",
+  "safeName": "Fully Catered",
+  "chapter": 4,
+  "order": 31,
+  "kind": "main",
+  "chain": null,
+  "character": "together",
+  "safeSummary": "Robo de un camión de reparto.",
+  "unlockedAfter": "Power Play",
+  "unlocks": [],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Hangares norte de VCIA",
+   "loc": null,
+   "point": {
+    "x": 409.2,
+    "y": 510.25
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "heist-plans-in-place",
+  "name": "Heist Plans in Place",
+  "safeName": "Esperar el aviso",
+  "chapter": 4,
+  "order": 32,
+  "kind": "main",
+  "chain": null,
+  "character": "lucia",
+  "safeSummary": "Tarea de espera: te avisarán cuando toque.",
+  "unlockedAfter": "Los cuatro preparativos",
+  "unlocks": [
+   "VCIA Takedown"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": null,
+  "nameSpoils": true
+ },
+ {
+  "id": "headliners",
+  "name": "Headliners",
+  "safeName": "Headliners",
+  "chapter": 4,
+  "order": 33,
+  "kind": "main",
+  "chain": null,
+  "character": "together",
+  "safeSummary": "Noche de inauguración: portería, pelea y concierto.",
+  "unlockedAfter": "Los cuatro preparativos",
+  "unlocks": [
+   "VCIA Takedown"
+  ],
+  "missable": {
+   "status": "partial",
+   "detail": "Di que te quedas: hay una pistola única en el almacén."
+  },
+  "trophies": [
+   "dwnfall"
+  ],
+  "location": {
+   "name": "Club VYB",
+   "loc": null,
+   "point": {
+    "x": 574.03,
+    "y": 475.72
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "vcia-takedown",
+  "name": "VCIA Takedown",
+  "safeName": "Gran golpe del capítulo 4",
+  "chapter": 4,
+  "order": 34,
+  "kind": "main",
+  "chain": null,
+  "character": "together",
+  "safeSummary": "El gran golpe del capítulo 4. Es largo.",
+  "unlockedAfter": "Headliners y todos los preparativos",
+  "unlocks": [
+   "Jason y Lucia juntos otra vez",
+   "That's Where the Money Is…"
+  ],
+  "missable": {
+   "status": "partial",
+   "detail": "Hay una ametralladora única en el suelo antes de acabar con Jason."
+  },
+  "trophies": [
+   "hi-jacked"
+  ],
+  "location": {
+   "name": "Base de Raul, Stockyard",
+   "loc": null,
+   "point": {
+    "x": 500.82,
+    "y": 459.07
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": true
+ },
+ {
+  "id": "tie-up-loose-ends",
+  "name": "Tie Up Loose Ends",
+  "safeName": "Tie Up Loose Ends",
+  "chapter": 4,
+  "order": 35,
+  "kind": "main",
+  "chain": null,
+  "character": "either",
+  "safeSummary": "Pausa libre: haz lo pendiente antes de seguir.",
+  "unlockedAfter": "VCIA Takedown",
+  "unlocks": [],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": null,
+  "nameSpoils": false
+ },
+ {
+  "id": "thats-where-the-money-is",
+  "name": "That's Where the Money Is…",
+  "safeName": "That's Where the Money Is…",
+  "chapter": 4,
+  "order": 36,
+  "kind": "optional",
+  "chain": "Yasmani",
+  "character": "either",
+  "safeSummary": "Sigues un furgón y entras en una cámara acorazada.",
+  "unlockedAfter": "VCIA Takedown",
+  "unlocks": [
+   "Cámaras acorazadas",
+   "Tail the Security Van"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "a-classic-blitz-play",
+   "maximum-withdrawal"
+  ],
+  "location": {
+   "name": "Café Orquídea, Ocean Beach",
+   "loc": "cafe-takeout-089",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "call-valentina-back",
+  "name": "Call Valentina Back",
+  "safeName": "Call Valentina Back",
+  "chapter": 4,
+  "order": 37,
+  "kind": "main",
+  "chain": null,
+  "character": "either",
+  "safeSummary": "Esperas o llamas para acelerar.",
+  "unlockedAfter": "VCIA Takedown",
+  "unlocks": [
+   "Sunset"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": null,
+  "nameSpoils": false
+ },
+ {
+  "id": "sunset",
+  "name": "Sunset",
+  "safeName": "Sunset",
+  "chapter": 4,
+  "order": 38,
+  "kind": "main",
+  "chain": null,
+  "character": "together",
+  "safeSummary": "Recoges una nota en recepción. Cierra el capítulo 4: guarda antes de acercarte.",
+  "unlockedAfter": "VCIA Takedown y la llamada de Valentina",
+  "unlocks": [
+   "Raul's CQB 556",
+   "Raul's Heist 556"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Recepción del Y Hotel",
+   "loc": "safehouse-004",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "starting-from-zero",
+  "name": "Starting from Zero",
+  "safeName": "Final del capítulo 4",
+  "chapter": 4,
+  "order": 39,
+  "kind": "main",
+  "chain": null,
+  "character": "together",
+  "safeSummary": "Final del capítulo 4. Va seguida de la anterior.",
+  "unlockedAfter": "Sunset",
+  "unlocks": [
+   "Capítulo 5"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "top-of-the-world-ma"
+  ],
+  "location": null,
+  "nameSpoils": true
+ },
+ {
+  "id": "the-last-mile-passing-the-torch",
+  "name": "The Last Mile: Passing the Torch",
+  "safeName": "The Last Mile: Passing the Torch",
+  "chapter": 4,
+  "order": 40,
+  "kind": "strangers",
+  "chain": "Pilot Pete",
+  "character": "jason",
+  "safeSummary": "Recuperas una avioneta con prisa.",
+  "unlockedAfter": "Pool Day y una llamada de Pete",
+  "unlocks": [
+   "The Last Mile: Backseat Pilot",
+   "Pete's KZ-59"
+  ],
+  "missable": {
+   "status": "partial",
+   "detail": "En el hangar hay un fusil único."
+  },
+  "trophies": [
+   "strangers-freaks"
+  ],
+  "location": {
+   "name": "Sundown Private Airfield",
+   "loc": "public-transport-018",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "the-last-mile-backseat-pilot",
+  "name": "The Last Mile: Backseat Pilot",
+  "safeName": "The Last Mile: Backseat Pilot",
+  "chapter": 4,
+  "order": 41,
+  "kind": "strangers",
+  "chain": "Pilot Pete",
+  "character": "jason",
+  "safeSummary": "Reparto aéreo contra el reloj.",
+  "unlockedAfter": "Passing the Torch",
+  "unlocks": [
+   "Pete's Deliveries"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "strangers-freaks"
+  ],
+  "location": {
+   "name": "Pista de Wild Hog Point",
+   "loc": null,
+   "point": {
+    "x": 286.67,
+    "y": 403.31
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "petes-deliveries-southpoint-airfield",
+  "name": "Pete's Deliveries: Southpoint Airfield",
+  "safeName": "Pete's Deliveries: Southpoint Airfield",
+  "chapter": 4,
+  "order": 42,
+  "kind": "strangers",
+  "chain": "Pilot Pete",
+  "character": "jason",
+  "safeSummary": "Siete entregas desde el aire antes de las 20:00.",
+  "unlockedAfter": "Backseat Pilot",
+  "unlocks": [
+   "Deliver Packages"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "strangers-freaks"
+  ],
+  "location": {
+   "name": "Southpoint Airfield",
+   "loc": null,
+   "point": {
+    "x": 424.69,
+    "y": 653.24
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "petes-deliveries-avery-allen-co",
+  "name": "Pete's Deliveries: Avery Allen & Co.",
+  "safeName": "Pete's Deliveries: Avery Allen & Co.",
+  "chapter": 4,
+  "order": 43,
+  "kind": "strangers",
+  "chain": "Pilot Pete",
+  "character": "jason",
+  "safeSummary": "Siete entregas antes de las 14:00, esquivando zonas vigiladas.",
+  "unlockedAfter": "Backseat Pilot",
+  "unlocks": [
+   "Deliver Packages"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "strangers-freaks"
+  ],
+  "location": null,
+  "nameSpoils": false
+ },
+ {
+  "id": "deliver-packages",
+  "name": "Deliver Packages",
+  "safeName": "Deliver Packages",
+  "chapter": 4,
+  "order": 44,
+  "kind": "strangers",
+  "chain": "Pilot Pete",
+  "character": "jason",
+  "safeSummary": "Último reparto de Pete, antes de las 8:00.",
+  "unlockedAfter": "Las dos entregas anteriores y un par de días",
+  "unlocks": [],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "strangers-freaks"
+  ],
+  "location": null,
+  "nameSpoils": false
+ },
+ {
+  "id": "dale-mamba",
+  "name": "¡Dale Mamba!",
+  "safeName": "¡Dale Mamba!",
+  "chapter": 4,
+  "order": 45,
+  "kind": "strangers",
+  "chain": "Randy",
+  "character": "either",
+  "safeSummary": "Robo de un clásico en una mansión.",
+  "unlockedAfter": "Unos cinco vehículos de Randy's Wish List",
+  "unlocks": [
+   "Registrar localizador avanzado"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "supply-demand"
+  ],
+  "location": {
+   "name": "Mansión de Leaf Links",
+   "loc": "vehicle-request-023",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "mansion-thrax",
+  "name": "Mansion Thrax",
+  "safeName": "Mansion Thrax",
+  "chapter": 4,
+  "order": 46,
+  "kind": "strangers",
+  "chain": "Randy",
+  "character": "either",
+  "safeSummary": "El vehículo más raro de la lista de Randy.",
+  "unlockedAfter": "El resto de la lista de Randy",
+  "unlocks": [
+   "Delivery Day"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "supply-demand"
+  ],
+  "location": {
+   "name": "Dalton Island Club",
+   "loc": "vehicle-request-022",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "delivery-day",
+  "name": "Delivery Day",
+  "safeName": "Delivery Day",
+  "chapter": 4,
+  "order": 47,
+  "kind": "strangers",
+  "chain": "Randy",
+  "character": "either",
+  "safeSummary": "Llevas los vehículos al puerto.",
+  "unlockedAfter": "Mansion Thrax",
+  "unlocks": [
+   "Collect the Tempesta"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "supply-demand"
+  ],
+  "location": {
+   "name": "Leonida Auto World",
+   "loc": "fence-009",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "collect-the-tempesta",
+  "name": "Collect the Tempesta",
+  "safeName": "Collect the Tempesta",
+  "chapter": 4,
+  "order": 48,
+  "kind": "strangers",
+  "chain": "Randy",
+  "character": "either",
+  "safeSummary": "Regalo final de Randy, con garaje.",
+  "unlockedAfter": "Delivery Day",
+  "unlocks": [
+   "Raul's Tempesta",
+   "Garaje Domestic Timbers"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Domestic Timbers",
+   "loc": "garage-018",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "yasmanis-bank-jobs",
+  "name": "Yasmani's Bank Jobs",
+  "safeName": "Yasmani's Bank Jobs",
+  "chapter": 4,
+  "order": 49,
+  "kind": "strangers",
+  "chain": "Yasmani",
+  "character": "either",
+  "safeSummary": "Soplos sobre bancos pequeños. Cuestan 3000 $.",
+  "unlockedAfter": "Llegar al capítulo 4",
+  "unlocks": [],
+  "missable": {
+   "status": "partial",
+   "detail": "Si antes haces That's Where the Money Is…, puede no salir nunca."
+  },
+  "trophies": [],
+  "location": {
+   "name": "Tropik Haze, tienda de Yasmani",
+   "loc": "fence-013",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "tail-the-security-van",
+  "name": "Tail the Security Van",
+  "safeName": "Tail the Security Van",
+  "chapter": 4,
+  "order": 50,
+  "kind": "strangers",
+  "chain": "Yasmani",
+  "character": "either",
+  "safeSummary": "Soplos de furgones para vaciar cámaras. Cuestan 10 000 $ y se repiten.",
+  "unlockedAfter": "That's Where the Money Is…",
+  "unlocks": [],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "maximum-withdrawal"
+  ],
+  "location": {
+   "name": "Tropik Haze, tienda de Yasmani",
+   "loc": "fence-013",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "bird-in-the-hand",
+  "name": "Bird in the Hand",
+  "safeName": "Bird in the Hand",
+  "chapter": 5,
+  "order": 1,
+  "kind": "main",
+  "chain": null,
+  "character": "together",
+  "safeSummary": "Robo a lo grande para abrir el último capítulo.",
+  "unlockedAfter": "Starting from Zero",
+  "unlocks": [
+   "Taking Liberties"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": null,
+  "nameSpoils": false
+ },
+ {
+  "id": "taking-liberties",
+  "name": "Taking Liberties",
+  "safeName": "Taking Liberties",
+  "chapter": 5,
+  "order": 2,
+  "kind": "main",
+  "chain": null,
+  "character": "together",
+  "safeSummary": "Reunión y nuevo plan.",
+  "unlockedAfter": "Bird in the Hand",
+  "unlocks": [
+   "VC Baby",
+   "Doggie Bag"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": null,
+  "nameSpoils": false
+ },
+ {
+  "id": "vc-baby",
+  "name": "VC Baby",
+  "safeName": "Ayudar a un amigo",
+  "chapter": 5,
+  "order": 3,
+  "kind": "main",
+  "chain": null,
+  "character": "together",
+  "safeSummary": "Un amigo necesita ayuda urgente. Trayecto contrarreloj.",
+  "unlockedAfter": "Taking Liberties",
+  "unlocks": [],
+  "missable": {
+   "status": "partial",
+   "detail": "Si te niegas dos veces, no se juega."
+  },
+  "trophies": [],
+  "location": {
+   "name": "Pegassi Residences",
+   "loc": "safehouse-006",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": true
+ },
+ {
+  "id": "doggie-bag",
+  "name": "Doggie Bag",
+  "safeName": "Doggie Bag",
+  "chapter": 5,
+  "order": 4,
+  "kind": "main",
+  "chain": null,
+  "character": "lucia",
+  "safeSummary": "Misión de engaño con mucho olfato.",
+  "unlockedAfter": "Taking Liberties",
+  "unlocks": [],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Pegassi Residences",
+   "loc": "safehouse-006",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "operation-savage-glory",
+  "name": "Operation Savage Glory",
+  "safeName": "Gran operación del capítulo 5",
+  "chapter": 5,
+  "order": 5,
+  "kind": "main",
+  "chain": null,
+  "character": "together",
+  "safeSummary": "La gran operación del capítulo. Al acabar vuelve el modo libre.",
+  "unlockedAfter": "Doggie Bag y VC Baby",
+  "unlocks": [
+   "Pegassi Residences como refugio",
+   "Cuentas, armas y modo libre de vuelta"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "snow-storm"
+  ],
+  "location": {
+   "name": "Pegassi Residences",
+   "loc": "safehouse-006",
+   "point": null,
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": true
+ },
+ {
+  "id": "honest-abe",
+  "name": "Honest Abe",
+  "safeName": "Honest Abe",
+  "chapter": 5,
+  "order": 6,
+  "kind": "main",
+  "chain": null,
+  "character": "together",
+  "safeSummary": "Conversación en un despacho.",
+  "unlockedAfter": "Operation Savage Glory",
+  "unlocks": [
+   "Unfinished Business"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Lucretia Law Group, Downtown",
+   "loc": null,
+   "point": {
+    "x": 495.07,
+    "y": 506.09
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "unfinished-business",
+  "name": "Unfinished Business",
+  "safeName": "Unfinished Business",
+  "chapter": 5,
+  "order": 7,
+  "kind": "main",
+  "chain": null,
+  "character": "either",
+  "safeSummary": "Último rato libre antes del final. Aprovéchalo.",
+  "unlockedAfter": "Honest Abe",
+  "unlocks": [
+   "Protective Custody"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Lucretia Law Group, Downtown",
+   "loc": null,
+   "point": {
+    "x": 495.07,
+    "y": 506.09
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": false
+ },
+ {
+  "id": "pay-abes-fee-2",
+  "name": "Pay Abe's Fee",
+  "safeName": "Pay Abe's Fee",
+  "chapter": 5,
+  "order": 8,
+  "kind": "main",
+  "chain": null,
+  "character": "either",
+  "safeSummary": "Pagas 150 000 $ por BuckMe.",
+  "unlockedAfter": "Honest Abe",
+  "unlocks": [
+   "Protective Custody"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": null,
+  "nameSpoils": false
+ },
+ {
+  "id": "protective-custody",
+  "name": "Protective Custody",
+  "safeName": "Penúltima misión",
+  "chapter": 5,
+  "order": 9,
+  "kind": "main",
+  "chain": null,
+  "character": "together",
+  "safeSummary": "Penúltima misión. Pulsar Proceed bloquea el final: guarda en un hueco aparte.",
+  "unlockedAfter": "Unfinished Business y 150 000 $",
+  "unlocks": [
+   "The End of the Road"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [],
+  "location": {
+   "name": "Lucretia Law Group, Downtown",
+   "loc": null,
+   "point": {
+    "x": 495.07,
+    "y": 506.09
+   },
+   "precision": "exact",
+   "indoors": null,
+   "note": null
+  },
+  "nameSpoils": true
+ },
+ {
+  "id": "the-end-of-the-road",
+  "name": "The End of the Road",
+  "safeName": "Misión final",
+  "chapter": 5,
+  "order": 10,
+  "kind": "main",
+  "chain": null,
+  "character": "together",
+  "safeSummary": "Última misión de la historia. Hay varios finales.",
+  "unlockedAfter": "Protective Custody",
+  "unlocks": [
+   "Lista del 100 %",
+   "Trucos",
+   "Finales alternativos"
+  ],
+  "missable": {
+   "status": "no",
+   "detail": null
+  },
+  "trophies": [
+   "you-gotta-know-when-to-get-off"
+  ],
+  "location": null,
+  "nameSpoils": true
+ }
+]

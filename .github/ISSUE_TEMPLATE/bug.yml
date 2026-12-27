@@ -1,0 +1,21 @@
+name: App bug
+description: "Something crashes, looks wrong or does not do what it should"
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes: { label: "What happens?", description: "What you were doing and what went wrong. A screenshot helps a lot." }
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes: { label: "Steps to reproduce", placeholder: "1. Open the map\n2. ..." }
+  - type: input
+    id: version
+    attributes: { label: "ViceLink version", description: "At the bottom of the app's Settings.", placeholder: "1.0.0" }
+    validations: { required: true }
+  - type: input
+    id: phone
+    attributes: { label: "iPhone model and iOS version", placeholder: "iPhone 17 Pro, iOS 27.3" }
+    validations: { required: true }
+  - type: markdown
+    attributes: { value: "Do not paste passwords or PlayStation tokens." }

@@ -1,0 +1,562 @@
+[
+ {
+  "id": "speed-kills",
+  "group": "Combate",
+  "name": "Speed Kills",
+  "whatToDo": "Mata a 3 enemigos en menos de 30 segundos.",
+  "tip": "Cae solo en cualquier tiroteo de la historia."
+ },
+ {
+  "id": "melee-combat",
+  "group": "Combate",
+  "name": "Melee Combat",
+  "whatToDo": "Tumba o mata a 5 enemigos seguidos con armas cuerpo a cuerpo, sin morir.",
+  "tip": "Bate del maletero y chaleco, o a puños contra gente que no lleve pistola. Un escondite lleno de armas es mal sitio."
+ },
+ {
+  "id": "explosive-combat",
+  "group": "Combate",
+  "name": "Explosive Combat",
+  "whatToDo": "Hiere o mata a 3 enemigos con un solo explosivo.",
+  "tip": "Los heridos también suman. Suele caer solo hacia el final de la historia, cuando te dan lanzagranadas."
+ },
+ {
+  "id": "headshots",
+  "group": "Combate",
+  "name": "Headshots",
+  "whatToDo": "Mata a 4 enemigos de tiro en la cabeza en un solo uso de Combat Focus.",
+  "tip": "Pistola y barra de Focus llena. Con Focus en nivel 2 da para unos 5 disparos: puedes fallar uno."
+ },
+ {
+  "id": "drive-bys",
+  "group": "Combate",
+  "name": "Drive-Bys",
+  "whatToDo": "Mata a 5 enemigos en menos de 1 minuto sin bajarte del vehículo.",
+  "tip": "No hace falta conducir: mete el vehículo en un escondite de banda, deja que te vean y usa un subfusil."
+ },
+ {
+  "id": "stealth-sniping",
+  "group": "Combate",
+  "name": "Stealth Sniping",
+  "whatToDo": "Mata con mira telescópica a 7 enemigos que no te hayan visto, sin morir ni ser detenido.",
+  "tip": "Silenciador y edificio largo. Se acumulan entre sitios, pero no recargues la partida. En las piernas no vale: hay que matar."
+ },
+ {
+  "id": "incendiary",
+  "group": "Combate",
+  "name": "Incendiary",
+  "whatToDo": "Quema a 5 enemigos en menos de 15 segundos.",
+  "tip": "No los venden: coge los molotov de la caja de Manatee Motel. En Nova Auto Junkyard hay grupos juntos: acércate agachado y gasta varios de golpe."
+ },
+ {
+  "id": "revolver-headshots",
+  "group": "Combate",
+  "name": "Revolver Headshots",
+  "whatToDo": "Mata a 6 enemigos de tiro en la cabeza con un revólver, sin recargar ni cambiar de arma.",
+  "tip": "Son las seis balas del tambor, sin fallo. Apunta con Focus y rellénalo con Adrenaline. No hay límite de tiempo ni de sitio."
+ },
+ {
+  "id": "long-range-sniping",
+  "group": "Combate",
+  "name": "Long-Range Sniping",
+  "whatToDo": "Mata a 3 enemigos en menos de 10 segundos con mira telescópica, desde 91,5 m o más.",
+  "tip": "Un punto de ruta sobre el grupo te dice a cuánto estás. Con Focus da tiempo a los tres tiros."
+ },
+ {
+  "id": "high-explosive",
+  "group": "Combate",
+  "name": "High Explosive",
+  "whatToDo": "Hiere o mata a 8 enemigos con explosivos en menos de 20 segundos sin perder vida.",
+  "tip": "Lanzagranadas y chaleco lleno: que te den en el chaleco no lo estropea."
+ },
+ {
+  "id": "mugging",
+  "group": "Crimen",
+  "name": "Mugging",
+  "whatToDo": "Roba a 5 peatones.",
+  "tip": "Suma en toda la partida. Los clientes de un banco o una joyería valen."
+ },
+ {
+  "id": "stick-ups",
+  "group": "Crimen",
+  "name": "Stick Ups",
+  "whatToDo": "Atraca 3 tiendas en un día de juego sin morir ni ser detenido.",
+  "tip": "Tres tiendas juntas, empezando de madrugada. Con tu pareja cae también Retail Therapy."
+ },
+ {
+  "id": "carjacking",
+  "group": "Crimen",
+  "name": "Carjacking",
+  "whatToDo": "Quita 3 vehículos a sus conductores y llévalos a un Pay 'n' Spray en un día de juego, sin morir ni ser detenido.",
+  "tip": "No valen los aparcados. Quédate cerca de un solo Pay 'n' Spray."
+ },
+ {
+  "id": "mugging-spree",
+  "group": "Crimen",
+  "name": "Mugging Spree",
+  "whatToDo": "Roba 500 $ en efectivo a peatones en un día de juego, sin morir ni ser detenido.",
+  "tip": "Duerme hasta medianoche y roba a los clientes en cada banco o joyería que atraques."
+ },
+ {
+  "id": "cop-car-theft",
+  "group": "Crimen",
+  "name": "Cop Car Theft",
+  "whatToDo": "Aguanta 5 minutos con nivel de búsqueda en un vehículo policial robado.",
+  "tip": "Con dos o tres estrellas, da vueltas y deja que un agente te siga viendo. No hace falta escapar."
+ },
+ {
+  "id": "cop-weapon-theft",
+  "group": "Crimen",
+  "name": "Cop Weapon Theft",
+  "whatToDo": "Saca un arma del maletero de 5 vehículos policiales distintos sin morir ni ser detenido.",
+  "tip": "En una comisaría hay varios aparcados. Abre con la Slim Jim, coge el arma, suéltala y pasa al siguiente."
+ },
+ {
+  "id": "stick-up-spree",
+  "group": "Crimen",
+  "name": "Stick Up Spree",
+  "whatToDo": "Atraca 2 tiendas en cada uno de los 5 condados en menos de 20 minutos reales, sin morir ni ser detenido.",
+  "tip": "Solo la caja registradora y a correr. Planea parejas junto a la autopista y usa una moto rápida."
+ },
+ {
+  "id": "cop-tow",
+  "group": "Crimen",
+  "name": "Cop Tow",
+  "whatToDo": "Remolca 1,6 km, sin parar, un vehículo policial con un agente dentro.",
+  "tip": "Con una grúa, engánchalo marcha atrás. Si el agente se baja, arranca: vuelve a subir. Pon un marcador a esa distancia."
+ },
+ {
+  "id": "carjacking-spree",
+  "group": "Crimen",
+  "name": "Carjacking Spree",
+  "whatToDo": "Registra o repinta vehículos robados de 10 marcas distintas en un Pay 'n' Spray en menos de 30 minutos reales, sin morir ni ser detenido.",
+  "tip": "Aparca antes ocho o nueve marcas cerca, a más de 100 m del local. El reloj empieza con el primero."
+ },
+ {
+  "id": "carjacking-pro",
+  "group": "Crimen",
+  "name": "Carjacking Pro",
+  "whatToDo": "Gana 100 000 $ vendiendo vehículos robados en un día de juego, sin morir ni ser detenido.",
+  "tip": "Guarda varios encargos de la Wish List de Randy para el mismo día."
+ },
+ {
+  "id": "waink-locations",
+  "group": "Exploración",
+  "name": "WAiNK Locations",
+  "whatToDo": "Escanea con WAiNK 4 lugares emblemáticos, curiosidades o esculturas.",
+  "tip": "Cae de camino a los 100 escaneos que pide el 100 %. En Vice City están más juntos."
+ },
+ {
+  "id": "skyscrapers",
+  "group": "Exploración",
+  "name": "Skyscrapers",
+  "whatToDo": "Llega al punto más alto de los 5 rascacielos más altos de Vice-Dale County.",
+  "tip": "En helicóptero. La azotea no siempre basta: en Tequesta y Downtown hay que subir la antena, y en Bayside, a los aparatos de aire y la escalera amarilla."
+ },
+ {
+  "id": "collectible-cards",
+  "group": "Exploración",
+  "name": "Collectible Cards",
+  "whatToDo": "Encuentra 3 cartas en cada uno de los 5 condados.",
+  "tip": "Quince en total: salen solas si vas a por los conjuntos."
+ },
+ {
+  "id": "encyclopedia",
+  "group": "Exploración",
+  "name": "Encyclopedia",
+  "whatToDo": "Descubre 100 entre animales, vehículos y armas.",
+  "tip": "Se llena sola escaneando y estudiando."
+ },
+ {
+  "id": "underwater-discoveries",
+  "group": "Exploración",
+  "name": "Underwater Discoveries",
+  "whatToDo": "Llega a 25 hallazgos submarinos.",
+  "tip": "El 100 % pide los 33."
+ },
+ {
+  "id": "rail-tour",
+  "group": "Exploración",
+  "name": "Rail Tour",
+  "whatToDo": "Viaja 1,6 km en tren por cada uno de los 5 condados en un día de juego, sin saltarte el trayecto.",
+  "tip": "El Amloco da la vuelta entera: súbete de madrugada, no pulses Skip y espera 30-45 minutos reales."
+ },
+ {
+  "id": "underwater-treasures",
+  "group": "Exploración",
+  "name": "Underwater Treasures",
+  "whatToDo": "Encuentra 85 tesoros submarinos.",
+  "tip": "Kenton da unos 51. El resto son doblones de otros pecios, con detector de metales."
+ },
+ {
+  "id": "black-hole-wrecks",
+  "group": "Exploración",
+  "name": "Black Hole Wrecks",
+  "whatToDo": "Encuentra los 11 pecios que están en agujeros profundos.",
+  "tip": "Son parte de los 33 hallazgos. Equipo de buceo obligatorio."
+ },
+ {
+  "id": "road-trip",
+  "group": "Exploración",
+  "name": "Road Trip",
+  "whatToDo": "Pasa por las 14 localidades de Leonida en un día de juego sin bajarte del vehículo. Repostar sí, pero desde dentro.",
+  "tip": "En el surtidor usa Services sin bajar. Basta con entrar en la zona. De sur a norte: Southwind, Key Lento, Hamlet, Watson Bay, Capri, Vice City, Vice Beach, Waning Sands, Belville, Ambrosia, Port Gellhorn, Grayson, Bonanza y Millport."
+ },
+ {
+  "id": "helipad-flyovers",
+  "group": "Exploración",
+  "name": "Helipad Flyovers",
+  "whatToDo": "Pasa a 30,5 m o menos por encima de 41 helipuertos de Vice City y Vice Beach en menos de 10 minutos.",
+  "tip": "En el mapa hay 43 y no se sabe cuáles dos sobran: pasa por todos. En helicóptero hay que ir casi pegado. Es el mejor candidato para saltarte."
+ },
+ {
+  "id": "gym-member",
+  "group": "Aptitud física",
+  "name": "Gym Member",
+  "whatToDo": "Hazte socio de un gimnasio.",
+  "tip": "Cualquiera vale."
+ },
+ {
+  "id": "foot-travel",
+  "group": "Aptitud física",
+  "name": "Foot Travel",
+  "whatToDo": "Recorre 8 km a pie en un día de juego.",
+  "tip": "Waning Sands Run ya te da la mitad."
+ },
+ {
+  "id": "pro-cyclist",
+  "group": "Aptitud física",
+  "name": "Pro Cyclist",
+  "whatToDo": "Recorre 24 km en bicicleta en un día de juego.",
+  "tip": "Hazlo el mismo día que Southwind Cycle: son tres cuartas partes."
+ },
+ {
+  "id": "pro-swimmer",
+  "group": "Aptitud física",
+  "name": "Pro Swimmer",
+  "whatToDo": "Nada 4,9 km en un día de juego.",
+  "tip": "Hazlo el mismo día que Tequesta Swim."
+ },
+ {
+  "id": "balanced-workout",
+  "group": "Aptitud física",
+  "name": "Balanced Workout",
+  "whatToDo": "Usa todos los tipos de máquina de gimnasio en un día de juego.",
+  "tip": "Son 19 ejercicios y solo con Lucia: 12 en el gimnasio de la casa del capítulo 5 y 7 en Ajax Gym. No olvides los dos de mancuernas."
+ },
+ {
+  "id": "strength-regime",
+  "group": "Aptitud física",
+  "name": "Strength Regime",
+  "whatToDo": "Mantén Strength en nivel 4 con Jason y Lucia a la vez durante 5 días de juego seguidos.",
+  "tip": "Entrenen juntos: un entreno vale para los dos. Vuelve cuando el juego avise de que toca."
+ },
+ {
+  "id": "cardio-regime",
+  "group": "Aptitud física",
+  "name": "Cardio Regime",
+  "whatToDo": "Mantén Cardio en nivel 4 con Jason y Lucia a la vez durante 5 días de juego seguidos.",
+  "tip": "Hazlo en los mismos cinco días que Strength Regime."
+ },
+ {
+  "id": "waning-sands-run",
+  "group": "Aptitud física",
+  "name": "Waning Sands Run",
+  "whatToDo": "Corre desde la entrada del muelle The Tip hasta Waning Sands en menos de 13 minutos, sin recibir daño.",
+  "tip": "Con Cardio al máximo. Ve por la acera; salta ya en el puente levadizo, antes del pueblo."
+ },
+ {
+  "id": "tequesta-swim",
+  "group": "Aptitud física",
+  "name": "Tequesta Swim",
+  "whatToDo": "Nada de Tequesta Retreat a Starfish Island en menos de 15 minutos.",
+  "tip": "Pasa por el lado este de Waxman Island: solo ahí cabes bajo el puente."
+ },
+ {
+  "id": "southwind-cycle",
+  "group": "Aptitud física",
+  "name": "Southwind Cycle",
+  "whatToDo": "Ve en bici de Williams Guest House, en Grayson, a Chicky's Tiki Bar, en Southwind, en menos de 22 minutos y sin caerte.",
+  "tip": "Bici de carretera, no de montaña: hay una Endurex Aerobike cerca de la salida. Se tarda unos 20 minutos."
+ },
+ {
+  "id": "vehicle-modder",
+  "group": "Tiendas",
+  "name": "Vehicle Modder",
+  "whatToDo": "Haz 5 cambios a un vehículo en un taller.",
+  "tip": "Vale cualquier cambio, por barato que sea: no tiene que mejorar el rendimiento."
+ },
+ {
+  "id": "grocery-shopper",
+  "group": "Tiendas",
+  "name": "Grocery Shopper",
+  "whatToDo": "Gasta más de 250 $ en supermercados o licorerías en un día de juego.",
+  "tip": "Compra packs de cerveza de 20 $, suéltalos y repite: con 13 llegas."
+ },
+ {
+  "id": "well-armed",
+  "group": "Tiendas",
+  "name": "Well Armed",
+  "whatToDo": "Compra 3 armas cortas y 3 largas en Ammu-Nation.",
+  "tip": null
+ },
+ {
+  "id": "well-groomed",
+  "group": "Tiendas",
+  "name": "Well Groomed",
+  "whatToDo": "Gasta más de 1000 $ en barberías, peluquerías o salones.",
+  "tip": "Cada cambio se paga: alterna dos peinados."
+ },
+ {
+  "id": "stylishly-armed",
+  "group": "Tiendas",
+  "name": "Stylishly Armed",
+  "whatToDo": "Compra mejoras estéticas para 5 armas cortas y 5 largas en Ammu-Nation.",
+  "tip": "En la armería, Modify > Cosmetics. Con cambiar el color de una pieza de cada arma ya cuenta."
+ },
+ {
+  "id": "well-dressed",
+  "group": "Tiendas",
+  "name": "Well Dressed",
+  "whatToDo": "Gasta más de 5000 $ en ropa.",
+  "tip": "En Ferruccio Tucci hay prendas de más de 2000 $."
+ },
+ {
+  "id": "custom-ride",
+  "group": "Tiendas",
+  "name": "Custom Ride",
+  "whatToDo": "Gasta más de 20 000 $ en una sola visita a un taller.",
+  "tip": "Un kit completo de Pro Build en un vehículo caro lo hace de golpe."
+ },
+ {
+  "id": "heavily-armed",
+  "group": "Tiendas",
+  "name": "Heavily Armed",
+  "whatToDo": "Gasta más de 50 000 $ en Ammu-Nation.",
+  "tip": "Se acumula desde el principio: armas, variantes, balas y chalecos."
+ },
+ {
+  "id": "serious-modder",
+  "group": "Tiendas",
+  "name": "Serious Modder",
+  "whatToDo": "Gasta más de 125 000 $ en talleres.",
+  "tip": "Se acumula entre visitas y vehículos. Uno de gama alta con todas las mejoras se come buena parte."
+ },
+ {
+  "id": "nest-egg",
+  "group": "Tiendas",
+  "name": "Nest Egg",
+  "whatToDo": "Ten 1 500 000 $ a la vez en tu cuenta de BuckMe.",
+  "tip": "Imposible antes del capítulo 4: hasta BuckMe Premium no cabe. Ahorra antes de gastar en los otros. Family Savings no cuenta."
+ },
+ {
+  "id": "basketball-rookie",
+  "group": "Deportes",
+  "name": "Basketball Rookie",
+  "whatToDo": "Encesta en 3 canastas distintas en un día de juego.",
+  "tip": "Bajo la autopista, entre Salton y Tequesta, hay cuatro juntas."
+ },
+ {
+  "id": "golf-rookie",
+  "group": "Deportes",
+  "name": "Golf Rookie",
+  "whatToDo": "Acaba 18 hoyos en King Gator o Frontier Adventure Golf en menos de 30 minutos, con 3 bajo par o mejor.",
+  "tip": "Dino Golf no vale. Haz antes una ronda de práctica."
+ },
+ {
+  "id": "basketball-streak",
+  "group": "Deportes",
+  "name": "Basketball Streak",
+  "whatToDo": "Encesta 10 tiros seguidos en menos de 2 minutos.",
+  "tip": "Quédate en una canasta con línea de tiro libre y suelta cuando los aros coincidan."
+ },
+ {
+  "id": "pool-streak",
+  "group": "Deportes",
+  "name": "Pool Streak",
+  "whatToDo": "Gana al billar en 3 locales distintos en un día de juego, sin perder ni abandonar.",
+  "tip": "Estos tres quedan cerca. También vale contra tu pareja. No guardes y recargues entre partidas: corta la racha."
+ },
+ {
+  "id": "basketball-tour",
+  "group": "Deportes",
+  "name": "Basketball Tour",
+  "whatToDo": "Encesta en una canasta de cada condado.",
+  "tip": "Sale solo si vas a por las 90 canastas del 100 %."
+ },
+ {
+  "id": "golf-pro",
+  "group": "Deportes",
+  "name": "Golf Pro",
+  "whatToDo": "Acaba 18 hoyos en King Gator y en Frontier en un día de juego, al par o mejor en los dos.",
+  "tip": "Encadénalo con Golf Rookie: al acabar el primero, ve al otro."
+ },
+ {
+  "id": "triple-bank",
+  "group": "Deportes",
+  "name": "Triple Bank",
+  "whatToDo": "Mete una bola después de que la blanca toque 3 bandas.",
+  "tip": "Cuando quede una bola pegada a una tronera, manda la blanca a toda fuerza contra las bandas. Un guardado previo te deja repetir."
+ },
+ {
+  "id": "basketball-pro",
+  "group": "Deportes",
+  "name": "Basketball Pro",
+  "whatToDo": "Encesta en las 100 canastas.",
+  "tip": "El 100 % ya pide 90. Las 100 dan ropa de Eris."
+ },
+ {
+  "id": "8-ball-break",
+  "group": "Deportes",
+  "name": "8-Ball Break",
+  "whatToDo": "Gana una partida metiendo la bola 8 en el saque.",
+  "tip": "Blanca casi pegada a un lado y a toda potencia contra la segunda bola. Si falla, deja el taco y repite."
+ },
+ {
+  "id": "double-hole-in-one",
+  "group": "Deportes",
+  "name": "Double Hole In One",
+  "whatToDo": "Haz dos hoyos en uno seguidos en la misma partida, en King Gator o Frontier Adventure Golf.",
+  "tip": "Practica un par de hoyos sencillos consecutivos. Si falla uno, empieza otra partida."
+ },
+ {
+  "id": "alligator-kills",
+  "group": "Supervivencia",
+  "name": "Alligator Kills",
+  "whatToDo": "Mata a 3 caimanes salvajes.",
+  "tip": "En cualquier orilla de los pantanos. Los encargos de Bret ya piden dos."
+ },
+ {
+  "id": "big-fish",
+  "group": "Supervivencia",
+  "name": "Big Fish",
+  "whatToDo": "Pesca un pez de 20 libras (9 kg) o más.",
+  "tip": "Señuelo grande y agua honda. Cae con los retos 4 y 5 de Cal."
+ },
+ {
+  "id": "marksman",
+  "group": "Supervivencia",
+  "name": "Marksman",
+  "whatToDo": "Gana una medalla en las dos galerías de tiro en un día de juego.",
+  "tip": "Vale cualquier medalla: una prueba fácil en cada una."
+ },
+ {
+  "id": "catch-of-the-day",
+  "group": "Supervivencia",
+  "name": "Catch of the Day",
+  "whatToDo": "Pesca 3 peces con cada tipo de señuelo en un día de juego.",
+  "tip": "Son cuatro: mediano y grande, de agua dulce y salada. Los grandes se abren con los retos de Cal."
+ },
+ {
+  "id": "zoologist",
+  "group": "Supervivencia",
+  "name": "Zoologist",
+  "whatToDo": "Estudia 20 especies distintas.",
+  "tip": "Prismáticos y {R1}. En los manglares de Abismo Key salen diez en un rato."
+ },
+ {
+  "id": "angler",
+  "group": "Supervivencia",
+  "name": "Angler",
+  "whatToDo": "Pesca 4 especies distintas en menos de 6 minutos.",
+  "tip": "Mejor en agua dulce, que se recoge antes. El reloj empieza con el primer pez: cambia de señuelo tras cada especie."
+ },
+ {
+  "id": "pro-marksman",
+  "group": "Supervivencia",
+  "name": "Pro Marksman",
+  "whatToDo": "Gana el oro en Master en 3 pruebas de tiro seguidas, sin fallar ni salir.",
+  "tip": "Déjalo para cuando tengas los 42 oros y repite tus tres mejores."
+ },
+ {
+  "id": "hunting-spree",
+  "group": "Supervivencia",
+  "name": "Hunting Spree",
+  "whatToDo": "Mata un jabalí, una serpiente de cascabel y una pantera en menos de 15 minutos sin recibir daño.",
+  "tip": "Bosques de North Kelly County, por la torre de caza. Guarda y empieza por la pantera: el reloj corre desde la primera."
+ },
+ {
+  "id": "pro-angler",
+  "group": "Supervivencia",
+  "name": "Pro Angler",
+  "whatToDo": "Pesca todas las especies de peces.",
+  "tip": "Compra todos los señuelos y ve tachando en Progress > Animals > Fishing."
+ },
+ {
+  "id": "legendary-hunter",
+  "group": "Supervivencia",
+  "name": "Legendary Hunter",
+  "whatToDo": "Mata a los 8 animales únicos.",
+  "tip": "Tres salen en las últimas listas de Bret; de los otros cinco te avisa él por mensaje."
+ },
+ {
+  "id": "vehicle-discovery",
+  "group": "Vehículos",
+  "name": "Vehicle Discovery",
+  "whatToDo": "Descubre 6 vehículos distintos.",
+  "tip": "Escanéalos con WAiNK en un cruce o condúcelos: cae sin buscarlo."
+ },
+ {
+  "id": "wheelie",
+  "group": "Vehículos",
+  "name": "Wheelie",
+  "whatToDo": "Haz un caballito de 400 m.",
+  "tip": "Moto de campo, recta larga y gas a toques."
+ },
+ {
+  "id": "winning-streak",
+  "group": "Vehículos",
+  "name": "Winning Streak",
+  "whatToDo": "Gana 3 carreras: una con un muscle car, otra con un deportivo y otra con un superdeportivo.",
+  "tip": "No tienen que ser seguidas y puedes alquilar el vehículo."
+ },
+ {
+  "id": "throttled",
+  "group": "Vehículos",
+  "name": "Throttled",
+  "whatToDo": "Mantente por encima de 161 km/h durante 3,2 km.",
+  "tip": "Autopista de Waning Sands, de noche. Mejor en moto."
+ },
+ {
+  "id": "drawbridge-jump",
+  "group": "Vehículos",
+  "name": "Drawbridge Jump",
+  "whatToDo": "Salta más de 31 m sobre un puente levadizo 3 veces, sin bajarte.",
+  "tip": "Sube tú el puente desde la caseta, a media altura, y salta ida y vuelta en moto. Si te caes, empiezas de cero."
+ },
+ {
+  "id": "top-speed",
+  "group": "Vehículos",
+  "name": "Top Speed",
+  "whatToDo": "Alcanza 282 km/h en tierra, con un turismo, una camioneta o una moto.",
+  "tip": "Un superdeportivo mejorado y con nitro en una autopista recta. El velocímetro solo se ve en primera persona."
+ },
+ {
+  "id": "train-landing",
+  "group": "Vehículos",
+  "name": "Train Landing",
+  "whatToDo": "Toca con un avión el techo de un tren en marcha sin destrozar el avión.",
+  "tip": "Con una avioneta de fumigar, lenta. Rozar el techo basta aunque luego resbales. No uses un hidroavión."
+ },
+ {
+  "id": "oceanarium-jump",
+  "group": "Vehículos",
+  "name": "Oceanarium Jump",
+  "whatToDo": "Salta de una aeronave a 800 m o más y cae en paracaídas en el tanque de orcas o delfines, sin morir.",
+  "tip": "Sube en helicóptero justo encima, casi al límite rojo del minimapa. Ya sobre el tanque mantén {L2} + {R2}: el paracaídas cae más rápido."
+ },
+ {
+  "id": "rally-winner",
+  "group": "Vehículos",
+  "name": "Rally Winner",
+  "whatToDo": "Gana seguidas una carrera en Thrillbilly Mud Club, otra en Gellhorn International Raceway y otra en Boone Speedway en un día de juego, sin salir ni reiniciar.",
+  "tip": "Empieza por la que peor se te dé: la primera sí puedes repetirla."
+ },
+ {
+  "id": "train-jump",
+  "group": "Vehículos",
+  "name": "Train Jump",
+  "whatToDo": "Salta 23 m o más en moto y cae sobre un tren en marcha, 2 veces en 20 minutos.",
+  "tip": "Desde el borde sobre el túnel de Manifest Canyon. Con tocar el techo cuenta; pasa un tren cada cinco minutos."
+ }
+]

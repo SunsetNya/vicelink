@@ -1,0 +1,76 @@
+[
+ {
+  "number": 1,
+  "name": "Just Like Paradise",
+  "safeSummary": "The Leonida Keys. You play almost all of it as Jason and learn the basics. At the end you lose any money that isn't in Family Savings.",
+  "approxHours": "12",
+  "newFeatures": [
+   "Free roam in the Keys",
+   "Fences: Brian and Donnie",
+   "Police scanner",
+   "BuckMe app and Family Savings ($5,000 maximum)",
+   "Jason and Lucia's relationship",
+   "Diving with Kenton",
+   "Fishing",
+   "Meditation spots"
+  ]
+ },
+ {
+  "number": 2,
+  "name": "Paradise Lost",
+  "safeSummary": "Port Gellhorn, with a motel as your base. You start as Lucia and halfway through you can switch between the two. You need $15,000 to leave.",
+  "approxHours": "6",
+  "newFeatures": [
+   "Play as Lucia in free roam",
+   "Slim Jim: open vehicles without setting off the alarm",
+   "Sell and register vehicles without a tracker",
+   "Garages and Scooter Bros",
+   "Switch between Jason and Lucia (after Coffee Break)",
+   "Activities as a couple",
+   "Hunting with Bret",
+   "Pawn shops"
+  ]
+ },
+ {
+  "number": 3,
+  "name": "Tits Ass Drug Money",
+  "safeSummary": "Arrival in Vice City. This is the chapter that unlocks the most things. Many missions appear at once, so take your time.",
+  "approxHours": "17",
+  "newFeatures": [
+   "Register vehicles with a standard tracker at Pay 'n' Spray",
+   "Cut-off Tool for SCOOP containers",
+   "Snap Gun and jewelry stores (Yasmani)",
+   "Kitty Litter labs (Tyrone)",
+   "Dye Pack Jammer: small banks, Payday Loans and ATMs",
+   "Key Cloner and Randy's jobs",
+   "Street races",
+   "Yago, Andy, Papa Audacity and Dodos Rising chains"
+  ]
+ },
+ {
+  "number": 4,
+  "name": "Vice City, Baby",
+  "safeSummary": "New base by the beach. This is the longest chapter. For a stretch, Jason and Lucia can't be seen together in public.",
+  "approxHours": "19",
+  "newFeatures": [
+   "BuckMe Black: $2,000,000 limit",
+   "A luxury vehicle for each of them",
+   "Pilot Pete's jobs",
+   "Register vehicles with advanced trackers (after ¡Dale Mamba!)",
+   "Bank vaults (at the end of the chapter)",
+   "Yasmani's security van tips"
+  ]
+ },
+ {
+  "number": 5,
+  "name": "Top of the World, Ma",
+  "safeSummary": "The conclusion. The first missions run back to back, with no free roam. Then there is one last break before the ending.",
+  "approxHours": "6",
+  "newFeatures": [
+   "Pegassi Residences penthouse",
+   "Choose an ending",
+   "100% checklist (after the credits)",
+   "Cheats (after the credits)"
+  ]
+ }
+]

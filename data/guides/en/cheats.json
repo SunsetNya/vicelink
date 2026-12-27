@@ -1,0 +1,490 @@
+[
+ {
+  "id": "money",
+  "group": "player",
+  "name": "$250,000",
+  "effect": "Gives you $250,000: up to $20,000 in cash and the rest in BuckMe.",
+  "arrows": "↑ → ↓ ← ↑ ← ↓ →",
+  "howToUnlock": "Finish the story"
+ },
+ {
+  "id": "drunk",
+  "group": "player",
+  "name": "Drunk",
+  "effect": "Gets both protagonists drunk.",
+  "arrows": "↑ ← → ↑ ↑ ← → ↑ ← →",
+  "howToUnlock": "Spend $2,500 on alcohol"
+ },
+ {
+  "id": "raise-heat-level",
+  "group": "player",
+  "name": "Raise Heat Level",
+  "effect": "Raises police pressure across the whole map.",
+  "arrows": "← ↓ → ↓ ↑ ↓ ↑",
+  "howToUnlock": "Lose a 3-star wanted level 25 times"
+ },
+ {
+  "id": "raise-wanted-level",
+  "group": "player",
+  "name": "Raise Wanted Level",
+  "effect": "Adds one wanted star.",
+  "arrows": "← ↓ → ↓ ↑ → ↑",
+  "howToUnlock": "Lose a 3-star wanted level 50 times"
+ },
+ {
+  "id": "unlimited-focus",
+  "group": "player",
+  "name": "Unlimited Focus",
+  "effect": "Focus doesn't run out.",
+  "arrows": "↓ ↑ ↑ ↓ ↑ ↓ ↑ ↓ ↑ →",
+  "howToUnlock": "Finish the story"
+ },
+ {
+  "id": "no-fall-damage",
+  "group": "player",
+  "name": "No Fall Damage",
+  "effect": "Falls don't do damage.",
+  "arrows": "↓ ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↓",
+  "howToUnlock": "Survive a 12-meter fall 20 times"
+ },
+ {
+  "id": "parachute",
+  "group": "player",
+  "name": "Parachute",
+  "effect": "Gives you a parachute.",
+  "arrows": "→ ↑ ← ↑ → ↑ ← ↑ →",
+  "howToUnlock": "Do 50 jumps from at least 91 meters"
+ },
+ {
+  "id": "body-armor",
+  "group": "player",
+  "name": "Body Armor",
+  "effect": "Gives you body armor.",
+  "arrows": "↓ ↑ ← ↑ ↑ ↑ ↑ ↑ ↓ ↓",
+  "howToUnlock": "Complete 100 workouts"
+ },
+ {
+  "id": "repair-vehicle",
+  "group": "player",
+  "name": "Repair Vehicle",
+  "effect": "Fully repairs the vehicle you're driving.",
+  "arrows": "→ ↓ ↓ → ↓ → → ↓",
+  "howToUnlock": "Win 10 races at Gellhorn Raceway, Thrillbilly Mud Club and Boone Speedway"
+ },
+ {
+  "id": "unlimited-nitrous",
+  "group": "player",
+  "name": "Unlimited Nitrous",
+  "effect": "Neither nitro nor gas runs out.",
+  "arrows": "→ ↓ ↓ → ↓ → → ←",
+  "howToUnlock": "Complete 50 stunt jumps"
+ },
+ {
+  "id": "max-ammo",
+  "group": "combat",
+  "name": "Max Ammo",
+  "effect": "Fills the ammo of all your weapons.",
+  "arrows": "↓ ↑ → ↓ ← ← ↑ ↑ ↓ ←",
+  "howToUnlock": "Win 25 bronze medals or better at the shooting ranges"
+ },
+ {
+  "id": "infinite-ammo",
+  "group": "combat",
+  "name": "Infinite Ammo",
+  "effect": "Ammo doesn't run out.",
+  "arrows": "↓ ↑ → ↓ ← ← ↑ ↓ ↓ ↓",
+  "howToUnlock": "Win 25 silver medals or better at the shooting ranges"
+ },
+ {
+  "id": "no-reload",
+  "group": "combat",
+  "name": "No Reload",
+  "effect": "Endless ammo with no reloading.",
+  "arrows": "↓ ↑ → ↓ ← ← ↑ ↓ ↓ ↑",
+  "howToUnlock": "Win 25 gold medals at the shooting ranges"
+ },
+ {
+  "id": "all-explosive-weapons",
+  "group": "combat",
+  "name": "All Explosive Weapons",
+  "effect": "All explosive weapons, with full ammo.",
+  "arrows": "→ ↑ ← ↑ → ↑ ← ↑ ←",
+  "howToUnlock": "Throw 100 grenades"
+ },
+ {
+  "id": "incendiary-ammo",
+  "group": "combat",
+  "name": "Incendiary Ammo",
+  "effect": "Bullets set things on fire.",
+  "arrows": "↓ ↑ → ↓ ← ↓ ↑ → ↓ ↓",
+  "howToUnlock": "Burn 100 enemies"
+ },
+ {
+  "id": "exploding-bottles",
+  "group": "combat",
+  "name": "Exploding Bottles",
+  "effect": "Bottles explode when they break.",
+  "arrows": "↓ ↑ ← ← → ↓ ↓ ↑ ←",
+  "howToUnlock": "Throw 100 molotov cocktails"
+ },
+ {
+  "id": "explosive-shotgun",
+  "group": "combat",
+  "name": "Explosive Shotgun",
+  "effect": "A Mason & Keen Shortstraw with explosive shells.",
+  "arrows": "↓ ↑ → ↓ ← ↓ ↑ → ↓ ←",
+  "howToUnlock": "Injure 100 enemies with explosions"
+ },
+ {
+  "id": "hauners-h-at",
+  "group": "combat",
+  "name": "Hauners H-AT",
+  "effect": "A Hauners H-AT launcher.",
+  "arrows": "→ ↑ ← ↑ → ↑ ← ↑ ↑",
+  "howToUnlock": "Blow up 100 vehicles"
+ },
+ {
+  "id": "attack-force",
+  "group": "combat",
+  "name": "Attack Force",
+  "effect": "Bullets and punches send whoever they hit flying.",
+  "arrows": "↓ ↑ ← ← → ↓ ↓ ↑ ↓",
+  "howToUnlock": "Finish the story"
+ },
+ {
+  "id": "exploding-balls",
+  "group": "combat",
+  "name": "Exploding Balls",
+  "effect": "Sports balls explode on impact.",
+  "arrows": "↓ ↑ ← ← → ↓ ↓ ↑ →",
+  "howToUnlock": "Injure 20 enemies with explosions"
+ },
+ {
+  "id": "vehicle-force",
+  "group": "combat",
+  "name": "Vehicle Force",
+  "effect": "Running someone over sends them flying.",
+  "arrows": "↓ ↑ ← ← → ↓ ← ↑ ↓",
+  "howToUnlock": "Kill 25 people with a vehicle"
+ },
+ {
+  "id": "interstate-ambulance",
+  "group": "vehicles",
+  "name": "Interstate Ambulance",
+  "effect": "Spawns an Interstate ambulance.",
+  "arrows": "← ↑ → ↓ ← → → →",
+  "howToUnlock": "Discover the Interstate Ambulance in the Progress menu"
+ },
+ {
+  "id": "airboat",
+  "group": "vehicles",
+  "name": "Airboat 09",
+  "effect": "Spawns an Airboat 09 airboat.",
+  "arrows": "← ↑ → ↓ ← ↓ ↑ →",
+  "howToUnlock": "Complete 5 survival challenges"
+ },
+ {
+  "id": "banshee",
+  "group": "vehicles",
+  "name": "Bravado Banshee",
+  "effect": "Spawns a Bravado Banshee.",
+  "arrows": "← ↑ → ↓ ← → ↑ ←",
+  "howToUnlock": "Complete all combat challenges"
+ },
+ {
+  "id": "bmx",
+  "group": "vehicles",
+  "name": "Tuff BMX",
+  "effect": "Spawns a Tuff BMX bicycle.",
+  "arrows": "← ↑ → ↓ ← ← ↑ →",
+  "howToUnlock": "Complete 5 fitness challenges"
+ },
+ {
+  "id": "boomazoom",
+  "group": "vehicles",
+  "name": "Maibatsu Boomazoom",
+  "effect": "Spawns a Maibatsu Boomazoom.",
+  "arrows": "← ↑ → ↓ ← ← ↑ ←",
+  "howToUnlock": "Complete 5 shopping challenges"
+ },
+ {
+  "id": "carbon-rs",
+  "group": "vehicles",
+  "name": "Nagasaki Carbon RS",
+  "effect": "Spawns a Nagasaki Carbon RS motorcycle.",
+  "arrows": "← ↑ → ↓ ← ← ↑ ↑",
+  "howToUnlock": "Complete all exploration challenges"
+ },
+ {
+  "id": "dominator-65",
+  "group": "vehicles",
+  "name": "'65 Vapid Dominator",
+  "effect": "Spawns a '65 Vapid Dominator.",
+  "arrows": "← ↑ → ↓ ← → ← →",
+  "howToUnlock": "Complete all fitness challenges"
+ },
+ {
+  "id": "emerus",
+  "group": "vehicles",
+  "name": "Progen Emerus",
+  "effect": "Spawns a Progen Emerus.",
+  "arrows": "← ↑ → ↓ ← → ↑ →",
+  "howToUnlock": "Complete all vehicle challenges"
+ },
+ {
+  "id": "inflatable-flamingo",
+  "group": "vehicles",
+  "name": "Inflatable Flamingo",
+  "effect": "Spawns an inflatable flamingo.",
+  "arrows": "← ↑ → ↓ ← ↓ ↑ ↓",
+  "howToUnlock": "Destroy 50 cocaine flamingos"
+ },
+ {
+  "id": "mtl-pumper",
+  "group": "vehicles",
+  "name": "MTL Pumper",
+  "effect": "Spawns an MTL Pumper fire truck.",
+  "arrows": "← ↑ → ↓ ← → → ↑",
+  "howToUnlock": "Discover the MTL Pumper in the Progress menu"
+ },
+ {
+  "id": "taxi",
+  "group": "vehicles",
+  "name": "Vapid Stanier G2 Taxi",
+  "effect": "Spawns a Vapid Stanier G2 taxi.",
+  "arrows": "← ↑ → ↓ ← → → ←",
+  "howToUnlock": "Complete 5 sports challenges"
+ },
+ {
+  "id": "lazer",
+  "group": "vehicles",
+  "name": "Hauners P-996 Lazer",
+  "effect": "Spawns a Hauners P-996 Lazer fighter jet.",
+  "arrows": "← ↑ → ↓ ← ↑ ↑ ↓",
+  "howToUnlock": "Complete all challenges"
+ },
+ {
+  "id": "bulldozer",
+  "group": "vehicles",
+  "name": "HVY Bulldozer",
+  "effect": "Spawns an HVY Bulldozer.",
+  "arrows": "← ↑ → ↓ ← → → ↓",
+  "howToUnlock": "Discover the HVY Bulldozer in the Progress menu"
+ },
+ {
+  "id": "mallard",
+  "group": "vehicles",
+  "name": "Lapwing Mallard",
+  "effect": "Spawns a Lapwing Mallard.",
+  "arrows": "← ↑ → ↓ ← ↑ ↑ ↑",
+  "howToUnlock": "Complete 5 vehicle challenges"
+ },
+ {
+  "id": "golfer",
+  "group": "vehicles",
+  "name": "Brimstone Golfer",
+  "effect": "Spawns a Brimstone Golfer. The in-game notification calls it Hot Rod Golf Cart.",
+  "arrows": "← ↑ → ↓ ← → ↑ ↓",
+  "howToUnlock": "Complete all sports challenges"
+ },
+ {
+  "id": "rhino",
+  "group": "vehicles",
+  "name": "Hauners Rhino Tank",
+  "effect": "Spawns a Hauners Rhino tank.",
+  "arrows": "← ↑ → ↓ ← → ← ↑",
+  "howToUnlock": "Complete all survival challenges"
+ },
+ {
+  "id": "sanchez",
+  "group": "vehicles",
+  "name": "Maibatsu Sanchez",
+  "effect": "Spawns a Maibatsu Sanchez motorcycle.",
+  "arrows": "← ↑ → ↓ ← ← → ↑",
+  "howToUnlock": "Complete 5 crime challenges"
+ },
+ {
+  "id": "sea-sparrow",
+  "group": "vehicles",
+  "name": "Nagasaki Sea Sparrow",
+  "effect": "Spawns a Nagasaki Sea Sparrow.",
+  "arrows": "← ↑ → ↓ ← ↑ ↑ →",
+  "howToUnlock": "Complete 5 exploration challenges"
+ },
+ {
+  "id": "speeder",
+  "group": "vehicles",
+  "name": "Speeder 700 GT",
+  "effect": "Spawns a Speeder 700 GT boat.",
+  "arrows": "← ↑ → ↓ ← ↓ ↑ ↑",
+  "howToUnlock": "Complete 5 combat challenges"
+ },
+ {
+  "id": "thrax",
+  "group": "vehicles",
+  "name": "Truffade Thrax",
+  "effect": "Spawns a Truffade Thrax.",
+  "arrows": "← ↑ → ↓ ← → ↑ ↑",
+  "howToUnlock": "Complete all shopping challenges"
+ },
+ {
+  "id": "zombie-bobber",
+  "group": "vehicles",
+  "name": "Western Zombie Bobber",
+  "effect": "Spawns a Western Zombie Bobber motorcycle.",
+  "arrows": "← ↑ → ↓ ← ← ↑ ↓",
+  "howToUnlock": "Complete all crime challenges"
+ },
+ {
+  "id": "move-time-forward",
+  "group": "world",
+  "name": "Move Time Forward",
+  "effect": "Moves the time of day forward.",
+  "arrows": "↓ → ↑ ↓ → ↑ ↑",
+  "howToUnlock": "Find 10 collectible watches"
+ },
+ {
+  "id": "pause-time-day",
+  "group": "world",
+  "name": "Pause Time of Day",
+  "effect": "Freezes the time of day.",
+  "arrows": "↓ → ↑ ↓ → ↑ ←",
+  "howToUnlock": "Find 20 collectible watches"
+ },
+ {
+  "id": "cycle-weather",
+  "group": "world",
+  "name": "Cycle Weather",
+  "effect": "Switches to the next weather; repeat it to see them all.",
+  "arrows": "↓ → ↑ ↓ → ↑ →",
+  "howToUnlock": "Discover the entire map"
+ },
+ {
+  "id": "golden-hour",
+  "group": "filters",
+  "name": "Golden Hour",
+  "effect": "Golden tone and widescreen format.",
+  "arrows": "↓ ↓ ↑ → → ↑ ← ← ↑ ↑",
+  "howToUnlock": "Spend 4 hours holding hands"
+ },
+ {
+  "id": "powdered-sugar",
+  "group": "filters",
+  "name": "Powdered Sugar",
+  "effect": "A white, glowing world.",
+  "arrows": "↓ ↓ ↑ → → ↑ ← ← ↑ →",
+  "howToUnlock": "Scan all the space junk with WAiNK"
+ },
+ {
+  "id": "pinhole",
+  "group": "filters",
+  "name": "Pinhole",
+  "effect": "Pinhole camera effect.",
+  "arrows": "↓ ↓ ↑ → → ↑ ← ← ↑ ↓",
+  "howToUnlock": "Clear 25 gang operations as a couple"
+ },
+ {
+  "id": "neon-jungle",
+  "group": "filters",
+  "name": "Neon Jungle",
+  "effect": "Neon lights everywhere.",
+  "arrows": "↓ ↓ ↑ → → ↑ ← ← ↑ ←",
+  "howToUnlock": "Discover the 16 Girlypop vehicles"
+ },
+ {
+  "id": "yesteryear",
+  "group": "filters",
+  "name": "Yesteryear",
+  "effect": "Old black and white TV.",
+  "arrows": "↓ ↓ ↑ → → ↑ ← ← → ↑",
+  "howToUnlock": "Discover the Hauners Ridgway"
+ },
+ {
+  "id": "cataclysm",
+  "group": "filters",
+  "name": "Cataclysm",
+  "effect": "Dirty smoke all over the world.",
+  "arrows": "↓ ↓ ↑ → → ↑ ← ← → →",
+  "howToUnlock": "Discover Martha's Vamos in the Progress menu"
+ },
+ {
+  "id": "videotape",
+  "group": "filters",
+  "name": "Videotape",
+  "effect": "Home videotape.",
+  "arrows": "↓ ↓ ↑ → → ↑ ← ← → ↓",
+  "howToUnlock": "Complete 50 activities as a couple"
+ },
+ {
+  "id": "dark-mirror",
+  "group": "filters",
+  "name": "Dark Mirror",
+  "effect": "A black, upside-down world.",
+  "arrows": "↓ ↓ ↑ → → ↑ ← ← → ←",
+  "howToUnlock": "Earn $500,000 selling vehicles"
+ },
+ {
+  "id": "migraine",
+  "group": "filters",
+  "name": "Migraine",
+  "effect": "Blurry, distorted screen.",
+  "arrows": "↓ ↓ ↑ → → ↑ ← ← ↓ ↑",
+  "howToUnlock": "Last 6 minutes with 6 stars"
+ },
+ {
+  "id": "dollhouse",
+  "group": "filters",
+  "name": "Dollhouse",
+  "effect": "Bright colors in a narrow format.",
+  "arrows": "↓ ↓ ↑ → → ↑ ← ← ↓ →",
+  "howToUnlock": "Spend 8 hours as a couple"
+ },
+ {
+  "id": "bubblegum",
+  "group": "filters",
+  "name": "Bubblegum",
+  "effect": "A purple and yellow world with sparkles.",
+  "arrows": "↓ ↓ ↑ → → ↑ ← ← ↓ ↓",
+  "howToUnlock": "Get the 24 Vice City Flamingos cards"
+ },
+ {
+  "id": "fast-forward",
+  "group": "filters",
+  "name": "Fast Forward",
+  "effect": "Motion trails and sped-up clouds.",
+  "arrows": "↓ ↓ ↑ → → ↑ ← ← ↓ ←",
+  "howToUnlock": "Meditate 50 times"
+ },
+ {
+  "id": "fisheye",
+  "group": "filters",
+  "name": "Fisheye",
+  "effect": "Fisheye lens.",
+  "arrows": "↓ ↓ ↑ → → ↑ ← ← ← ↑",
+  "howToUnlock": "Catch 100 fish"
+ },
+ {
+  "id": "faded-glory",
+  "group": "filters",
+  "name": "Faded Glory",
+  "effect": "Old color TV.",
+  "arrows": "↓ ↓ ↑ → → ↑ ← ← ← →",
+  "howToUnlock": "Rob 50 stores as a couple"
+ },
+ {
+  "id": "pixel-art",
+  "group": "filters",
+  "name": "Pixel Art",
+  "effect": "Pixelated screen.",
+  "arrows": "↓ ↓ ↑ → → ↑ ← ← ← ↓",
+  "howToUnlock": "Earn $250,000 selling collectibles"
+ },
+ {
+  "id": "hellscape",
+  "group": "filters",
+  "name": "Hellscape",
+  "effect": "A red and orange world with heat haze.",
+  "arrows": "↓ ↓ ↑ → → ↑ ← ← ← ←",
+  "howToUnlock": "Steal 100 police vehicles"
+ }
+]

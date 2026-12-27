@@ -1,0 +1,39 @@
+# Builds the app and leaves the unsigned .ipa as an artifact of the run.
+name: Build
+on:
+  push:
+    branches: [main]
+    paths: ["app/**", "tools/ci_tests.sh", ".github/workflows/build.yml"]
+  workflow_dispatch:
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  ipa:
+    # Intel Macs almost always have a free slot. The repository variable RUNNER can pick another machine, such as xcode-27.
+    runs-on: ${{ vars.RUNNER || 'macos-26-intel' }}
+    timeout-minutes: 30
+    defaults: { run: { working-directory: app } }
+    steps:
+      - uses: actions/checkout@v5
+      - name: Pick Xcode and fetch the map
+        run: |
+          for v in 27.3 27.2 27.1; do [ -d "/Applications/Xcode_$v.app" ] && X="/Applications/Xcode_$v.app" && break; done
+          echo "DEVELOPER_DIR=${X:-$(xcode-select -p | sed 's#/Contents/Developer##')}/Contents/Developer" >> "$GITHUB_ENV"
+          bash ../tools/ci_tests.sh prepare
+      - name: Build without signing
+        run: |
+          set -o pipefail
+          xcodebuild -project ViceLink.xcodeproj -scheme ViceLink -configuration Release -sdk iphoneos -destination 'generic/platform=iOS' -derivedDataPath build CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" build 2>&1 | tee build.log | grep -E "error:|warning: .*ViceLink|BUILD" || true
+          grep -q "BUILD SUCCEEDED" build.log
+      - name: Package the IPA
+        run: |
+          mkdir -p Payload && cp -R build/Build/Products/Release-iphoneos/ViceLink.app Payload/
+          zip -qry ViceLink.ipa Payload && ls -la ViceLink.ipa
+      - uses: actions/upload-artifact@v5
+        with: { name: ipa, path: app/ViceLink.ipa, retention-days: 7 }
+      - if: failure()
+        uses: actions/upload-artifact@v5
+        with: { name: build-log, path: app/build.log, retention-days: 3 }

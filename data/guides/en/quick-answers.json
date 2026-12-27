@@ -1,0 +1,32 @@
+[
+ {
+  "words": [
+   "clock|watch",
+   "smashed|broken|stopped"
+  ],
+  "text": "Nobody has documented a smashed clock in GTA VI. The closest thing is the reception clock in Russo's bunker: when you look at it, the rooms go from intact to ruined.",
+  "secrets": [
+   "project-rumba"
+  ]
+ },
+ {
+  "words": [
+   "three",
+   "people|person|missing|tourist"
+  ],
+  "text": "There is no mystery with that name. What fits is the three missing tourists from the posters at the Starlet Motel.",
+  "secrets": [
+   "port-gellhorn-killings"
+  ]
+ },
+ {
+  "words": [
+   "pizzeria"
+  ],
+  "text": "No pizzeria in the game has a known secret. There are two pizza nods in other places, though.",
+  "secrets": [
+   "ref-breaking-bad-pizza",
+   "turtles-pizza-lake-tallaloko"
+  ]
+ }
+]

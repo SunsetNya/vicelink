@@ -1,0 +1,380 @@
+[
+ {
+  "k": "flamingo",
+  "n": "Cocaine flamingos",
+  "g": "Collectibles",
+  "color": "#ff6fae",
+  "completion": true
+ },
+ {
+  "k": "card",
+  "n": "Collectible cards",
+  "g": "Collectibles",
+  "color": "#ffd166",
+  "completion": true
+ },
+ {
+  "k": "scoop",
+  "n": "SCOOP containers",
+  "g": "Collectibles",
+  "color": "#fb8500",
+  "completion": false
+ },
+ {
+  "k": "waink",
+  "n": "WAiNK scans",
+  "g": "Collectibles",
+  "color": "#7ae582",
+  "completion": true
+ },
+ {
+  "k": "magazine",
+  "n": "Magazines, books and comics",
+  "g": "Collectibles",
+  "color": "#c77dff",
+  "completion": true
+ },
+ {
+  "k": "meditation",
+  "n": "Meditation spots",
+  "g": "Activities",
+  "color": "#4cc9f0",
+  "completion": true
+ },
+ {
+  "k": "underwater",
+  "n": "Underwater discoveries",
+  "g": "Collectibles",
+  "color": "#2a9df4",
+  "completion": true
+ },
+ {
+  "k": "playlist",
+  "n": "Unique playlists",
+  "g": "Collectibles",
+  "color": "#e76f51",
+  "completion": true
+ },
+ {
+  "k": "hoop",
+  "n": "Basketball hoops",
+  "g": "Activities",
+  "color": "#fb8500",
+  "completion": true
+ },
+ {
+  "k": "bret",
+  "n": "Bret's target decks",
+  "g": "Activities",
+  "color": "#a3b18a",
+  "completion": true
+ },
+ {
+  "k": "stunt",
+  "n": "Stunts and stunt jumps",
+  "g": "Activities",
+  "color": "#ef476f",
+  "completion": true
+ },
+ {
+  "k": "race",
+  "n": "Races",
+  "g": "Activities",
+  "color": "#06d6a0",
+  "completion": true
+ },
+ {
+  "k": "drone",
+  "n": "Drone time trials",
+  "g": "Activities",
+  "color": "#90e0ef",
+  "completion": true
+ },
+ {
+  "k": "range",
+  "n": "Shooting ranges",
+  "g": "Activities",
+  "color": "#adb5bd",
+  "completion": true
+ },
+ {
+  "k": "arcade",
+  "n": "Video games, pool and mini golf",
+  "g": "Activities",
+  "color": "#b8c0ff",
+  "completion": true
+ },
+ {
+  "k": "gang",
+  "n": "Gang operations",
+  "g": "Crime",
+  "color": "#d62828",
+  "completion": true
+ },
+ {
+  "k": "bank",
+  "n": "Banks and vaults",
+  "g": "Crime",
+  "color": "#e9c46a",
+  "completion": true
+ },
+ {
+  "k": "smash",
+  "n": "Smash 'n' Grabs",
+  "g": "Crime",
+  "color": "#f77f00",
+  "completion": true
+ },
+ {
+  "k": "store",
+  "n": "Stores to stick up",
+  "g": "Crime",
+  "color": "#8ecae6",
+  "completion": true
+ },
+ {
+  "k": "fence",
+  "n": "Fences and Pay n Spray",
+  "g": "Crime",
+  "color": "#9a8c98",
+  "completion": true
+ },
+ {
+  "k": "kittylab",
+  "n": "Kitty Litter labs",
+  "g": "Crime",
+  "color": "#c86bfa",
+  "completion": false
+ },
+ {
+  "k": "loot",
+  "n": "Yellow loot boxes",
+  "g": "Collectibles",
+  "color": "#ffe066",
+  "completion": false
+ },
+ {
+  "k": "doubloon",
+  "n": "Doubloons",
+  "g": "Collectibles",
+  "color": "#d4a373",
+  "completion": false
+ },
+ {
+  "k": "watch",
+  "n": "Luxury watches",
+  "g": "Collectibles",
+  "color": "#e0e1dd",
+  "completion": false
+ },
+ {
+  "k": "clothing",
+  "n": "Clothing pickups",
+  "g": "Collectibles",
+  "color": "#f28482",
+  "completion": false
+ },
+ {
+  "k": "easteregg",
+  "n": "Secrets and easter eggs",
+  "g": "Other",
+  "color": "#b5e48c",
+  "completion": false
+ },
+ {
+  "k": "other",
+  "n": "Other",
+  "g": "Other",
+  "color": "#ffffff",
+  "completion": false
+ },
+ {
+  "k": "package",
+  "n": "Hidden packages",
+  "g": "Collectibles",
+  "color": "#ffb703",
+  "completion": false
+ },
+ {
+  "k": "meteorite",
+  "n": "Meteorites",
+  "g": "Collectibles",
+  "color": "#b5179e",
+  "completion": false
+ },
+ {
+  "k": "treasure",
+  "n": "Treasures",
+  "g": "Collectibles",
+  "color": "#e0a100",
+  "completion": true
+ },
+ {
+  "k": "bottle",
+  "n": "Messages in a bottle",
+  "g": "Collectibles",
+  "color": "#48cae4",
+  "completion": false
+ },
+ {
+  "k": "bookswap",
+  "n": "Book swaps",
+  "g": "Collectibles",
+  "color": "#9d4edd",
+  "completion": true
+ },
+ {
+  "k": "mural",
+  "n": "1010 murals",
+  "g": "Collectibles",
+  "color": "#ff5d8f",
+  "completion": false
+ },
+ {
+  "k": "streetart",
+  "n": "Ahol Street Art",
+  "g": "Collectibles",
+  "color": "#06d6a0",
+  "completion": false
+ },
+ {
+  "k": "vehicle",
+  "n": "Standout vehicles",
+  "g": "Collectibles",
+  "color": "#f72585",
+  "completion": true
+ },
+ {
+  "k": "bridge",
+  "n": "Under the bridge",
+  "g": "Activities",
+  "color": "#4361ee",
+  "completion": true
+ },
+ {
+  "k": "knife",
+  "n": "Knife flights",
+  "g": "Activities",
+  "color": "#4895ef",
+  "completion": true
+ },
+ {
+  "k": "basejump",
+  "n": "BASE jumps and parachuting",
+  "g": "Activities",
+  "color": "#3a86ff",
+  "completion": true
+ },
+ {
+  "k": "fishing",
+  "n": "Fishing spots",
+  "g": "Activities",
+  "color": "#00b4d8",
+  "completion": false
+ },
+ {
+  "k": "hunting",
+  "n": "Hunting",
+  "g": "Activities",
+  "color": "#6a994e",
+  "completion": false
+ },
+ {
+  "k": "event",
+  "n": "Random events",
+  "g": "Activities",
+  "color": "#ff006e",
+  "completion": false
+ },
+ {
+  "k": "safe",
+  "n": "Safes",
+  "g": "Crime",
+  "color": "#c9a227",
+  "completion": false
+ },
+ {
+  "k": "towatm",
+  "n": "Towable ATMs",
+  "g": "Crime",
+  "color": "#2ec4b6",
+  "completion": false
+ },
+ {
+  "k": "payday",
+  "n": "Payday loans",
+  "g": "Crime",
+  "color": "#bc6c25",
+  "completion": true
+ },
+ {
+  "k": "weapon",
+  "n": "Weapon pickups",
+  "g": "Crime",
+  "color": "#8d99ae",
+  "completion": true
+ },
+ {
+  "k": "safehouse",
+  "n": "Safehouses",
+  "g": "Places",
+  "color": "#ffd60a",
+  "completion": false
+ },
+ {
+  "k": "shop",
+  "n": "Shops and services",
+  "g": "Places",
+  "color": "#80ed99",
+  "completion": false
+ },
+ {
+  "k": "food",
+  "n": "Food, bars and clubs",
+  "g": "Places",
+  "color": "#ff9f1c",
+  "completion": false
+ },
+ {
+  "k": "hotel",
+  "n": "Hotels",
+  "g": "Places",
+  "color": "#f15bb5",
+  "completion": false
+ },
+ {
+  "k": "transport",
+  "n": "Transport",
+  "g": "Places",
+  "color": "#00bbf9",
+  "completion": false
+ },
+ {
+  "k": "civic",
+  "n": "Police, hospitals and government",
+  "g": "Places",
+  "color": "#577590",
+  "completion": false
+ },
+ {
+  "k": "leisure",
+  "n": "Leisure and sport",
+  "g": "Places",
+  "color": "#9b5de5",
+  "completion": false
+ },
+ {
+  "k": "nature",
+  "n": "Natural features",
+  "g": "Places",
+  "color": "#52b788",
+  "completion": false
+ },
+ {
+  "k": "building",
+  "n": "Buildings and landmarks",
+  "g": "Places",
+  "color": "#ced4da",
+  "completion": false
+ }
+]
