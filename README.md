@@ -13,6 +13,7 @@ The map of Leonida, your PlayStation trophies, 100% completion and the mysteries
 ![iOS 26.1 or later](https://img.shields.io/badge/iOS-26.1%2B-000000?logo=apple&logoColor=white)
 ![Swift and SwiftUI](https://img.shields.io/badge/Swift-SwiftUI-f05138?logo=swift&logoColor=white)
 [![MIT License](https://img.shields.io/badge/license-MIT-f3be62)](LICENSE)
+[![Support on Ko-fi](https://img.shields.io/badge/Ko--fi-support-ff5e5b?logo=kofi&logoColor=white)](https://ko-fi.com/sunsetnya)
 
 [**⬇️ Download**](https://github.com/SunsetNya/vicelink/releases/latest) · [📲 Install](docs/INSTALL.md) · [🛠️ How it works](#️-how-it-works) · [🤝 Contribute](CONTRIBUTING.md) · [🌐 Español](README.es.md)
 
@@ -136,6 +137,12 @@ Each guide is a JSON file in [`data/guides/`](data/guides) with its sources, how
 ## 🤝 Contribute
 
 Wrong data, a bug or an idea? [Open an issue](https://github.com/SunsetNya/vicelink/issues/new/choose). To change code or guides, start with [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## ☕ Support
+
+ViceLink is free, with no ads and nothing locked behind a payment. If it helps you in Leonida and you feel like it, you can leave a tip on Ko-fi. Starring the repository helps too.
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/sunsetnya)
 
 ## 🙏 Credits
 
